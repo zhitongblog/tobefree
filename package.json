@@ -1,6 +1,7 @@
 {
   "name": "tobefree",
   "version": "0.1.0",
+  "license": "MIT",
   "type": "module",
   "private": true,
   "description": "To Be Free — 让每个人都能自由使用软件。收录真正免费、可用、无负担的工具。",
