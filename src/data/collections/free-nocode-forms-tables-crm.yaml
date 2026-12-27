@@ -1,9 +1,11 @@
 title:
   zh: 免费开源多维表格、在线表单与无代码办公套件推荐（Airtable / Typeform / Zapier 平替）
   en: Free Open-Source Smart Spreadsheets, Form Builders, CRM & Workflow Automation Tools
+  ar: "بدائل مفتوحة المصدر للجداول الذكية والنماذج و CRM وأتمتة المهام"
 description:
   zh: 告别按行数、按答卷份数和按席位收费的 SaaS 订阅墙：精选支持本地或 Docker 免费自建的多维表格、问卷表单、开源 CRM、日程预约与工作流自动化软件。
   en: "Escape per-row, per-response, and per-seat SaaS paywalls: curated free and open-source alternatives to Airtable, Typeform, Calendly, Salesforce, and Zapier."
+  ar: "تخلص من اشتراكات SaaS الشهرية مع بدائل مجانية ومفتوحة المصدر لـ Airtable و Typeform و Calendly و Salesforce و Zapier."
 intro:
   zh: 商业 SaaS 办公工具最常见的套路是「免费版让你先用起来，一旦表格超过 1,000 行、问卷超过 100 份或团队增加第 3 个人，立刻弹出高昂的按月订阅账单」。其实在开源社区里，多维表格（NocoDB、Baserow）、在线问卷（Formbricks、OpnForm）、客户管理（Twenty CRM）、日程预约（Cal.com）以及自动化流（n8n、Activepieces）都已经有了极其成熟的免费自托管方案，数据 100% 留在你自己的服务器上。
   en: Commercial SaaS tools hook you with a tiny free tier and hit you with steep per-seat or per-row bills as soon as your data grows. This collection brings together mature, open-source, self-hostable replacements for Airtable (NocoDB, Baserow), Typeform (Formbricks, OpnForm), Salesforce/HubSpot (Twenty CRM), Calendly (Cal.com), and Zapier (n8n, Activepieces)—with zero artificial limits.

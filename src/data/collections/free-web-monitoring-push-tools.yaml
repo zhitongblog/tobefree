@@ -1,9 +1,11 @@
 title:
   zh: 免费开源网页变动监控（降价/补货提醒）、状态巡检与自建消息推送工具推荐
   en: Free Open-Source Web Change Detection, Price Drop Monitors & Self-Hosted Push Notification Tools
+  ar: "أدوات مراقبة تغييرات الويب والإشعارات المستضافة ذاتيًا المجانية"
 description:
   zh: 第一时间捕捉商品降价、库存补货、公告更新与服务器异常：精选开源网页变动监控、Uptime 巡检与多渠道实时推送工具。
   en: "Catch price drops, restocks, policy updates, and server outages instantly: curated free and open-source web change monitors, uptime checkers, and push notification servers."
+  ar: "تابع انخفاض الأسعار وتحديثات المواقع وحالة الخوادم فورًا بأدوات مفتوحة المصدر للمراقبة وإرسال الإشعارات."
 intro:
   zh: 无论是盯紧电商页面等降价补货、监控政务/高校官网等通知发布，还是巡检自己的网站与接口是否宕机，商业监控 SaaS 往往对免费用户限制极严（例如只允许监控 5 个网址、每 6 小时才检查一次）。通过以下开源工具，你可以在本机或廉价 VPS/NAS 上零成本搭建不限数量的全天候监控哨兵，并配合 ntfy、Gotify 或 Apprise 秒级推送到手机上。
   en: Commercial monitoring services cap free accounts at a few URLs and slow check intervals. With these open-source tools, you can monitor hundreds of web pages for price drops, restocks, text diffs, and server downtime on your own machine or server—and push instant alerts to your phone via ntfy, Gotify, or Apprise.

@@ -1,9 +1,11 @@
 title:
   zh: 免费隐私保护与安全工具
   en: Free Privacy and Security Tools
+  ar: "أفضل أدوات الخصوصية والأمان المجانية"
 description:
   zh: 十二款免费的去广告、防追踪、两步验证、加密与匿名工具，按拦截位置分层，从浏览器插件一直到整个操作系统。
   en: Twelve free tools for ad blocking, anti-tracking, two-factor authentication, encryption and anonymity, layered by where they intercept — from a browser extension up to an entire operating system.
+  ar: "أدوات مجانية لحجب الإعلانات ومكافحة التتبع والمصادقة الثنائية والتشفير وإخفاء الهوية من المتصفح حتى النظام بأكمله."
 intro:
   zh: 隐私工具最容易犯的错是只装一层。浏览器插件挡得住网页里的追踪脚本，挡不住手机 App 直连广告域名；VPN 换得掉出口 IP，换不掉浏览器指纹。真正有效的做法是按拦截位置分层叠加 —— 浏览器一层、设备一层、整个网络一层，各管各的范围。这份清单按这个顺序排，最后两款走到极端：一个从 U 盘启动、关机什么都不剩，一个把全屋 DNS 都接管了。
   en: 'The usual mistake with privacy tools is installing only one layer. A browser extension stops tracking scripts on a web page but not a mobile app dialling an ad domain directly; a VPN changes your exit address but not your browser fingerprint. What works is stacking by interception point — one layer in the browser, one on the device, one across the whole network, each covering what the others cannot. This list follows that order, ending with two extremes: one that boots from a USB stick and leaves nothing behind, and one that takes over DNS for the entire house.'

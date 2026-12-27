@@ -1,9 +1,11 @@
 title:
   zh: 免费语音转文字工具
   en: Free Speech-to-Text Tools
+  ar: "أفضل أدوات تحويل الكلام إلى نص المجانية دون إنترنت"
 description:
   zh: 在本机离线把录音与口述转成文字的免费工具，覆盖全局语音输入、浏览器听写、会议纪要与视频字幕，无需注册账号。
   en: Free tools that turn voice and recordings into text offline on your own machine — global voice dictation, browser speech input, meeting notes, and video subtitles, all account-free.
+  ar: "أدوات مجانية تحوّل الصوت والتسجيلات إلى نص محليًا على جهازك دون إنترنت وبدون حساب للإملاء والترجمة وتفريغ الاجتماعات."
 intro:
   zh: 这些工具跑的是同一批 Whisper 模型，所以中文准不准取决于你选多大的模型，不取决于你用哪个工具。真正的差别在形态：有的是引擎（命令行/库），有的是桌面应用（拖文件就转），还有一个专做字幕（词级时间戳 + 说话人分离）。这个专题按「你缺哪一层」来分，所有数字截至 2026 年 8 月，可在各自仓库核对。
   en: 'These tools run the same Whisper models, so accuracy depends on which model size you can run, not which tool you choose. The real difference is form: some are engines (command line or library), some are desktop apps you drag files into, and one is built for subtitles with word-level timestamps and speaker diarization. This collection sorts them by which layer you are missing. All figures verified August 2026 against their repositories.'

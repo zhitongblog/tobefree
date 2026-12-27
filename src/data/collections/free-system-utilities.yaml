@@ -1,9 +1,11 @@
 title:
   zh: 免费系统清理与效率工具
   en: Free System Cleanup and Productivity Utilities
+  ar: "أفضل أدوات تنظيف النظام والإنتاجية المجانية"
 description:
   zh: 十三款免费的启动器、文本扩展、重复文件清理、磁盘分析、压缩、备份与软件管理工具，全部无广告、无捆绑、不推销「一键加速」。
   en: Thirteen free launchers, text expanders, duplicate finders, disk analysers, archivers, backup and package tools — no ads, no bundles, and no "one-click speed boost" upsell.
+  ar: "أدوات مجانية للبحث السريع واختصارات النصوص وكشف الملفات المكررة وتحليل الأقراص والضغط والنسخ الاحتياطي بدون إعلانات."
 intro:
   zh: 「系统优化」是消费软件里最脏的一个词。典型套路是扫描出一堆红色告警，告诉你系统有 3847 个问题，点修复之后要求开会员，顺带装上浏览器插件和几个全家桶。真正有用的系统工具从不这样 —— 它们各自解决一个具体问题：这个热键启动程序，那个告诉你 C 盘被什么占满了，另一个把复制过的东西都留着。这份清单按用途分五类：启动与输入、清理与分析、压缩、备份、软件管理。
   en: '"System optimisation" is the dirtiest phrase in consumer software. The routine is a scan producing red warnings about 3,847 problems, a membership prompt when you click repair, and a browser extension plus a few bundled extras on the way out. Genuinely useful utilities never behave like that — each solves one concrete problem: this one launches programs from a hotkey, that one shows what filled the disk, another keeps everything you copied. This list sorts five ways — launching and input, cleanup and analysis, archiving, backup, and package management.'

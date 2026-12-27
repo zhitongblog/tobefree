@@ -1,9 +1,11 @@
 title:
   zh: 免费终端工具
   en: Free Terminal Emulators
+  ar: "أفضل محاكيات الطرفية (Terminals) المجانية"
 description:
   zh: 八个开源免费的终端，含各自协议、平台与离线可用性。其中七个断网照常使用。
   en: Eight free and open-source terminals with their licences, platforms and offline behaviour. Seven of the eight run with the network unplugged.
+  ar: "محاكيات طرفية مجانية ومفتوحة المصدر مع توضيح التراخيص والمنصات المدعومة والعمل دون إنترنت."
 intro:
   zh: 终端这个品类过去比的是渲染速度、字体和标签页。这两年多了一个以前不会问的问题：你敲进去的命令去哪儿了。这个专题按协议、平台和「能不能完全离线」来分，所有数字截至 2026 年 8 月，可在各自仓库核对。
   en: "Terminals used to compete on rendering speed, fonts and tabs. In the last couple of years a new question appeared: where do the commands you type actually go. This collection sorts them by licence, platform and whether they work fully offline. All figures verified August 2026 against their repositories."

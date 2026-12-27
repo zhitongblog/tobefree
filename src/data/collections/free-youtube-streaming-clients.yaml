@@ -1,9 +1,11 @@
 title:
   zh: 免费无广告 YouTube 与流媒体开源客户端推荐（含 SponsorBlock 自动跳过恰饭广告）
   en: Best Free Ad-Free Open-Source YouTube & Streaming Clients (with SponsorBlock)
+  ar: "أفضل عملاء YouTube والبث مفتوحي المصدر بدون إعلانات (مع SponsorBlock)"
 description:
   zh: 告别片头贴片广告、视频内恰饭口播、算法信息茧房与隐私追踪：精选桌面、安卓与可自建的无广告开源视频/音乐流媒体客户端。
   en: "Watch and listen without pre-roll ads, in-video sponsor reads, algorithmic feeds, or Google tracking: curated free and open-source clients for Android, desktop, and self-hosted web."
+  ar: "شاهد واستمع بدون إعلانات أو مقاطع رعاية أو تتبع Google عبر عملاء مجانيين ومفتوحي المصدر للهاتف وسطح المكتب والويب."
 intro:
   zh: 现在的在线视频平台不仅贴片广告越来越长、禁止免费用户息屏后台听音频，连视频正片里也塞满了博主的赞助商口播软广。开源社区为此打造了一整套完整的替代方案：在手机上用 NewPipe、Tubular 或 LibreTube，在电脑和手机上用跨平台聚合器 Grayjay，或者在软路由/NAS 上自建 Invidious 与 Piped 网页前端——不仅零贴片广告、免登录账号、支持离线下载与后台播放，还能通过社区驱动的 SponsorBlock 自动跳过视频内的恰饭片段。
   en: Mainstream streaming apps bombard free users with unskippable pre-roll ads, lock background audio behind subscriptions, and track every click. This collection brings together open-source desktop, Android, and self-hostable web clients that strip away ads and telemetry, unlock background playback and offline downloads, and integrate SponsorBlock to skip in-video sponsor segments automatically.

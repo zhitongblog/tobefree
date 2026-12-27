@@ -1,9 +1,11 @@
 title:
   zh: 免费命令行效率工具
   en: Free Command-Line Tools
+  ar: "أفضل أدوات سطر الأوامر (CLI) المجانية"
 description:
   zh: 十五款开源命令行工具，覆盖搜索、文件管理、终端会话、版本控制、提示符和媒体处理。全部离线可用、不要账号。
   en: Fifteen open-source command-line tools for search, file management, terminal sessions, version control, prompts and media processing — all offline and account-free.
+  ar: "أدوات طرفية مفتوحة المصدر للبحث وإدارة الملفات والجلسات والتحكم بالإصدارات ومعالجة الوسائط دون إنترنت وبدون حساب."
 intro:
   zh: 命令行工具这几年出现了一轮重写：ripgrep 之于 grep、fd 之于 find、Yazi 之于 ranger，多数用 Rust 或 Go 重做，快一到两个数量级，默认行为也更符合现在的使用场景（比如自动跳过 .gitignore 里的路径）。这份清单按用途分五类 —— 找东西、管文件、管会话、管代码、处理媒体，每一款都是单个可执行文件，装完即用，不联网不上报。
   en: 'Command-line tooling went through a rewrite wave: ripgrep for grep, fd for find, Yazi for ranger — mostly redone in Rust or Go, one to two orders of magnitude faster, with defaults that match how people actually work today, such as skipping paths listed in .gitignore. This list sorts five ways — finding things, managing files, managing sessions, managing code, processing media. Each is a single executable that works on install, with no network and no telemetry.'

@@ -1,9 +1,11 @@
 title:
   zh: 免费开源软件推荐
   en: Free Open-Source Software
+  ar: "أفضل البرامج المجانية ومفتوحة المصدر"
 description:
   zh: 精选免费开源软件，覆盖开发、设计、笔记、办公、媒体、隐私安全和系统工具。
   en: A curated set of free open-source software for development, design, notes, office work, media, privacy, security and utilities.
+  ar: "مجموعة منتقاة من البرامج المجانية ومفتوحة المصدر للتطوير والتصميم والملاحظات والمكتب والوسائط والخصوصية والأدوات المساعدة."
 intro:
   zh: 开源不只是“能看源码”，也意味着更容易审计、更容易迁移、更不容易被突然改成强订阅。这个专题收录适合普通用户和专业用户长期使用的免费开源工具。
   en: Open source is not just about visible code. It often means easier auditing, better portability and less risk of sudden lock-in. This collection highlights free open-source tools suitable for long-term use.

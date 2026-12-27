@@ -1,9 +1,11 @@
 title:
   zh: 免费在本地跑大模型的工具
   en: Free Tools to Run LLMs Locally
+  ar: "أدوات مجانية لتشغيل النماذج اللغوية الكبيرة (LLM) محليًا"
 description:
   zh: 在自己电脑上跑大模型的四个常见选择，全部免费、不需要注册账号、可离线运行。含协议真相与安装包体积实测。
   en: 'Four common ways to run large language models on your own machine: all free, no account required, all able to run offline. Includes licence facts and measured installer sizes.'
+  ar: "أبرز الطرق المجانية لتشغيل النماذج اللغوية الكبيرة على جهازك دون إنترنت وبدون تسجيل حساب مع توضيح التراخيص وأحجام التثبيت."
 intro:
   zh: 在本地跑大模型现在不需要显卡集群，也不需要给谁付订阅费。但这几个常被并排比较的工具其实处在不同的层——有的是引擎，有的是桌面应用，有的是自建的网页界面。选错层比选错产品更常见。这个专题按「你缺哪一层」来分，所有数字截至 2026 年 8 月，可在各自发布页核对。
   en: Running a model locally no longer needs a GPU cluster or a subscription. But the tools people compare side by side actually sit at different layers — one is an engine, two are desktop apps, one is a self-hosted web interface. Picking the wrong layer is a more common mistake than picking the wrong product. This collection sorts them by which layer you are missing. All figures verified August 2026 against official release pages.

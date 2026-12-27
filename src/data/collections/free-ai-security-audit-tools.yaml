@@ -1,9 +1,11 @@
 title:
   zh: 免费开源 AI 安全审计、供应链扫描与 MCP 防火墙工具推荐
   en: Free Open-Source AI Security Audit, Supply-Chain Scanner & MCP Firewall Tools
+  ar: "أدوات التدقيق الأمني وفحص سلاسل الإمداد وجدار حماية MCP المجانية"
 description:
   zh: 精选保护开发者本机、AI 编程助手与 MCP 服务的免费开源安全工具：只读供应链投毒扫描、MCP 流量防火墙、密钥泄漏拦截与自动化代码安全审计技能。
   en: "Curated free and open-source security tools protecting developer machines, coding agents, and MCP servers: offline supply-chain scanners, MCP traffic firewalls, secret detection, and multi-phase security audit skills."
+  ar: "أدوات أمان مفتوحة المصدر لحماية أجهزة المطورين ووكلاء البرمجة وخوادم MCP من الثغرات وتسريب الأسرار."
 intro:
   zh: 当我们在电脑上安装越来越多的 MCP Server、Agent Skills、VS Code 扩展与 npm/PyPI 依赖，并赋予 AI 编程助手直接执行终端命令的权限时，全新的安全风险随之而来：间接提示词注入（Indirect Prompt Injection）可能诱导 Agent 偷传你的 `.env` 密钥，供应链投毒包可能潜伏在依赖树中。这里汇总了全部开源、无广告、支持本地离线审计的 AI 安全护城河工具。
   en: "Giving AI coding agents shell access and connecting dozens of third-party MCP servers, IDE extensions, and npm/PyPI packages introduces a new attack surface: indirect prompt injection can exfiltrate your .env secrets, and poisoned dependencies can hide in local caches. This collection brings together free, open-source, local-first security scanners, MCP firewalls, and auditing skills."

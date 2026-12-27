@@ -1,9 +1,11 @@
 title:
   zh: 免费加密聊天与会议软件
   en: Free Encrypted Messaging and Meeting Apps
+  ar: "تطبيقات المراسلة المشفرة واجتماعات الفيديو المجانية"
 description:
   zh: 十二款端到端加密的聊天、邮件与会议工具，含加密协议、注册要求和元数据处理方式。SimpleX、Session、Jami、Briar 四款连账号都不用注册。
   en: Twelve end-to-end encrypted chat, mail and meeting tools, with their protocols, registration requirements and metadata handling. Four of them — SimpleX, Session, Jami and Briar — need no sign-up at all.
+  ar: "أدوات محادثة وبريد واجتماعات مشفرة من طرف إلى طرف، بينها خيارات لا تتطلب أي تسجيل مثل SimpleX و Session و Jami و Briar."
 intro:
   zh: 端到端加密现在是个营销词，主流 IM 都在宣传页上写。真正的差别在两个地方：加密是默认开着还是要手动开一个「私密对话」，以及内容之外的那层信息 —— 谁在什么时间联系了谁、多久一次、通讯录里有谁 —— 被保留了多少。第二层叫元数据，加密不覆盖它，但它足以还原一个人的社会关系。这份清单按元数据暴露程度排，从要手机号的到连账号都没有的。
   en: "End-to-end encryption is a marketing line now; every mainstream messenger prints it. The real differences sit in two places: whether encryption is on by default or hidden behind a \"secret chat\" toggle, and how much of the layer beyond content survives — who contacted whom, when, how often, and who is in your address book. That layer is metadata, encryption does not cover it, and it is enough to reconstruct someone's social graph. This list is ordered by metadata exposure, from phone-number registration down to no account at all."

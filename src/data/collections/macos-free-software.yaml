@@ -1,9 +1,11 @@
 title:
   zh: macOS 免费软件推荐
   en: Free macOS Software
+  ar: "أفضل برامج macOS المجانية"
 description:
   zh: 十五款 macOS 上的免费软件，覆盖窗口管理、剪贴板、播放器、终端、办公、笔记和密码管理，全部无广告、无订阅。
   en: Fifteen free macOS applications covering window management, clipboard, media playback, terminals, office work, notes and passwords — all ad-free and subscription-free.
+  ar: "تطبيقات macOS مجانية لإدارة النوافذ والحافظة والوسائط والطرفية والمكتب والملاحظات وكلمات المرور بدون إعلانات أو اشتراكات."
 intro:
   zh: 新 Mac 开箱之后最先让人不适应的通常不是没有某个大软件，而是几个小动作做不了：窗口拖到屏幕边缘不会自动占半屏、⌘Tab 切的是应用不是窗口、复制过的东西覆盖了就找不回来。macOS 的效率工具生态里付费软件占比很高，订阅制也多，但这三件事都有维护良好的免费开源方案。这份清单按用途分五类：系统补足、日常办公、开发、媒体、隐私安全。
   en: 'What unsettles people about a new Mac is usually not a missing flagship application but a few small motions that do not work: dragging a window to the edge does not make it half the screen, ⌘Tab switches applications rather than windows, and a copied item is gone once overwritten. The macOS productivity ecosystem skews paid and increasingly subscription-based, yet all three of those have well-maintained free and open-source answers. This list sorts five ways — filling system gaps, everyday work, development, media, and privacy.'

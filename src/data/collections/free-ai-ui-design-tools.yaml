@@ -1,9 +1,11 @@
 title:
   zh: 免费开源 AI 原生 UI 设计软件与「去 AI 塑料感」前端技能推荐
   en: Free Open-Source AI-Native UI Design Tools & Anti-AI-Slop Frontend Skills
+  ar: "أدوات تصميم الواجهات بالذكاء الاصطناعي ومهارات الواجهة الأمامية المجانية"
 description:
   zh: 告别昂贵的 Figma 席位费与千篇一律的 AI 塑料感网页：精选开源「设计即代码」矢量设计软件、前端视觉规范技能包与双向设计 MCP 服务。
   en: "Replace costly design subscriptions and eliminate generic AI UI slop: curated open-source vector UI tools, Design-as-Code MCP servers, and frontend visual quality skills."
+  ar: "بدائل مفتوحة المصدر لاشتراكات التصميم المكلفة تشمل أدوات المتجهات وخوادم Design-as-Code MCP ومهارات تحسين الجودة البصرية."
 intro:
   zh: 用 AI 写前端代码很快，但如果缺乏专业的视觉约束，大模型往往会输出千篇一律的蓝紫渐变、呆板圆角卡片与混乱排版（俗称 AI Slop）；与此同时，传统商业设计软件的团队订阅费越来越高。这份清单将「开源矢量 UI 设计工具（OpenPencil、Penpot）」与近期爆火的「反 AI 塑料感前端设计技能（Impeccable、Hallmark）」结合在一起，帮你零成本做出真正有设计质感的产品界面。
   en: LLMs can generate frontend code in seconds, but without design guardrails they default to generic purple gradients and cookie-cutter cards ("AI slop"). This collection combines open-source vector UI design studios (OpenPencil, Penpot) with the top anti-AI-slop design skills (Impeccable, Hallmark) and MCP servers so you can ship polished interfaces for free.

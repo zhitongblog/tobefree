@@ -1,9 +1,11 @@
 title:
   zh: 免费下载工具推荐：不限速、无广告
   en: Free Download Managers Without Ads or Throttling
+  ar: "برامج تحميل مجانية بدون إعلانات أو تقييد للسرعة"
 description:
   zh: 七款免费下载工具，覆盖 BT、多线程下载、视频与图集抓取、云存储同步。全部开源或无广告，不限速、不捆绑、不需要开会员。
   en: Seven free download tools covering BitTorrent, multi-threaded downloads, video and gallery fetching, and cloud storage sync. All open source or genuinely ad-free — no throttling, no bundles, no membership tier.
+  ar: "أدوات تحميل مجانية للتورنت والتحميل متعدد الخيوط وتنزيل الفيديو ومزامنة السحابة بدون إعلانات أو برامج مرفقة."
 intro:
   zh: 下载器是国内软件生态里被污染得最彻底的一块：装一个下载器送三个全家桶，下载速度先给你 200 KB/s 再弹窗告诉你开会员能到 10 MB/s，任务列表里混着广告位。这些行为和技术无关，是商业模式的选择。这份清单按用途分四类 —— BT、通用多线程、站点抓取、云存储同步 —— 每一款的协议和限制都写清楚。
   en: "Download tools are the most thoroughly polluted corner of consumer software: one installer brings three bundled extras, the transfer crawls at 200 KB/s until a pop-up explains that membership unlocks 10 MB/s, and ad slots sit in the task list. None of that is technical; it is a business model choice. This list sorts by purpose — BitTorrent, general multi-threaded, site scraping, cloud sync — with licences and limits stated per tool."

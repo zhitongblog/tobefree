@@ -1,9 +1,11 @@
 title:
   zh: Claude Skills 与 Agent 技能推荐
   en: Recommended Claude Skills and Agent Skills
+  ar: "أفضل مهارات Claude ومهارات الوكلاء (Agent Skills)"
 description:
   zh: 免费的 Claude Skills / Agent Skills 推荐：Anthropic 官方技能、工程方法论、设计、科研、安全审计，以及 Hugging Face、Cloudflare、Expo 等官方技能包和技能导航清单。
   en: 'Free Claude Skills and Agent Skills: Anthropic''s official skills, engineering workflows, design, science and security audits, plus official skill packs from Hugging Face, Cloudflare and Expo and the best curated skill lists.'
+  ar: "مهارات Claude و Agent Skills مجانية ومفتوحة المصدر تشمل المهارات الرسمية من Anthropic و Hugging Face و Cloudflare و Expo ومهام الهندسة والتصميم والأمان."
 intro:
   zh: 技能（Skill）是一个文件夹：一份 SKILL.md 写清楚什么时候用、怎么做，再附上脚本和素材。Agent 平时只看到技能的一句描述，任务对上了才加载全文，所以装几十个也不怎么占上下文。MCP 给 Agent 接工具，技能教 Agent 做事的方法，两者经常一起用。这份清单只收免费、能直接装上用的技能包，协议按仓库里的 LICENSE 文件标注，没有写协议的也照实标出。
   en: 'A skill is a folder: a SKILL.md that says when to use it and how, plus scripts and assets. The agent sees only a one-line description until a task matches, then loads the full text — so dozens of installed skills cost little context. MCP connects tools to an agent; skills teach it how to do the work, and the two are often used together. This list covers free skill packs you can install and use right away. Licences are taken from each repository''s LICENSE file, and missing licences are stated as such.'

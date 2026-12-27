@@ -1,9 +1,11 @@
 title:
   zh: 免费代码编辑器与 IDE
   en: Free Code Editors and IDEs
+  ar: "أفضل محررات الشيفرة وبيئات التطوير (IDE) المجانية"
 description:
   zh: 七款免费的代码编辑器与集成开发环境，从开箱即用到完全可配置，含各自的遥测行为和商用授权说明。
   en: Seven free code editors and IDEs, from works-out-of-the-box to fully configurable, with each one's telemetry behaviour and commercial licensing stated.
+  ar: "محررات وبيئات تطوير مجانية من الجاهزة للاستخدام الفوري إلى القابلة للتخصيص الكامل مع توضيح سلوك القياس عن بُعد والترخيص."
 intro:
   zh: 编辑器这件事上免费不是问题 —— 这个品类里最流行的几个本来就不收钱。真正值得看清的是另外两层：一是遥测，微软发行版的 VS Code 默认开着使用数据收集，同一份代码的社区构建 VSCodium 把这部分去掉了；二是商用授权，IntelliJ IDEA 社区版是 Apache-2.0，公司里用也不需要买授权，这一点常被误解。这份清单按上手成本排，从装完就能写到需要自己搭一套配置。
   en: "Free is not the interesting question here — several of the most popular editors never charged. Two other layers are worth seeing clearly. One is telemetry: Microsoft's VS Code build collects usage data by default, while VSCodium, the community build of the same source, removes it. The other is commercial licensing: IntelliJ IDEA Community Edition is Apache-2.0 and needs no purchase for company use, which is regularly misunderstood. This list runs by entry cost, from writing code immediately to assembling your own configuration."

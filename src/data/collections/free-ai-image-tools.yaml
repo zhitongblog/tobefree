@@ -1,9 +1,11 @@
 title:
   zh: 免费 AI 画图工具
   en: Free AI Image Generation Tools
+  ar: "أدوات توليد الصور بالذكاء الاصطناعي المجانية"
 description:
   zh: 在自己电脑上免费出图、局部重绘与超分放大的开源 AI 图像工具，全部可离线、不需要注册，并标注各自维护状态。
   en: Free open-source tools for local AI image generation, inpainting, and upscaling — all offline-capable and account-free, with honest maintenance notes.
+  ar: "أدوات مجانية ومفتوحة المصدر لتوليد الصور وتعديلها وتكبيرها محليًا بالذكاء الاصطناعي دون إنترنت وبدون حساب."
 intro:
   zh: 本地 AI 画图现在不需要给谁付订阅费，但选工具时最容易被星数误导。这个专题除了协议和形态，特别标注了每个项目的实际维护状态——星数最高的 Stable Diffusion WebUI 最后一次提交是 2024 年 7 月，Fooocus 的最新版本停在 2024 年 8 月。所有数字截至 2026 年 8 月，可在各自仓库核对。
   en: Local AI image generation no longer needs a subscription, but star counts mislead people when picking a tool. Alongside licence and form factor, this collection calls out each project's actual maintenance status — the most-starred, Stable Diffusion WebUI, last committed in July 2024, and Fooocus's last release was August 2024. All figures verified August 2026 against their repositories.
