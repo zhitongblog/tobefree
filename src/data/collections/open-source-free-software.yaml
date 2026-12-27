@@ -16,7 +16,7 @@ criteria:
     - Source repository and license are clear.
     - Useful core features are free without forced subscriptions.
     - Cross-platform, offline-friendly and portable data models are preferred.
-tools: [vscodium, firefox, 7-zip, bitwarden, keepassxc, libreoffice, gimp, krita, inkscape, blender, kdenlive, shotcut, obs-studio, joplin, logseq, zotero, syncthing, veracrypt]
+tools: [vscodium, firefox, 7-zip, bitwarden, keepassxc, libreoffice, gimp, krita, inkscape, blender, kdenlive, shotcut, obs-studio, joplin, logseq, zotero, syncthing, veracrypt, emojery]
 skills: [filesystem-mcp, git-mcp, sqlite-mcp, fetch-mcp, context7]
 faq:
   zh:

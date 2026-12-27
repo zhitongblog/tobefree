@@ -1,0 +1,51 @@
+name: ai-panel
+accent: '#10B981'
+initials: AP
+category: ai
+price: free
+license: MIT
+website: https://ai.dtok.io/
+download: https://github.com/ai-dashboad/ai-panel
+repo: https://github.com/ai-dashboad/ai-panel
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-27'
+tags:
+  - AI网关
+  - API中继
+  - 自建
+  - OpenAI
+  - Anthropic
+  - Docker
+  - 开源
+platforms:
+  - web
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - self-hostable
+tagline:
+  zh: 开源自建 AI API 网关，统一兼容 OpenAI 与 Anthropic 协议并支持 Key 池容灾
+  en: MIT self-hosted AI API gateway with unified OpenAI & Anthropic endpoints and key pooling
+description:
+  zh: 基于 Go（Kratos）与 React 构建的 MIT 开源自建 AI API 网关与 Token 中继服务，提供 OpenAI 与 Anthropic 兼容接口及跨协议转换，支持多 Key 池、429 故障转移、按 Key 计量、RPM/TPM 限流和一键 Docker 部署。
+  en: An MIT-licensed self-hosted AI API gateway and token relay built with Go (Kratos) and React. Provides unified OpenAI and Anthropic-compatible endpoints, cross-protocol translation, key pooling, 429 failover, per-key metering, RPM/TPM rate limits and one-command Docker deployment.
+review:
+  zh: |-
+    如果你同时使用 Claude Code、Cursor 和各种大模型 SDK，手头又有多家厂商或中转 API Key，ai-panel 提供了一个轻量可控的自建统一入口。
+
+    核心能力：
+    - 统一兼容 OpenAI 与 Anthropic 协议，并支持跨协议转换。
+    - 内置上游 Key 池与 429 自动故障转移，支持独立分发 API Key、预付余额、RPM/TPM 限流和实时用量统计。
+    - MIT 协议开源，支持 Docker 一键部署在自己的服务器上，数据与密钥完全自己掌控。
+  en: |-
+    If you juggle Claude Code, Cursor and multiple LLM SDKs across several upstream API keys, ai-panel gives you a clean, self-hosted unified gateway.
+
+    Key features:
+    - Unified OpenAI- and Anthropic-compatible endpoints with cross-protocol conversion.
+    - Upstream key pooling with automatic 429 failover, per-customer API keys, prepaid balances, RPM/TPM rate limits and real-time usage tracking.
+    - MIT open source with one-command Docker deployment so your keys and logs stay on your own server.

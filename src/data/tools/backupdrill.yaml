@@ -1,0 +1,51 @@
+name: backupdrill
+accent: '#F59E0B'
+initials: BD
+category: dev
+price: free
+license: MIT
+website: https://backupdrill.com/docs/cli
+download: https://github.com/backupdrill/cli
+repo: https://github.com/backupdrill/cli
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-27'
+tags:
+  - 备份
+  - Supabase
+  - PostgreSQL
+  - CLI
+  - 开发者工具
+  - 开源
+platforms:
+  - cli
+  - windows
+  - macos
+  - linux
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+tagline:
+  zh: 开源 Supabase 备份与恢复演练命令行工具，直传自有 S3/R2/B2 存储桶
+  en: Open-source CLI to back up Supabase to your own S3/R2/B2 bucket and run restore drills
+description:
+  zh: MIT 开源命令行工具，可将 Supabase Postgres 数据库、Auth 用户及 Storage 文件备份到你自己的 S3、Cloudflare R2 或 Backblaze B2 存储桶，并附带 SHA-256 校验清单。支持 `backupdrill drill` 将最新备份恢复到临时 Postgres 容器中验证可用性。
+  en: MIT-licensed CLI that backs up Supabase Postgres databases, Auth users and Storage files straight to your own S3, R2 or B2 bucket with SHA-256 manifest checksums. Run `backupdrill drill` to restore the latest snapshot into a throwaway Postgres container and verify tables and row counts.
+review:
+  zh: |-
+    很多备份只做“导出一份 SQL”，真到出事才发现恢复不了。backupdrill 的亮点在于把备份与恢复演练做进同一个轻量 CLI。
+
+    主要特点：
+    - 直接通过 `npx backupdrill` 在本机或 CI 环境运行，无需注册账号，无遥测，备份数据流不经过第三方服务器。
+    - 每次快照生成带 SHA-256 校验和的 `manifest.json`，并可用 `backupdrill drill` 在临时 Docker Postgres 容器中实测恢复与行数校验。
+    - 备份需 Node.js 20+ 与 `pg_dump`；恢复演练另需 Docker 与 `pg_restore`。
+  en: |-
+    A backup you have never restored is just a hope. backupdrill packs both backup creation and automated restore verification into a single MIT-licensed CLI.
+
+    Highlights:
+    - Runs locally or in CI via `npx backupdrill` with no account and zero telemetry; backup data streams directly to your own bucket.
+    - Writes a `manifest.json` with SHA-256 checksums for every snapshot, and `backupdrill drill` restores the latest backup into a throwaway Docker Postgres container to check tables and row counts.
+    - Requires Node.js 20+ and `pg_dump` for backups; drills also need Docker and `pg_restore`.

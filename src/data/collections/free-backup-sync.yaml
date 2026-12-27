@@ -18,7 +18,7 @@ criteria:
     - "Encryption on your own machine, so providers and relays never see plaintext."
     - "No subscription by capacity or device count, and no feature limits on self-hosted versions."
     - "Open source, with data that can be restored without the original vendor's service."
-tools: [kopia, syncthing, rclone, cryptomator, veracrypt, nextcloud, immich, ente-photos]
+tools: [kopia, syncthing, rclone, cryptomator, veracrypt, nextcloud, immich, ente-photos, bitmatch, backupdrill]
 skills: []
 featured: false
 added: '2026-09-24'

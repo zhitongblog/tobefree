@@ -1,0 +1,61 @@
+name: BitDM
+accent: '#6366F1'
+initials: BD
+category: chat
+price: free
+license: AGPL-3.0
+website: https://bitdm.net/
+download: https://bitdm.net/
+repo: https://github.com/Henner4746/BitDM
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-27'
+tags:
+  - 加密通讯
+  - 端到端加密
+  - 隐私聊天
+  - 蓝牙离线
+  - Tor
+  - 可自建
+  - 开源
+platforms:
+  - windows
+  - linux
+  - android
+  - web
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: 无需手机号、邮箱或账号的端到端加密聊天工具，支持蓝牙离线直连
+  en: End-to-end encrypted messenger with no phone number, email or account, plus Bluetooth offline mode
+description:
+  zh: AGPL-3.0 协议开源的端到端加密即时通讯工具，以公钥作为地址，交换地址或二维码即可对话；底层使用 Signal 加密库，支持手机间蓝牙无网直连、Tor 与自建服务端。提供 Windows、Linux、Android 客户端及免安装网页版。
+  en: AGPL-3.0 open-source end-to-end encrypted messenger where your public key is your address. Built on Signal's crypto library with nearby Bluetooth offline messaging, Tor support and self-hostable server, available on Windows, Linux, Android and the web.
+review:
+  zh: |-
+    无需手机号、邮箱、用户名或任何账号注册，打开即可生成公钥地址，双方扫码或交换地址就能开始端到端加密对话。
+
+    亮点：
+    - 加密层复用 Signal 官方库，两端 App 与服务端均为 AGPL-3.0 开源，可自行部署中继服务器。
+    - 手机彼此靠近时可走蓝牙离线传输，不依赖互联网；网页版免安装即开即用（但不支持附件、语音和离线模式）。
+    - 无广告、无追踪、无任何付费档。
+
+    使用前需了解的客观限制：
+    - 项目目前仍处于预发布阶段（v2.1.0），尚未经过第三方独立安全审计；如果涉及高敏感度通信，请结合自身风险评估或优先选用经过广泛审计的 Signal / SimpleX Chat。
+  en: |-
+    No phone number, email, username or sign-up required: swap a public-key address or scan a QR code to start an end-to-end encrypted chat.
+
+    Highlights:
+    - Uses Signal's encryption library; both client apps and server are AGPL-3.0 open source and self-hostable.
+    - Nearby phones can message over Bluetooth without internet access; the web version runs without installing anything (without attachments, voice messages or nearby mode).
+    - Completely free with no ads, tracking or paid tiers.
+
+    Worth noting:
+    - BitDM is currently a pre-release (v2.1.0) and has not yet undergone an independent security audit. For high-stakes threat models, weigh that carefully alongside audited alternatives like Signal or SimpleX Chat.

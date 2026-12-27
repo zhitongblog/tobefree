@@ -1,0 +1,51 @@
+name: BitMatch
+accent: '#0EA5E9'
+initials: BM
+category: utility
+price: free
+license: MIT
+website: https://bitmatchapp.github.io/
+download: https://github.com/BitmatchApp/Bitmatch/releases/latest
+repo: https://github.com/BitmatchApp/Bitmatch
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-27'
+tags:
+  - 备份
+  - 校验
+  - SHA-256
+  - 摄影
+  - 存储卡
+  - macOS
+  - 开源
+platforms:
+  - macos
+  - ios
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: 开源相机存储卡多盘同步备份工具，默认逐文件 SHA-256 校验
+  en: Open-source multi-drive camera-card backup tool with SHA-256 verification
+description:
+  zh: MIT 协议开源的 macOS 与 iOS/iPadOS 备份工具，可将相机存储卡或文件夹同时复制到多个硬盘，默认读取每个副本进行 SHA-256 校验，并支持生成 ASC MHL 清单、传输队列与校验报告。完全离线运行，无广告、无追踪、无需注册。
+  en: MIT-licensed backup app for macOS, iPhone and iPad that copies camera cards or folders to multiple drives simultaneously, verifies every copy with SHA-256 by default, creates ASC MHL inventories, queues transfers and exports reports. Works offline with no ads, tracking or account.
+review:
+  zh: |-
+    摄影与视频拍摄现场最怕的就是导卡丢片。市面上专业的 DIT 校验拷贝软件大多价格昂贵，而 BitMatch 用 MIT 协议完全免费开源。
+
+    核心亮点：
+    - 同时把同一张存储卡或文件夹备份到多个目标盘，默认逐一读取副本计算 SHA-256 校验，确保每一份写入都完整无误。
+    - 支持生成影视行业标准的 ASC MHL 清单、传输队列与导出备份报告。
+    - 完全离线运行，无需登录账号，没有广告和任何遥测追踪，支持 Apple Silicon 与 Intel Mac（macOS 15.5+）以及 iPhone/iPad。
+  en: |-
+    Offloading camera cards on set or after a shoot is where bad copies hurt the most. Dedicated DIT verification tools are usually expensive; BitMatch is completely free and open source under the MIT license.
+
+    Highlights:
+    - Copies a camera card or folder to multiple drives at once and reads back each destination file for SHA-256 verification by default.
+    - Generates ASC MHL inventories, supports queued transfers, and exports verification reports.
+    - Runs fully offline with no account, ads or tracking on macOS (15.5+, Intel and Apple Silicon) as well as iPhone and iPad.

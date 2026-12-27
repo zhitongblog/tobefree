@@ -90,6 +90,7 @@ tools:
   - sure
   - kokoro-fastapi
   - sglang
+  - ai-panel
 skills:
   - n8n-mcp
   - searxng-mcp

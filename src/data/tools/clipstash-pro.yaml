@@ -1,0 +1,49 @@
+name: ClipStash Pro
+accent: '#8B5CF6'
+initials: CS
+category: utility
+price: free
+license: AGPL-3.0
+website: https://kiku-jw.github.io/ClipStash/
+download: https://apps.apple.com/us/app/clipstash-pro/id6756281955
+repo: https://github.com/kiku-jw/ClipStash
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-27'
+tags:
+  - 剪贴板
+  - 菜单栏
+  - 效率工具
+  - macOS
+  - 本地优先
+  - 开源
+platforms:
+  - macos
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: 轻量开源的 macOS 菜单栏剪贴板历史工具，本地存储可导出 Markdown
+  en: Lightweight open-source macOS menu bar clipboard history app with local-first storage
+description:
+  zh: AGPL-3.0 协议开源的 macOS 菜单栏剪贴板管理工具，支持历史文本搜索、置顶条目、应用排除列表，以及将选中的多条记录导出为本地 Markdown 或纯文本文件。所有记录仅保存在本机，无账号、无广告、无使用统计。
+  en: AGPL-3.0 open-source macOS menu bar app for searching clipboard history, pinning items, excluding sensitive apps and exporting selected clips as local Markdown or text files. Stores everything locally on your Mac with no account, ads or analytics.
+review:
+  zh: |-
+    虽然名字里带「Pro」，但它其实是一款完全免费、AGPL-3.0 开源的轻量 Mac 菜单栏剪贴板历史工具。
+
+    亮点：
+    - 支持快速检索历史文本、置顶常用片段，并可将多条选中记录导出为本地 Markdown 或文本文件。
+    - 隐私友好：可排除密码管理器等敏感应用不记录，也支持一键清空历史，数据完全留在本地。
+    - 无账号、无广告、无内置统计；可在 Mac App Store 直接免费下载签名版（需 macOS 14+），或通过 GitHub 源码自行构建。
+  en: |-
+    Despite the "Pro" in its name, ClipStash Pro is completely free and open source under AGPL-3.0.
+
+    Highlights:
+    - Search earlier copies quickly, pin frequent items, and export selected clips into a local Markdown or text file.
+    - Privacy-friendly: exclude sensitive apps from recording and clear history at any time; everything stays locally on your Mac.
+    - No account, ads or built-in analytics. Install the signed build free from the Mac App Store (macOS 14+) or build from source on GitHub.
