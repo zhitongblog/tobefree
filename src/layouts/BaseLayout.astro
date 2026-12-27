@@ -3,7 +3,16 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../consts';
-import { getLangFromUrl, useTranslations, altLangPath } from '../i18n/utils';
+import {
+  getLangFromUrl,
+  useTranslations,
+  altLangPath,
+  altLangs,
+  isRtl,
+  htmlLangTag,
+  ogLocaleTag,
+  locales,
+} from '../i18n/utils';
 import { trimSeoText } from '../lib/seo';
 
 interface Props {
@@ -17,6 +26,8 @@ interface Props {
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+const rtl = isRtl(lang);
+const htmlLang = htmlLangTag(lang);
 
 const {
   title,
@@ -35,15 +46,13 @@ const metaDescription = trimSeoText(description, lang === 'zh' ? 105 : 158, lang
 
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const ogImage = new URL(image, SITE.url).href;
-const altPath = altLangPath(Astro.url, lang);
-const altHref = new URL(altPath, SITE.url).href;
-const xDefaultHref = lang === 'en' ? canonical : altHref;
-const ogLocale = lang === 'zh' ? 'zh_CN' : 'en_US';
-const ogAltLocale = lang === 'zh' ? 'en_US' : 'zh_CN';
+const xDefaultHref = new URL(altLangPath(Astro.url, lang, 'en'), SITE.url).href;
+const ogLocale = ogLocaleTag(lang);
+const altLocales = altLangs(lang);
 ---
 
 <!doctype html>
-<html lang={lang === 'zh' ? 'zh-CN' : 'en'}>
+<html lang={htmlLang} dir={rtl ? 'rtl' : 'ltr'}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -53,8 +62,13 @@ const ogAltLocale = lang === 'zh' ? 'en_US' : 'zh_CN';
     <link rel="canonical" href={canonical} />
 
     <!-- hreflang -->
-    <link rel="alternate" hreflang={lang === 'zh' ? 'zh-CN' : 'en'} href={canonical} />
-    <link rel="alternate" hreflang={lang === 'zh' ? 'en' : 'zh-CN'} href={altHref} />
+    {locales.map((l) => (
+      <link
+        rel="alternate"
+        hreflang={htmlLangTag(l)}
+        href={new URL(altLangPath(Astro.url, lang, l), SITE.url).href}
+      />
+    ))}
     <link rel="alternate" hreflang="x-default" href={xDefaultHref} />
 
     <!-- Open Graph -->
@@ -68,7 +82,9 @@ const ogAltLocale = lang === 'zh' ? 'en_US' : 'zh_CN';
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={pageTitle} />
     <meta property="og:locale" content={ogLocale} />
-    <meta property="og:locale:alternate" content={ogAltLocale} />
+    {altLocales.map((l) => (
+      <meta property="og:locale:alternate" content={ogLocaleTag(l)} />
+    ))}
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />

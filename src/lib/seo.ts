@@ -4,7 +4,7 @@ import type { CategoryId } from '../consts';
  * Trim text cleanly for SERP <title> or <meta name="description"> without
  * chopping words in half. Preserves visible page copy untouched.
  */
-export function trimSeoText(raw: string, maxChars: number, lang: 'zh' | 'en'): string {
+export function trimSeoText(raw: string, maxChars: number, lang: 'zh' | 'en' | 'ar'): string {
   const text = raw.replace(/\s+/g, ' ').trim();
   if (text.length <= maxChars) return text;
 

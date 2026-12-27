@@ -8,7 +8,7 @@ export const SITE = {
   url: 'https://tobefree.app',
   name: 'To Be Free',
   defaultLocale: 'zh' as const,
-  locales: ['zh', 'en'] as const,
+  locales: ['zh', 'en', 'ar'] as const,
   /** GitHub repo used by the "submit a tool" flow; edit to your repo. */
   repo: 'https://github.com/zhitongblog/tobefree',
   /**
@@ -24,27 +24,28 @@ export type Locale = (typeof SITE.locales)[number];
 export interface LocalizedText {
   zh: string;
   en: string;
+  ar?: string;
 }
 
 /** Tool categories. `id` is used in URLs and data files. */
 export const CATEGORIES = [
-  { id: 'ai', icon: '🤖', label: { zh: 'AI · 大模型', en: 'AI & LLM' } },
-  { id: 'productivity', icon: '✍️', label: { zh: '效率 · 笔记', en: 'Productivity' } },
-  { id: 'creative', icon: '🎨', label: { zh: '创意 · 设计', en: 'Creative' } },
-  { id: 'media', icon: '🎬', label: { zh: '音频 · 视频', en: 'Audio & Video' } },
-  { id: 'dev', icon: '⌨️', label: { zh: '开发 · 编程', en: 'Developer' } },
-  { id: 'utility', icon: '🧰', label: { zh: '系统 · 实用', en: 'Utilities' } },
-  { id: 'privacy', icon: '🛡️', label: { zh: '隐私 · 安全', en: 'Privacy' } },
-  { id: 'office', icon: '📄', label: { zh: '办公 · 文档', en: 'Office' } },
-  { id: 'browser', icon: '🌐', label: { zh: '浏览器 · 上网', en: 'Browsers' } },
-  { id: 'network', icon: '📡', label: { zh: '下载 · 网络', en: 'Downloads & Network' } },
-  { id: 'chat', icon: '💬', label: { zh: '通讯 · 会议', en: 'Chat & Meetings' } },
-  { id: 'remote', icon: '🖥️', label: { zh: '远程 · 传输', en: 'Remote & Transfer' } },
-  { id: 'selfhosted', icon: '🏠', label: { zh: '自建 · 服务器', en: 'Self-hosted' } },
-  { id: 'learning', icon: '📚', label: { zh: '学习 · 科研', en: 'Learning & Science' } },
-  { id: 'cad', icon: '📐', label: { zh: '工程 · CAD', en: 'Engineering & CAD' } },
-  { id: 'finance', icon: '💰', label: { zh: '财务 · 记账', en: 'Finance' } },
-  { id: 'gaming', icon: '🎮', label: { zh: '游戏 · 模拟器', en: 'Gaming' } },
+  { id: 'ai', icon: '🤖', label: { zh: 'AI · 大模型', en: 'AI & LLM', ar: 'الذكاء الاصطناعي' } },
+  { id: 'productivity', icon: '✍️', label: { zh: '效率 · 笔记', en: 'Productivity', ar: 'الإنتاجية والملاحظات' } },
+  { id: 'creative', icon: '🎨', label: { zh: '创意 · 设计', en: 'Creative', ar: 'الإبداع والتصميم' } },
+  { id: 'media', icon: '🎬', label: { zh: '音频 · 视频', en: 'Audio & Video', ar: 'الصوت والفيديو' } },
+  { id: 'dev', icon: '⌨️', label: { zh: '开发 · 编程', en: 'Developer', ar: 'التطوير والبرمجة' } },
+  { id: 'utility', icon: '🧰', label: { zh: '系统 · 实用', en: 'Utilities', ar: 'أدوات النظام' } },
+  { id: 'privacy', icon: '🛡️', label: { zh: '隐私 · 安全', en: 'Privacy', ar: 'الخصوصية والأمان' } },
+  { id: 'office', icon: '📄', label: { zh: '办公 · 文档', en: 'Office', ar: 'المكتب والمستندات' } },
+  { id: 'browser', icon: '🌐', label: { zh: '浏览器 · 上网', en: 'Browsers', ar: 'المتصفحات' } },
+  { id: 'network', icon: '📡', label: { zh: '下载 · 网络', en: 'Downloads & Network', ar: 'التحميل والشبكات' } },
+  { id: 'chat', icon: '💬', label: { zh: '通讯 · 会议', en: 'Chat & Meetings', ar: 'المحادثات والاجتماعات' } },
+  { id: 'remote', icon: '🖥️', label: { zh: '远程 · 传输', en: 'Remote & Transfer', ar: 'التحكم عن بُعد والنقل' } },
+  { id: 'selfhosted', icon: '🏠', label: { zh: '自建 · 服务器', en: 'Self-hosted', ar: 'الاستضافة الذاتية' } },
+  { id: 'learning', icon: '📚', label: { zh: '学习 · 科研', en: 'Learning & Science', ar: 'التعلم والعلوم' } },
+  { id: 'cad', icon: '📐', label: { zh: '工程 · CAD', en: 'Engineering & CAD', ar: 'الهندسة و CAD' } },
+  { id: 'finance', icon: '💰', label: { zh: '财务 · 记账', en: 'Finance', ar: 'المالية والمحاسبة' } },
+  { id: 'gaming', icon: '🎮', label: { zh: '游戏 · 模拟器', en: 'Gaming', ar: 'الألعاب والمحاكيات' } },
 ] as const;
 
 export type CategoryId = (typeof CATEGORIES)[number]['id'];
@@ -297,13 +298,13 @@ export const CATEGORY_SEO: Record<CategoryId, {
 
 /** The "freedom" badges — what makes a tool truly free & burden-free. */
 export const BADGES = [
-  { id: 'open-source', icon: '🔓', label: { zh: '开源', en: 'Open Source' } },
-  { id: 'no-ads', icon: '🚫', label: { zh: '无广告', en: 'No Ads' } },
-  { id: 'no-tracking', icon: '🕶️', label: { zh: '无追踪', en: 'No Tracking' } },
-  { id: 'offline', icon: '📴', label: { zh: '离线可用', en: 'Offline' } },
-  { id: 'no-signup', icon: '🎫', label: { zh: '无需注册', en: 'No Sign-up' } },
-  { id: 'cross-platform', icon: '💠', label: { zh: '跨平台', en: 'Cross-platform' } },
-  { id: 'self-hostable', icon: '🏠', label: { zh: '可自建', en: 'Self-hostable' } },
+  { id: 'open-source', icon: '🔓', label: { zh: '开源', en: 'Open Source', ar: 'مفتوح المصدر' } },
+  { id: 'no-ads', icon: '🚫', label: { zh: '无广告', en: 'No Ads', ar: 'بدون إعلانات' } },
+  { id: 'no-tracking', icon: '🕶️', label: { zh: '无追踪', en: 'No Tracking', ar: 'بدون تتبع' } },
+  { id: 'offline', icon: '📴', label: { zh: '离线可用', en: 'Offline', ar: 'يعمل دون إنترنت' } },
+  { id: 'no-signup', icon: '🎫', label: { zh: '无需注册', en: 'No Sign-up', ar: 'بدون تسجيل' } },
+  { id: 'cross-platform', icon: '💠', label: { zh: '跨平台', en: 'Cross-platform', ar: 'متعدد المنصات' } },
+  { id: 'self-hostable', icon: '🏠', label: { zh: '可自建', en: 'Self-hostable', ar: 'قابل للاستضافة الذاتية' } },
 ] as const;
 
 export type BadgeId = (typeof BADGES)[number]['id'];
@@ -311,13 +312,13 @@ export const BADGE_IDS = BADGES.map((b) => b.id) as [BadgeId, ...BadgeId[]];
 
 /** Supported platforms. */
 export const PLATFORMS = [
-  { id: 'windows', icon: '🪟', label: { zh: 'Windows', en: 'Windows' } },
-  { id: 'macos', icon: '🍎', label: { zh: 'macOS', en: 'macOS' } },
-  { id: 'linux', icon: '🐧', label: { zh: 'Linux', en: 'Linux' } },
-  { id: 'web', icon: '🌐', label: { zh: '网页', en: 'Web' } },
-  { id: 'ios', icon: '📱', label: { zh: 'iOS', en: 'iOS' } },
-  { id: 'android', icon: '🤖', label: { zh: 'Android', en: 'Android' } },
-  { id: 'cli', icon: '⌨️', label: { zh: '命令行', en: 'CLI' } },
+  { id: 'windows', icon: '🪟', label: { zh: 'Windows', en: 'Windows', ar: 'Windows' } },
+  { id: 'macos', icon: '🍎', label: { zh: 'macOS', en: 'macOS', ar: 'macOS' } },
+  { id: 'linux', icon: '🐧', label: { zh: 'Linux', en: 'Linux', ar: 'Linux' } },
+  { id: 'web', icon: '🌐', label: { zh: '网页', en: 'Web', ar: 'الويب' } },
+  { id: 'ios', icon: '📱', label: { zh: 'iOS', en: 'iOS', ar: 'iOS' } },
+  { id: 'android', icon: '🤖', label: { zh: 'Android', en: 'Android', ar: 'Android' } },
+  { id: 'cli', icon: '⌨️', label: { zh: '命令行', en: 'CLI', ar: 'سطر الأوامر' } },
 ] as const;
 
 export type PlatformId = (typeof PLATFORMS)[number]['id'];
@@ -329,8 +330,8 @@ export type PriceModel = (typeof PRICE_MODELS)[number];
 
 /** Kinds in the Skills & MCP module. */
 export const SKILL_KINDS = [
-  { id: 'mcp', icon: '🔌', label: { zh: 'MCP 服务', en: 'MCP Server' } },
-  { id: 'skill', icon: '✨', label: { zh: '技能', en: 'Skill' } },
+  { id: 'mcp', icon: '🔌', label: { zh: 'MCP 服务', en: 'MCP Server', ar: 'خادم MCP' } },
+  { id: 'skill', icon: '✨', label: { zh: '技能', en: 'Skill', ar: 'مهارة' } },
 ] as const;
 export type SkillKind = (typeof SKILL_KINDS)[number]['id'];
 export const skillKindById = Object.fromEntries(SKILL_KINDS.map((k) => [k.id, k]));
@@ -352,6 +353,6 @@ export const categoryById = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]))
 export const badgeById = Object.fromEntries(BADGES.map((b) => [b.id, b]));
 export const platformById = Object.fromEntries(PLATFORMS.map((p) => [p.id, p]));
 
-export function pick<T extends { zh: string; en: string }>(text: T, locale: Locale): string {
-  return text[locale] ?? text.zh;
+export function pick<T extends { zh: string; en: string; ar?: string }>(text: T, locale: Locale): string {
+  return text[locale] ?? text.en ?? text.zh;
 }

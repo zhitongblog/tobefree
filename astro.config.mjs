@@ -87,6 +87,7 @@ function buildLastmodMap() {
     if (cat) catLatest.set(cat, bump(catLatest.get(cat), d));
     map.set(`/zh/tools/${slug}/`, d);
     map.set(`/en/tools/${slug}/`, d);
+    map.set(`/ar/tools/${slug}/`, d);
   }
 
   /** @type {Map<string, string>} */
@@ -99,6 +100,7 @@ function buildLastmodMap() {
     skillsLatest = bump(skillsLatest, d);
     map.set(`/zh/skills/${slug}/`, d);
     map.set(`/en/skills/${slug}/`, d);
+    map.set(`/ar/skills/${slug}/`, d);
   }
 
   let colsLatest = siteLatest;
@@ -109,14 +111,16 @@ function buildLastmodMap() {
     colsLatest = bump(colsLatest, d);
     map.set(`/zh/collections/${slug}/`, d);
     map.set(`/en/collections/${slug}/`, d);
+    map.set(`/ar/collections/${slug}/`, d);
   }
 
   for (const [cat, d] of catLatest.entries()) {
     map.set(`/zh/category/${cat}/`, d);
     map.set(`/en/category/${cat}/`, d);
+    map.set(`/ar/category/${cat}/`, d);
   }
 
-  for (const lang of ['zh', 'en']) {
+  for (const lang of ['zh', 'en', 'ar']) {
     map.set(`/${lang}/`, siteLatest);
     map.set(`/${lang}/tools/`, siteLatest);
     map.set(`/${lang}/skills/`, skillsLatest);
@@ -134,7 +138,7 @@ export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'ignore',
   i18n: {
-    locales: ['zh', 'en'],
+    locales: ['zh', 'en', 'ar'],
     defaultLocale: 'zh',
     routing: {
       prefixDefaultLocale: true,
@@ -148,6 +152,7 @@ export default defineConfig({
         locales: {
           zh: 'zh-CN',
           en: 'en',
+          ar: 'ar',
         },
       },
       serialize(item) {

@@ -1,14 +1,14 @@
 ---
 import ThemeToggle from './ThemeToggle.astro';
 import Logo from './Logo.astro';
-import { getLangFromUrl, useTranslations, localizedPath, altLangPath } from '../i18n/utils';
+import { getLangFromUrl, useTranslations, localizedPath, altLangPath, altLangs, localeLabel } from '../i18n/utils';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const path = Astro.url.pathname;
 
 const nav = [
-  { href: localizedPath(lang, ''), label: t('nav.home'), match: /^\/(zh|en)\/?$/ },
+  { href: localizedPath(lang, ''), label: t('nav.home'), match: /^\/(zh|en|ar)\/?$/ },
   { href: localizedPath(lang, 'tools'), label: t('nav.tools'), match: /\/(tools|category)/ },
   { href: localizedPath(lang, 'collections'), label: t('nav.collections'), match: /\/collections/ },
   { href: localizedPath(lang, 'starter-pack'), label: t('nav.starter'), match: /\/starter-pack/ },
@@ -18,7 +18,7 @@ const nav = [
   { href: localizedPath(lang, 'about'), label: t('nav.about'), match: /\/about/ },
 ];
 const submitHref = localizedPath(lang, 'submit');
-const altHref = altLangPath(Astro.url, lang);
+const otherLangs = altLangs(lang);
 
 const isActive = (re: RegExp) => re.test(path);
 ---
@@ -40,7 +40,13 @@ const isActive = (re: RegExp) => re.test(path);
 
     <div class="actions">
       <a class="nav-link submit" href={submitHref}>{t('nav.submit')}</a>
-      <a class="lang" href={altHref} aria-label="Switch language">{t('lang.switch')}</a>
+      <div class="lang-group" role="group" aria-label="Switch language">
+        {otherLangs.map((l) => (
+          <a class="lang" href={altLangPath(Astro.url, lang, l)} hreflang={l === 'zh' ? 'zh-CN' : l}>
+            {localeLabel(l)}
+          </a>
+        ))}
+      </div>
       <ThemeToggle />
     </div>
   </div>
@@ -114,13 +120,19 @@ const isActive = (re: RegExp) => re.test(path);
     color: var(--accent-ink);
     font-weight: 600;
   }
+  .lang-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
   .lang {
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     font-weight: 600;
     color: var(--text-soft);
-    padding: 0.35rem 0.6rem;
+    padding: 0.32rem 0.55rem;
     border-radius: 999px;
     border: 1px solid var(--border);
+    white-space: nowrap;
   }
   .lang:hover {
     color: var(--accent-ink);

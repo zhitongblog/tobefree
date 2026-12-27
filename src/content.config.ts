@@ -5,16 +5,19 @@ import { CATEGORY_IDS, BADGE_IDS, PLATFORM_IDS, PRICE_MODELS, SUPPORTER_KINDS } 
 const localized = z.object({
   zh: z.string(),
   en: z.string(),
+  ar: z.string().optional(),
 });
 
 const localizedList = z.object({
   zh: z.array(z.string()),
   en: z.array(z.string()),
+  ar: z.array(z.string()).optional(),
 });
 
 const localizedFaq = z.object({
   zh: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   en: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+  ar: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
 });
 
 /** Optional URL that also accepts an empty string (treated as "not set"). */

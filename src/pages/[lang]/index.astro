@@ -45,7 +45,7 @@ const jsonLd = [
     name: SITE.name,
     url: abs(localizedPath(lang, '')),
     description: t('site.description'),
-    inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+    inLanguage: lang === 'zh' ? 'zh-CN' : lang === 'ar' ? 'ar' : 'en',
     potentialAction: {
       '@type': 'SearchAction',
       target: {
@@ -74,6 +74,10 @@ const pageSeo = {
     title: 'Free, Ad-Free Software Directory',
     description: `To Be Free curates ${all.length} genuinely free, ad-free, no-tracking software tools and ${skillsCount} open-source MCP servers & Agent Skills.`,
   },
+  ar: {
+    title: 'دليل البرامج المجانية بدون إعلانات',
+    description: `يجمع To Be Free بين ${all.length} أداة مجانية حقًا بدون إعلانات أو تتبع و${skillsCount} من خوادم MCP ومهارات الوكلاء مفتوحة المصدر.`,
+  },
 }[lang];
 ---
 
@@ -87,7 +91,7 @@ const pageSeo = {
       <div class="cta">
         <a class="btn btn-primary" href={localizedPath(lang, 'tools')}>{t('hero.cta.browse')} →</a>
         <a class="btn btn-ghost" href={localizedPath(lang, 'starter-pack')}>
-          🚀 {lang === 'zh' ? '一键装机清单' : 'PC Starter Pack'}
+          🚀 {lang === 'zh' ? '一键装机清单' : lang === 'ar' ? 'حزمة البداية' : 'PC Starter Pack'}
         </a>
         <a class="btn btn-ghost" href={localizedPath(lang, 'about')}>{t('hero.cta.about')}</a>
       </div>
