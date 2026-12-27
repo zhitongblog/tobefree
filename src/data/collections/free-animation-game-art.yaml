@@ -1,9 +1,11 @@
 title:
   zh: 免费动画、游戏引擎与像素美术工具
   en: Free Animation, Game Engine and Pixel Art Tools
+  ar: "أدوات الرسوم المتحركة ومحركات الألعاب وفن البكسل المجانية"
 description:
   zh: 七款免费的二维动画、像素绘图、游戏引擎与三维创作软件，作品商用不分成、导出无水印、不按收入抽成。
   en: Seven free tools for 2D animation, pixel art, game engines and 3D creation — commercial use takes no revenue share, exports carry no watermark, and nothing is charged against your earnings.
+  ar: "أدوات مجانية للرسوم المتحركة ثنائية الأبعاد وفن البكسل ومحركات الألعاب والتصميم ثلاثي الأبعاد بدون نسبة أرباح أو علامات مائية."
 intro:
   zh: 做内容的工具里，收费方式最伤人的不是买断也不是订阅，是分成 —— 游戏卖得越好抽得越多，成功反而变成成本。这份清单里的工具没有这一层：Godot 是 MIT 协议，你赚多少都是你的；Blender 背后是基金会；OpenToonz 做过商业动画长片之后被开源出来。按创作类型分四类：二维动画、像素美术、游戏引擎、三维。
   en: "In creative tooling the most painful pricing is not a one-off purchase or a subscription but revenue share — the better the game sells, the more is taken, so success itself becomes a cost. Nothing here has that layer: Godot is MIT-licensed and what you earn is yours, Blender sits behind a foundation, and OpenToonz was open-sourced after shipping commercial feature animation. The list sorts four ways — 2D animation, pixel art, game engines and 3D."

@@ -1,9 +1,11 @@
 title:
   zh: Loom / Screen Studio 免费开源录屏替代
   en: Free Open-Source Loom & Screen Studio Alternatives
+  ar: "بدائل مجانية ومفتوحة المصدر لـ Loom و Screen Studio"
 description:
   zh: 6 款无水印、不限时长、无需登录云账号的免费开源录屏与 GIF 制作工具，覆盖 Windows、macOS、Linux 全平台。
   en: 6 open-source, watermark-free screen recorders and GIF editors replacing Loom and Screen Studio across Windows, macOS, and Linux — unlimited length, local files, zero login.
+  ar: "6 مسجلات شاشة ومحررات GIF مجانية بدون علامة مائية لاستبدال Loom و Screen Studio بمدة غير محدودة وملفات محلية."
 intro:
   zh: Loom 免费版限制 5 分钟时长和 25 条视频上限，Screen Studio 则是高价买断/订阅软件。日常录课程、录产品演示、录 Bug 复现动图，其实完全没必要为录屏交月租——这 6 款开源工具按 Windows、macOS、Linux 和场景精准覆盖，录完直接存本地，不限时长不加水印。
   en: Loom caps free recordings at 5 minutes and 25 videos, while polished desktop recorders charge hefty fees. Whether you are recording tutorials, product demos, or quick bug-report GIFs, these 6 open-source recorders save clean local files with zero time limits or watermarks.

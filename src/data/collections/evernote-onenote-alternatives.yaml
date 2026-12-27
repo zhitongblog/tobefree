@@ -1,9 +1,11 @@
 title:
   zh: 印象笔记 / OneNote 免费本地笔记替代
   en: Free Evernote & OneNote Alternatives (Local-First)
+  ar: "بدائل مجانية لـ Evernote و OneNote (محلية بالكامل)"
 description:
   zh: 10 款把笔记存在本地硬盘、无开屏广告、支持 Markdown 与双向链接的免费笔记软件，彻底告别印象笔记弹窗广告与限设备同步。
   en: 10 local-first, ad-free note-taking alternatives to Evernote and OneNote — keep Markdown notes on your own disk with no device limits or upgrade pop-ups.
+  ar: "10 بدائل مجانية لتدوين الملاحظات بدون إعلانات تحفظ ملفات Markdown على جهازك دون حدود للأجهزة أو نوافذ الترقية."
 intro:
   zh: 印象笔记免费版限 2 台设备、广告满天飞，OneNote 则把笔记绑死在微软私有云格式里难迁移。写给未来十年的知识库，最核心的标准只有两条：**数据存在你自己能打开的本地文件里，软件本身干净不打扰**。这 10 款涵盖纯本地 Markdown、开源加密同步、大纲双链和手写 PDF 笔记。
   en: Evernote’s free tier is cramped with device caps and upgrade pop-ups, while OneNote locks notebooks into proprietary cloud sync. Notes you expect to read ten years from now belong in open, local-first files inside calm, ad-free apps — spanning Markdown vaults, encrypted sync, outliners, and stylus notebooks.

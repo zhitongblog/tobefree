@@ -1,9 +1,11 @@
 title:
   zh: 免费离线地图与导航 App
   en: Free Offline Maps and Navigation Apps
+  ar: "أفضل الخرائط وتطبيقات الملاحة المجانية دون إنترنت"
 description:
   zh: 基于 OpenStreetMap 的免费离线地图、野外测绘与卫星定位工具，数据存在手机里，断网能搜能导航，不收集位置历史。
   en: Free OpenStreetMap-based offline maps, fieldwork GIS, and GNSS utilities that store data on your device, work without a connection, and collect no location history.
+  ar: "خرائط دون إنترنت مبنية على OpenStreetMap وأدوات GIS تحفظ البيانات على جهازك وتعمل بدون اتصال أو تتبع للموقع."
 intro:
   zh: 商业地图的免费是有代价的：你每搜一个地址、每走一条路线，这些记录都回到服务器上，构成一份相当完整的行踪档案。出国不开漫游、进山没信号这些场景它还直接用不了。基于 OpenStreetMap 的方案换了个结构 —— 地图按区域下载到本机，之后搜索、算路线、语音导航全在设备上完成，飞行模式下照常工作。三款同源，OpenStreetMap 的数据、同一支代码的两次分叉，差别在治理和功能深度。
   en: 'Free commercial maps have a price: every address you search and every route you take returns to a server, adding up to a fairly complete record of your movements. They also simply stop working abroad without roaming or in the mountains without signal. OpenStreetMap-based apps change the structure — maps download by region, then search, routing and voice guidance all run on the device, airplane mode included. The three here share ancestry: OpenStreetMap data and two forks of one code base, differing in governance and depth.'

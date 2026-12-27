@@ -1,9 +1,11 @@
 title:
   zh: 免费 OCR 文字识别工具
   en: Free OCR Tools
+  ar: "أفضل أدوات التعرف الضوئي على النصوص (OCR) المجانية"
 description:
   zh: 本机运行的免费开源 OCR 与文档解析工具，覆盖截图取字、扫描件转可搜索 PDF、公式表格转 Markdown，图片不上传、不限次数。
   en: Free local open-source OCR and document parsing tools — screenshot text capture, searchable PDFs, and formula/table-to-Markdown conversion with no cloud uploads or usage caps.
+  ar: "أدوات OCR وتحليل مستندات مجانية ومفتوحة المصدر محليًا لاستخراج النصوص وإنشاء ملفات PDF قابلة للبحث دون رفعها للسحابة."
 intro:
   zh: 在线 OCR 网站有三件事叠在一起：每天限几张、要注册、图片要传上去。处理合同、证件、病历、内部文档的时候，第三件事本身就是问题——你没法确认那张图之后去了哪儿。本机 OCR 把这三条同时消掉：断网可用、不限次数、图片不出本机。这份清单按流程分三段：从屏幕上取字、把扫描件变成可搜索的文档、把文档批量归档进检索系统。
   en: 'Online OCR sites stack three problems: a daily page limit, a sign-up, and your image travelling to their server. For contracts, identity documents, medical records or internal paperwork, the third is a problem by itself — you cannot verify where that image went afterwards. Local OCR removes all three at once: offline, unlimited, and nothing leaves the machine. This list follows the workflow in three stages — pulling text off the screen, turning scans into searchable documents, and filing documents into a searchable archive.'

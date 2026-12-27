@@ -1,9 +1,11 @@
 title:
   zh: 免费排版与字体制作工具
   en: Free Typesetting and Font Tools
+  ar: "أفضل أدوات التنضيد والخطوط والنشر المكتبي المجانية"
 description:
   zh: 五款免费的排版系统、字体编辑器、桌面出版与文档转换工具，输出 PDF 无水印，不按页数或导出次数收费。
   en: Five free tools for typesetting, font editing, desktop publishing and document conversion — PDF output with no watermark and no charge by page count or export.
+  ar: "أدوات مجانية للتنضيد وتحرير الخطوط والنشر المكتبي وتحويل المستندات إلى PDF بدون علامات مائية أو رسوم."
 intro:
   zh: 排版这件事长期只有两个极端：Word 那类所见即所得，好上手但复杂文档一改就乱；LaTeX 排版质量最好，但编译一次几十秒、报错信息晦涩、语法要学很久。Typst 是这两年出现的第三条路，语法接近普通标记语言，编译是秒级的，排版质量对得起学术论文。这份清单按用途分四类：标记式排版、桌面出版、格式转换、字体制作。
   en: "Typesetting has long had only two poles: the Word style, easy to start with but liable to fall apart when a complex document is edited, and LaTeX, unmatched in output quality but slow to compile, cryptic in its errors and long to learn. Typst appeared in the last couple of years as a third path, with syntax close to an ordinary markup language, compilation in seconds, and output good enough for academic papers. The list sorts four ways — markup typesetting, desktop publishing, format conversion and font creation."

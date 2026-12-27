@@ -1,9 +1,11 @@
 title:
   zh: "免费 Office 办公软件推荐"
   en: "Free Office Software"
+  ar: "أفضل برامج المكتب المجانية"
 description:
   zh: "九款免费办公软件，覆盖文档、表格、演示、PDF 阅读与页面处理、流程图和文档排版，能打开和保存 docx、xlsx、pptx，不需要订阅。"
   en: "Nine free office tools covering documents, spreadsheets, slides, PDF reading and page handling, diagrams and typesetting — they open and save docx, xlsx and pptx, with no subscription."
+  ar: "حزم مكتبية مجانية للمستندات والجداول والعروض التقديمية وقراءة PDF والمخططات تدعم docx و xlsx و pptx بدون اشتراك."
 intro:
   zh: "Microsoft Office 现在的主推形态是 Microsoft 365，按年订阅，停止续费后文档还在，编辑功能没了。多数人的实际需求没这么大：打开别人发来的 docx，改几处，存回原格式发回去；做一张表；改一份 PPT；看 PDF、拆几页。这份清单按这些需求配：两个完整办公套件负责 Word、Excel、PowerPoint 的活，PDF 阅读器和页面工具负责 Acrobat 的活，draw.io 负责 Visio 的活，再加上 Pandoc 和 Typst 两个写作与排版工具。格式兼容是换软件时最大的顾虑，下面的问答里单独说。"
   en: "Microsoft Office is now sold mainly as Microsoft 365, a yearly subscription; stop paying and the documents remain but editing goes away. Most people need far less: open a docx someone sent, change a few lines, save it back in the same format; build a spreadsheet; fix a slide deck; read a PDF and pull out a few pages. This list is matched to those jobs — two full office suites for Word, Excel and PowerPoint work, PDF readers and page tools for the Acrobat work, draw.io for the Visio work, and Pandoc and Typst for writing and typesetting. Format compatibility is the biggest worry when switching, and the FAQ below takes it on directly."

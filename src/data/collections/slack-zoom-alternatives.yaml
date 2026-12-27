@@ -1,9 +1,11 @@
 title:
   zh: Slack / Zoom / Teams 免费开源团队沟通与会议替代
   en: Free Open-Source Slack & Zoom Alternatives
+  ar: "بدائل مجانية ومفتوحة المصدر لـ Slack و Zoom"
 description:
   zh: 8 款不限 90 天消息历史、不限 40 分钟会议时长的开源团队聊天与视频会议工具，支持免注册开会或团队私有化自建。
   en: 8 open-source team chat and video meeting alternatives to Slack, Zoom, and Teams — no 90-day message deletion, no 40-minute meeting cutoffs, self-hostable and private.
+  ar: "8 بدائل مفتوحة المصدر لدردشة الفرق واجتماعات الفيديو بدون حذف الرسائل بعد 90 يومًا أو قطع الاجتماع بعد 40 دقيقة."
 intro:
   zh: Slack 免费版只保留 90 天历史消息，Zoom 免费版开满 40 分钟强制踢人，商业 IM 还会把整个公司的沟通沉淀锁在厂商云里。这 8 款开源沟通与视频会议工具既支持免费使用，也支持一条 Docker 命令私有化自建：历史消息永久留存、视频会议不限时、甚至打开链接免注册就能开会。
   en: Slack hides messages older than 90 days on its free plan, and Zoom cuts group calls at 40 minutes. These 8 open-source chat and conferencing tools keep your full history forever, remove meeting timers, and let teams self-host or spin up account-free browser calls in seconds.

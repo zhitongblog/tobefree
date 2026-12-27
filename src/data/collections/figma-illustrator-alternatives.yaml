@@ -1,9 +1,11 @@
 title:
   zh: Figma / Illustrator 免费开源设计替代
   en: Free Open-Source Figma & Illustrator Alternatives
+  ar: "بدائل مجانية ومفتوحة المصدر لـ Figma و Illustrator"
 description:
   zh: 7 款免费开源的 UI 原型设计、矢量插画与白板工具，支持自建部署、标准 SVG 与离线编辑，告别 Figma 席位涨价与 Adobe 订阅。
   en: 7 free UI design, vector illustration, and diagramming alternatives to Figma and Adobe Illustrator — open SVG standards, offline capability, and self-hosting with zero seat fees.
+  ar: "7 بدائل مجانية لتصميم الواجهات والرسوم المتجهية والمخططات بمعايير SVG المفتوحة والعمل دون إنترنت والاستضافة الذاتية."
 intro:
   zh: UI 与矢量设计长期被 Adobe Illustrator 的昂贵订阅和 Figma 的团队席位收费牢牢锁死，一旦停费连自己的设计稿都难顺畅交接。这里把 UI 界面协作、专业矢量排版、免费 Sketch/Figma 文件打开工具以及手绘线框白板一次配齐，个人与小团队都能零成本出图。
   en: UI and vector design are heavily locked behind Adobe subscriptions and Figma’s per-seat Dev Mode fees. This collection pairs open-source UI prototyping, pro-grade SVG illustration, native offline Figma-file viewers, and fast wireframe whiteboards so solo makers and teams own their design files.

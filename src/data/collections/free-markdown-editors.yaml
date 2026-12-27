@@ -1,9 +1,11 @@
 title:
   zh: 免费 Markdown 编辑器推荐
   en: Free Markdown Editors
+  ar: "أفضل محررات Markdown المجانية"
 description:
   zh: 八款免费的 Markdown 写作工具：三款专注写作的编辑器、四款以 Markdown 为底的笔记软件，外加一个把 Markdown 转成 Word、PDF、EPUB 的格式转换器。
   en: "Eight free Markdown tools: three editors built for writing, four note apps built on Markdown, and a converter that turns Markdown into Word, PDF and EPUB."
+  ar: "أدوات Markdown مجانية تشمل محررات للكتابة وتطبيقات ملاحظات ومحولات إلى Word و PDF و EPUB."
 intro:
   zh: Markdown 的好处在文件本身：一个 .md 就是纯文本，任何编辑器都能打开，能进 Git 做版本管理，软件停更了文件照样能读。Typora 曾经是很多人的默认选择，2021 年 11 月发布 1.0 正式版后改为付费，只给 15 天试用。这份清单里的工具都免费，其中多数开源。分两类：专心写一篇东西的编辑器，和管理大量笔记的知识库。另外收了 Pandoc，Markdown 写完要交 Word 或出 PDF 时用得上。
   en: "The value of Markdown is in the file itself: a .md file is plain text that any editor opens, that versions in Git, and that stays readable after the software is gone. Typora was the default for many people until it left beta with version 1.0 in November 2021 and became paid, with a 15-day trial. Everything on this list is free, and most of it is open source. It falls into two groups: editors for writing one piece, and knowledge bases for managing many notes. Pandoc is included too, for when Markdown has to be delivered as Word or PDF."

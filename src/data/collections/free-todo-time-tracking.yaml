@@ -1,9 +1,11 @@
 title:
   zh: 免费待办与时间管理工具
   en: Free Task and Time Tracking Tools
+  ar: "أفضل أدوات إدارة المهام وتتبع الوقت المجانية"
 description:
   zh: 五款免费的待办清单、看板、习惯打卡与时间统计工具，不限任务数、不按人头收费，数据存本机或自建服务器。
   en: Five free tools for task lists, kanban boards, habit tracking and time statistics — no task limits, no per-seat pricing, and data kept locally or on your own server.
+  ar: "أدوات مجانية لقوائم المهام ولوحات كانبان وتتبع العادات وإحصاءات الوقت بدون حدود للمهام وتحفظ بياناتك محليًا."
 intro:
   zh: 待办类软件的免费版限制方式很固定：任务数量上限、提醒功能要付费、附件大小限制、协作人数超过三个就要升级。这些限制都不贵，但叠在一起足够让人每年付一笔。这份清单里的工具要么完全本地，要么可以自建在自己的服务器上，不限任务数也不按人头收费。按用途分四类：个人待办、团队看板、习惯养成、时间统计。
   en: "Free tiers in task software restrict along fixed lines: a cap on tasks, reminders behind payment, attachment size limits, and an upgrade prompt past three collaborators. None of it is expensive individually, and together it is enough to extract an annual payment. Everything here is either fully local or self-hostable, with no task cap and no per-seat billing. The list sorts four ways — personal tasks, team boards, habits and time statistics."

@@ -1,9 +1,11 @@
 title:
   zh: 免费电子书阅读与管理软件
   en: Free Ebook Readers and Library Managers
+  ar: "أفضل قارئات الكتب الإلكترونية وإدارة المكتبات المجانية"
 description:
   zh: 六款免费的电子书管理、格式转换、阅读器与文献工具，书存在你自己的硬盘上，不绑定任何书店账号。
   en: Six free tools for ebook management, format conversion, reading and references — books stay on your own disk, tied to no bookstore account.
+  ar: "أدوات مجانية لإدارة الكتب الإلكترونية وتحويل صيغها وقراءتها وحفظ المراجع على جهازك دون الارتباط بمتجر كتب."
 intro:
   zh: 在商业书店买的电子书通常不是一本书，是一份使用许可：带 DRM、只能在那家的 App 里打开、账号没了书也没了、书店下架之后已经买的版本可能被静默替换。这份清单里的工具处理的是另一种电子书 —— 你自己手上的无 DRM 文件、公版书、扫描件、PDF 论文。按流程分四段：管理与转换、桌面阅读、墨水屏设备、文献引用。
   en: "An ebook bought from a commercial store is usually not a book but a licence: wrapped in DRM, openable only in that vendor's app, gone when the account is, and liable to be silently replaced when an edition is withdrawn. The tools here deal with the other kind of ebook — DRM-free files you hold, public domain works, scans, PDF papers. The list runs through management and conversion, desktop reading, e-ink devices, and citation."

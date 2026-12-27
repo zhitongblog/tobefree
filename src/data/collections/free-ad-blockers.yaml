@@ -1,9 +1,11 @@
 title:
   zh: 免费广告拦截工具推荐
   en: Free Ad Blockers
+  ar: "أفضل أدوات حجب الإعلانات والتتبع المجانية"
 description:
   zh: 九款免费广告与追踪拦截工具，分浏览器扩展、自带拦截的浏览器、全屋 DNS 过滤和无广告视频客户端四类，全部开源，不卖「白名单」。
   en: Nine free ad and tracker blockers in four groups — browser extensions, browsers with blocking built in, network-wide DNS filtering and an ad-free video client — all open source, with no paid whitelisting.
+  ar: "مانعات إعلانات وتتبع مجانية ومفتوحة المصدر تشمل إضافات المتصفح والمتصفحات المدمجة وحجب DNS على مستوى الشبكة بدون قوائم بيضاء مدفوعة."
 intro:
   zh: 广告拦截发生在三个位置，能力各不相同。浏览器扩展看得到网页内容，能拦同一域名下的广告元素，但只管这一个浏览器。DNS 过滤装在局域网里，电视、手机 App、游戏机一起生效，但只认域名，和正文同域名的广告拦不掉。第三种是换客户端，比如用 NewPipe 看视频，广告模块压根不加载。Chrome 转到 Manifest V3 之后，扩展能调用的拦截接口被收窄，完整版 uBlock Origin 在 Chrome 上已经装不了，只剩功能受限的 uBlock Origin Lite。想继续用完整拦截，要么换 Firefox 系浏览器，要么用把拦截做进浏览器本体的 Brave 或 Cromite。
   en: Ad blocking happens in three places, each with different reach. A browser extension sees page content and can remove ad elements served from the same domain, but only inside that one browser. DNS filtering runs on your local network and covers TVs, phone apps and consoles at once, but it only sees domain names, so ads from the same domain as the content get through. The third route is a different client — watch video in NewPipe and the ad module never loads. Since Chrome moved to Manifest V3, the blocking APIs available to extensions have narrowed, and the full uBlock Origin can no longer be installed on Chrome, leaving only the more limited uBlock Origin Lite. To keep full blocking, move to a Firefox-based browser or to Brave or Cromite, which build blocking into the browser itself.

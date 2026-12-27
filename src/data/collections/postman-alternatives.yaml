@@ -1,9 +1,11 @@
 title:
   zh: Postman 免费离线开源 API 调试替代
   en: Free Offline Open-Source Postman Alternatives
+  ar: "بدائل مجانية ومفتوحة المصدر لـ Postman دون إنترنت"
 description:
   zh: 6 款拒绝强制云登录的开源 API 调试与抓包工具，接口集合直接以纯文本文件存进 Git 仓库，断网可用、团队免费共享。
   en: 6 open-source, offline-first alternatives to Postman — store API collections as plain files in Git with zero forced cloud login or team seat paywalls.
+  ar: "6 بدائل مجانية ومفتوحة المصدر تعمل محليًا لاستبدال Postman وحفظ طلبات API كملفات نصية داخل Git دون تسجيل دخول إجباري."
 intro:
   zh: Postman 强制要求登录云账号、把接口集合同步到厂商服务器，并不断收紧免费版的本地 Scratch Pad 与团队协作人数限制，让无数后端与前端开发者苦不堪言。这批开源替代把「本地离线优先 + Git 友好」还给了开发者：不用登录、不限集合数量、内网断网照常调试。
   en: 'Postman’s forced cloud sign-in, removal of offline Scratch Pad workflows, and tight team limits pushed developers to look elsewhere. These open-source tools restore local-first API debugging: no account wall, plain-file collections versioned straight in Git, and full offline operation.'

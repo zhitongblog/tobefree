@@ -1,9 +1,11 @@
 title:
   zh: 免费邮件客户端与 RSS 阅读器
   en: Free Email Clients and RSS Readers
+  ar: "أفضل عملاء البريد الإلكتروني وقارئات RSS المجانية"
 description:
   zh: 免费的邮件客户端、加密邮箱、桌面/终端/移动端 RSS 阅读器与稍后读工具，订阅和邮件存在本机或自建服务器，不被算法排序。
   en: Free email clients, encrypted mail, desktop/terminal/mobile RSS readers, and read-it-later tools — subscriptions and mail kept locally or on your own server with zero algorithmic feed sorting.
+  ar: "عملاء بريد إلكتروني ومشفّر وقارئات RSS للحاسوب والطرفية والهاتف وأدوات القراءة لاحقًا بدون خوارزميات ترتيب."
 intro:
   zh: 信息入口这几年被收得很紧：邮件在网页端被按「重要」重排并插入广告，资讯靠推荐算法决定你看什么，收藏的文章过两年点开是 404。邮件和 RSS 恰好是仅存的两个开放协议入口 —— 谁都能自己做客户端，订阅是一个地址而不是一个平台账号，顺序就是时间顺序。这份清单按入口分三类：邮件、订阅源、稍后读。
   en: 'The doors information comes through have narrowed: webmail reorders by "importance" and inserts ads, feeds are chosen by recommendation algorithms, and an article saved two years ago now returns a 404. Email and RSS happen to be the two open-protocol doors left — anyone can write a client, a subscription is an address rather than a platform account, and the order is chronological. This list sorts three ways — mail, feeds and read-it-later.'
