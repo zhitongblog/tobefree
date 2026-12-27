@@ -1,12 +1,15 @@
 title:
   zh: Microsoft Office / WPS 无广告免费替代软件
   en: Free Microsoft Office & WPS Alternatives (Zero Ads)
+  ar: بدائل مجانية بدون إعلانات لـ Microsoft Office و WPS
 description:
   zh: 7 款无广告、无会员弹窗的免费办公套件与文档排版工具，兼容 docx/xlsx/pptx，彻底告别 WPS 稻壳弹窗与 Office 365 年费订阅。
   en: 7 ad-free, subscription-free office suites and document tools compatible with DOCX, XLSX, and PPTX — escape Office 365 subscriptions and ad-heavy freemium suites.
+  ar: 7 حزم مكتبية وأدوات مستندات مجانية بدون إعلانات أو اشتراكات ومتوافقة مع DOCX و XLSX و PPTX كبديل لـ Office 365.
 intro:
   zh: Microsoft 365 按年续费，而国内不少免费办公软件则在启动页、模板栏、PDF 导出和云同步里塞满会员弹窗与广告。如果你需要一份打开就能安安静静写文档、算表格、做汇报、写论文的工具箱，这里按「微软格式兼容性」和「专业排版写作」挑出了真正干净的开源方案。
   en: Microsoft 365 locks everyday documents behind an annual subscription, while many free commercial suites fill menus with upsells and template ads. Whether you need high DOCX/XLSX fidelity for office collaboration or rock-solid long-form typesetting, these open-source tools stay completely clean and offline-ready.
+  ar: يفرض Microsoft 365 اشتراكًا سنويًا، وتملأ كثير من الحزم التجارية المجانية القوائم بالإعلانات. هذه الأدوات مفتوحة المصدر وتعمل بهدوء ودون إنترنت.
 criteria:
   zh:
     - 完全免费且无开屏广告、无模板推广弹窗。

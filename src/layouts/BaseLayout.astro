@@ -101,7 +101,7 @@ const altLocales = altLangs(lang);
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context Summary" />
-    <link rel="alternate" type="text/plain" href={lang === 'zh' ? '/llms-zh.txt' : '/llms-en.txt'} title={lang === 'zh' ? 'LLM Chinese Catalog' : 'LLM English Catalog'} />
+    <link rel="alternate" type="text/plain" href={lang === 'zh' ? '/llms-zh.txt' : lang === 'ar' ? '/llms-ar.txt' : '/llms-en.txt'} title={lang === 'zh' ? 'LLM Chinese Catalog' : lang === 'ar' ? 'LLM Arabic Catalog' : 'LLM English Catalog'} />
     <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM Full Catalog" />
 
     {jsonLd &&

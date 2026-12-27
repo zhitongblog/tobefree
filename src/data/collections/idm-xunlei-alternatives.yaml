@@ -1,12 +1,15 @@
 title:
   zh: 迅雷 / IDM 免费无广告下载器替代
   en: Free IDM & Torrent Downloader Alternatives (No Throttling)
+  ar: بدائل مجانية بدون إعلانات لـ IDM وبرامج التورنت
 description:
   zh: 9 款开源不限速、无广告、无「开会员提速」套路的免费多线程下载器、BT 磁力客户端与视频下载工具。
   en: 9 open-source, unthrottled download managers, BitTorrent clients, and video downloaders replacing paid IDM and ad-heavy clients.
+  ar: 9 مديري تحميل وعملاء تورنت وأدوات تنزيل فيديو مفتوحة المصدر بدون تقييد للسرعة أو إعلانات لاستبدال IDM.
 intro:
   zh: Windows 上最知名的多线程下载器 IDM 是收费软件，而国内老牌下载器则充斥着开屏广告、资讯弹窗、捆绑插件和「不开会员就限速」。这里挑出 9 款真正干净的开源替代：既有高颜值现代多线程下载器，也有老牌稳定的 BT 客户端和全网视频抓取神器，装完就能跑满宽带。
   en: IDM requires a paid license, while many "free" download managers bundle adware, news feeds, or artificial speed caps. These 9 open-source replacements cover multi-threaded HTTP downloads, clean BitTorrent/magnet clients, and command-line video archivers — running at full line speed with zero ads.
+  ar: يتطلب IDM ترخيصًا مدفوعًا بينما تمتلئ كثير من البدائل بالإعلانات. هذه البدائل التسعة مفتوحة المصدر وتعمل بأقصى سرعة اتصال دون إعلانات.
 criteria:
   zh:
     - 完全免费开源，绝无「会员加速」「试用过期弹窗」。

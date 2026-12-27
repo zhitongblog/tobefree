@@ -1,12 +1,15 @@
 title:
   zh: Cursor / GitHub Copilot 免费开源 AI 编程替代
   en: Free Open-Source Cursor & GitHub Copilot Alternatives
+  ar: بدائل مجانية ومفتوحة المصدر لـ Cursor و GitHub Copilot
 description:
   zh: 11 款开源免费的 AI 编程编辑器、VS Code 插件与终端 Coding Agent，支持自带 API Key 或接本机 Ollama 模型，彻底摆脱每月 20 美元固定订阅。
   en: 11 free, open-source AI coding editors, IDE extensions, and terminal coding agents replacing Cursor and GitHub Copilot — bring your own API key or run local Ollama models.
+  ar: 11 محررًا وإضافة ووكيل برمجة طرفيًا مجانيًا ومفتوح المصدر لاستبدال Cursor و GitHub Copilot — استخدم مفتاح API الخاص بك أو نماذج Ollama المحلية.
 intro:
   zh: Cursor Pro 和 GitHub Copilot 每月固定收订阅费，还有看不清的请求配额限制。开源 AI 编程生态现在已经非常成熟：无论你是想在 VS Code / VSCodium 里装开源 Agent 插件，还是直接在终端用命令行 Coding Agent 自动读仓改代码，或者完全离线接本地模型，这 11 款工具都能零订阅费上手。
   en: Cursor Pro and GitHub Copilot lock you into monthly subscriptions and opaque fast-request quotas. The open-source AI coding stack now rivals them across IDE extensions, forked editors, and terminal agents — letting you pay raw API rates, use free tiers, or run models completely offline via Ollama.
+  ar: يفرض Cursor Pro و GitHub Copilot اشتراكات شهرية وحصصًا غامضة للطلبات. أدوات البرمجة مفتوحة المصدر أصبحت منافسة بقوة عبر إضافات المحررات ووكلاء الطرفية وتشغيل النماذج المحلية عبر Ollama.
 criteria:
   zh:
     - 客户端或插件本体完全开源，不收额外软件订阅费。

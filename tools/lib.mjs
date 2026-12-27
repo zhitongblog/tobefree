@@ -22,8 +22,8 @@ function readVocab(name) {
   const block = CONSTS_SRC.match(new RegExp(`export const ${name} = \\[([\\s\\S]*?)\\n\\] as const;`));
   if (!block) throw new Error(`consts.ts: could not find "export const ${name}"`);
   const entries = [...block[1].matchAll(
-    /\{\s*id:\s*'([^']+)'[^}]*?label:\s*\{\s*zh:\s*'([^']*)',\s*en:\s*'([^']*)'\s*\}/g,
-  )].map((m) => ({ id: m[1], label: { zh: m[2], en: m[3] } }));
+    /\{\s*id:\s*'([^']+)'[^}]*?label:\s*\{\s*zh:\s*'([^']*)',\s*en:\s*'([^']*)'(?:,\s*ar:\s*'([^']*)')?\s*\}/g,
+  )].map((m) => ({ id: m[1], label: { zh: m[2], en: m[3], ...(m[4] ? { ar: m[4] } : {}) } }));
   if (!entries.length) throw new Error(`consts.ts: "${name}" parsed to an empty list`);
   return entries;
 }

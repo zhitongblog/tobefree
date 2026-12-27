@@ -1,12 +1,15 @@
 title:
   zh: TeamViewer / 向日葵 / ToDesk 免费远程替代
   en: Free TeamViewer & AnyDesk Alternatives (No Limits)
+  ar: بدائل مجانية بدون قيود لـ TeamViewer و AnyDesk
 description:
   zh: 9 款不误判「商业用途」、不限速、无弹窗广告的开源远程桌面与内网直连工具，支持自建中继或点对点直连，帮父母修电脑和远程办公都省心。
   en: 9 open-source remote desktop and mesh-networking alternatives to TeamViewer and AnyDesk — no "commercial use detected" lockouts, no session timers, self-hostable relays.
+  ar: 9 بدائل مفتوحة المصدر للتحكم بسطح المكتب عن بُعد والربط الشبكي بدون حظر «الاستخدام التجاري» أو مؤقتات الجلسة ومع دعم الاستضافة الذاتية.
 intro:
   zh: 商业远程桌面软件几乎都有同一套剧本：免费期很好用，用熟之后开始弹出「检测到商业用途」、强制 5 分钟断线、画质限 720p 或逼着买会员。这里的开源替代覆盖三类需求：像 TeamViewer 一样输连接码即连的 RustDesk、超低延迟 4K/60 帧串流的 Sunshine+Moonlight，以及免客户端网页直连的 Guacamole 与 MeshCentral。
   en: 'Commercial remote desktop tools follow the same playbook: generous at first, then "commercial use detected" pop-ups, 5-minute disconnects, and throttled frame rates. This list covers drop-in ID-based remote support (RustDesk), ultra-low-latency 4K streaming (Sunshine + Moonlight), and browser-based self-hosted fleet access.'
+  ar: "تتبع برامج سطح المكتب البعيد التجارية الأسلوب نفسه: مجانية في البداية ثم رسائل «تم اكتشاف استخدام تجاري» وفصل الجلسات. هنا تجد بدائل مفتوحة المصدر مثل RustDesk و Sunshine + Moonlight وغيرها."
 criteria:
   zh:
     - 没有「疑似商业用途」误封，不限时、不强制降画质。

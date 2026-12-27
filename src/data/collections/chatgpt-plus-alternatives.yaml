@@ -1,12 +1,15 @@
 title:
   zh: ChatGPT Plus 本地离线与开源免费替代
   en: Free Local & Open-Source ChatGPT Plus Alternatives
+  ar: بدائل مجانية محلية ومفتوحة المصدر لـ ChatGPT Plus
 description:
   zh: 10 款开源免费的本地大模型运行器与多模型聊天客户端，支持离线跑 DeepSeek/Qwen/Llama，或自带 API 按量付费，免去每月 20 美元订阅与隐私担忧。
   en: 10 free local LLM runners and open-source chat clients replacing ChatGPT Plus — run DeepSeek, Qwen, or Llama offline on your own hardware, or connect BYOK APIs with zero monthly fee.
+  ar: 10 مشغلات نماذج محلية وعملاء محادثة مفتوحي المصدر لاستبدال ChatGPT Plus — شغّل DeepSeek و Qwen و Llama دون إنترنت أو اربط مفتاح API الخاص بك بدون رسوم شهرية.
 intro:
   zh: ChatGPT Plus 一年要花 240 美元，而且你输入的每一段合同、代码和个人日记都要上传到外部服务器。借助如今成熟的开源模型和本地客户端，普通笔记本就能断网运行相当好用的本地大模型；即便需要云端旗舰模型，用开源客户端直连按量付费 API 也常常比固定月租省得多。
   en: ChatGPT Plus costs $240/year and sends every prompt, draft, and document to remote servers. Today’s open-source local runners let an everyday laptop run capable models completely offline — and when you do want frontier cloud models, open BYOK clients let you pay only for what you use.
+  ar: يكلف ChatGPT Plus نحو 240 دولارًا سنويًا ويرسل جميع نصوصك ومستنداتك إلى خوادم خارجية. اليوم تتيح لك المشغلات مفتوحة المصدر تشغيل نماذج قوية على حاسوبك دون إنترنت وبخصوصية كاملة.
 criteria:
   zh:
     - 客户端核心功能免费，不强制注册厂商账号。

@@ -1,12 +1,15 @@
 title:
   zh: Wispr Flow / Superwhisper 免费离线语音输入替代
   en: Free Offline Wispr Flow & Superwhisper Alternatives
+  ar: بدائل مجانية دون إنترنت لـ Wispr Flow و Superwhisper
 description:
   zh: 8 款在自己电脑或浏览器本地跑 Whisper / Parakeet / SenseVoice 的免费语音输入与转写工具，不传录音上云、不收月费。
   en: 8 free local speech-to-text and voice-typing alternatives to Wispr Flow and Superwhisper — run Whisper, Parakeet, or SenseVoice offline with zero subscriptions or cloud audio uploads.
+  ar: 8 بدائل مجانية محلية لتحويل الكلام إلى نص والإملاء الصوتي باستخدام Whisper و Parakeet و SenseVoice دون اشتراكات أو رفع الصوت إلى السحابة.
 intro:
   zh: Wispr Flow、Superwhisper 这类 AI 语音听写软件每月动辄收 10～15 美元订阅费，还常常把你的口述录音发往云端处理。如今本地 Whisper、Parakeet 和 SenseVoice 模型在普通笔记本上就能秒级出字：无论是全局按快捷键随时语音输入、浏览器内直接听写，还是把一小时会议录音转成带时间轴字幕，这里都有彻底免费的离线方案。
   en: Subscription voice-dictation apps like Wispr Flow and Superwhisper charge $10–$15/month and often send your voice to cloud servers. Modern local Whisper, Parakeet, and SenseVoice models transcribe in real time right on your laptop — covering global push-to-talk dictation, browser typing, and full meeting transcripts for free.
+  ar: تفرض تطبيقات الإملاء الصوتي التجارية اشتراكات شهرية وترسل تسجيلاتك الصوتية إلى السحابة. نماذج Whisper و Parakeet الحديثة تعمل محليًا بسرعة فائقة ومجانًا بالكامل على حاسوبك.
 criteria:
   zh:
     - 语音识别在本地设备完成，录音不上传外部服务器。

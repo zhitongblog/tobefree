@@ -25,15 +25,17 @@ export const GET: APIRoute = async () => {
     .at(-1) ?? new Date().toISOString().slice(0, 10);
 
   let md = `# To Be Free (tobefree.app) — Free, Ad-Free Software Directory\n\n`;
-  md += `> Bilingual (English / 中文) directory of ${tools.length} genuinely free, ad-free, no-tracking, no-forced-signup software tools, ${skills.length} open-source MCP servers & AI Agent Skills, and ${collections.length} curated comparison guides. Last updated: ${latestDate}.\n`;
-  md += `> 中英双语纯净免费软件目录：收录 ${tools.length} 款真正免费、无广告、无追踪、不强制注册的通用软件，${skills.length} 个开源 MCP 服务与 AI Agent 技能，以及 ${collections.length} 篇对比选型专题。\n\n`;
+  md += `> Trilingual (English / 中文 / العربية) directory of ${tools.length} genuinely free, ad-free, no-tracking, no-forced-signup software tools, ${skills.length} open-source MCP servers & AI Agent Skills, and ${collections.length} curated comparison guides. Last updated: ${latestDate}.\n`;
+  md += `> 中英阿三语纯净免费软件目录：收录 ${tools.length} 款真正免费、无广告、无追踪、不强制注册的通用软件，${skills.length} 个开源 MCP 服务与 AI Agent 技能，以及 ${collections.length} 篇对比选型专题。\n`;
+  md += `> دليل ثلاثي اللغات (العربية / English / 中文) يضم ${tools.length} أداة مجانية حقًا بدون إعلانات أو تتبع، و${skills.length} من خوادم MCP ومهارات الوكلاء مفتوحة المصدر، و${collections.length} مجموعة مقارنة.\n\n`;
 
   md += `## Machine-Readable Feeds & Core Pages\n\n`;
   md += `- [English Full Index (llms-en.txt)](${abs('llms-en.txt')}): All ${tools.length} tools, ${skills.length} MCP/Skills & ${collections.length} collections in English\n`;
   md += `- [中文完整索引 (llms-zh.txt)](${abs('llms-zh.txt')}): 全量 ${tools.length} 款工具、${skills.length} 个 MCP/技能与 ${collections.length} 篇专题的中文目录\n`;
-  md += `- [Complete Bilingual Knowledge Base (llms-full.txt)](${abs('llms-full.txt')}): Full descriptions, editorial reviews, and FAQs\n`;
-  md += `- [XML Sitemap](${abs('sitemap-index.xml')}): All canonical bilingual URLs with lastmod\n`;
-  md += `- [English Home](${abs(localizedPath('en', ''))}) | [中文首页](${abs(localizedPath('zh', ''))})\n`;
+  md += `- [الفهرس العربي (llms-ar.txt)](${abs('llms-ar.txt')}): الدليل الكامل لـ ${tools.length} أداة و${skills.length} مهارة/MCP و${collections.length} مجموعة باللغة العربية\n`;
+  md += `- [Complete Knowledge Base (llms-full.txt)](${abs('llms-full.txt')}): Full descriptions, editorial reviews, and FAQs\n`;
+  md += `- [XML Sitemap](${abs('sitemap-index.xml')}): All canonical trilingual URLs with lastmod\n`;
+  md += `- [English Home](${abs(localizedPath('en', ''))}) | [中文首页](${abs(localizedPath('zh', ''))}) | [الرئيسية (العربية)](${abs(localizedPath('ar', ''))})\n`;
   md += `- [All Software Tools (${tools.length})](${abs(localizedPath('en', 'tools'))}) | [全部软件](${abs(localizedPath('zh', 'tools'))})\n`;
   md += `- [All Skills & MCP (${skills.length})](${abs(localizedPath('en', 'skills'))}) | [全部技能与 MCP](${abs(localizedPath('zh', 'skills'))})\n`;
   md += `- [Ad-Free New PC Starter Pack Generator (winget / Homebrew / Flatpak)](${abs(localizedPath('en', 'starter-pack'))}) | [新电脑一键装机命令生成器](${abs(localizedPath('zh', 'starter-pack'))})\n`;

@@ -1,12 +1,15 @@
 title:
   zh: Premiere / 剪映无水印免费视频剪辑替代
   en: Free Premiere Pro & CapCut Alternatives (No Watermark)
+  ar: بدائل مجانية بدون علامة مائية لـ Premiere Pro و CapCut
 description:
   zh: 7 款导出彻底无水印、不限分辨率、不逼开 SVIP 的免费专业与轻量视频剪辑、无损剪切与转码工具。
   en: 7 watermark-free video editors, lossless cutters, and transcoders replacing Adobe Premiere Pro and paid CapCut tiers — no export paywalls or forced cloud accounts.
+  ar: 7 برامج مونتاج وقص بدون فقدان جودة وتحويل فيديو مجانية بالكامل وبدون علامات مائية لاستبدال Premiere Pro و CapCut.
 intro:
   zh: 剪映基础功能越锁越多、导出动辄要开 SVIP，Premiere Pro 则是高昂的按月订阅。其实从 10 秒钟无损去头去尾，到多轨时间轴剪辑、专业级调色与节点式特效合成，开源和真正免费的桌面工具已经完全够打——而且全部离线运行，导出 4K 也没有水印。
   en: CapCut keeps moving basic exports and captions behind VIP paywalls, while Premiere Pro charges every month. From instant lossless trimming to full multi-track timelines, Hollywood-grade color grading, and node-based compositing, these local desktop tools export clean 4K video with zero watermarks.
+  ar: بينما ينقل CapCut الميزات الأساسية خلف الدفع ويفرض Premiere Pro اشتراكًا شهريًا، تمنحك هذه البرامج المكتبية تصدير فيديو 4K نظيفًا بدون علامة مائية ودون إنترنت.
 criteria:
   zh:
     - 导出 1080p / 4K 视频彻底无水印，不限导出次数与时长。

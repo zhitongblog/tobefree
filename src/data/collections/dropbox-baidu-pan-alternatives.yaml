@@ -1,12 +1,15 @@
 title:
   zh: Dropbox / 百度网盘 / Google 相册自建与免费同步替代
   en: Free Dropbox, Google Drive & Google Photos Alternatives
+  ar: بدائل مجانية لـ Dropbox و Google Drive و Google Photos
 description:
   zh: 8 款开源的文件同步、局域网直传、自建私人网盘与相册管理工具，不限速、不审查删文件、不收空间扩容月租。
   en: 8 open-source tools for P2P file sync, LAN transfers, self-hosted cloud drives, and private photo libraries — zero speed caps, zero storage rent, full ownership.
+  ar: 8 أدوات مفتوحة المصدر لمزامنة الملفات ونقلها محليًا واستضافة السحابة ومكتبة الصور الخاصة بدون تقييد للسرعة أو إيجار شهري للتخزين.
 intro:
   zh: 商业网盘的套路大家都熟：免费空间越缩越小、下载速度卡到几十 KB、照片隐私被扫、甚至突然和谐你的备份文件。用开源方案把文件主权拿回来其实有不同门槛：零服务器就能点对点同步的 Syncthing 和 LocalSend，以及在旧电脑或 NAS 上搭出比商业云盘更好用的 Nextcloud 与 Immich。
   en: Commercial cloud storage squeezes free quotas, throttles downloads, and charges perpetual rent for your own files and family photos. Taking back ownership ranges from zero-server P2P sync (Syncthing, LocalSend) to self-hosting full replacements for Google Drive (Nextcloud) and Google Photos (Immich).
+  ar: استعد ملكية ملفاتك وصورك بعيدًا عن تقليص المساحة المجانية وتقييد السرعة، بدءًا من المزامنة المباشرة (Syncthing و LocalSend) وصولًا إلى الاستضافة الذاتية (Nextcloud و Immich).
 criteria:
   zh:
     - 100% 开源透明，文件只存在于你自己的设备或自有服务器上。
