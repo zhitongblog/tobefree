@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform]
 tagline:
   zh: 端到端加密的即时通讯，隐私是默认设置而不是选项
   en: End-to-end encrypted messaging where privacy is the default, not an option
+  ar: "مراسلة مشفّرة من طرف إلى طرف حيث الخصوصية هي الإعداد الافتراضي وليست خيارًا"
 description:
   zh: 所有消息、语音和视频通话默认端到端加密，服务器上看不到任何内容。由非营利基金会运营，靠捐款维持，不卖广告、不收集数据。
   en: Every message, voice and video call is end-to-end encrypted by default, invisible to the servers. Run by a nonprofit foundation on donations — no ads, no data collection.
+  ar: "كل رسالة ومكالمة صوتية ومرئية مشفّرة من طرف إلى طرف افتراضيًا، ولا يمكن للخوادم الاطلاع عليها. تديره مؤسسة غير ربحية عبر التبرعات — بلا إعلانات وبلا جمع بيانات."
 review:
   zh: |
     Signal 是隐私通讯的黄金标准。它的加密协议被 WhatsApp 等大厂反过来采用，代码全部开源可审计，连元数据都尽量不留。你不需要懂密码学，装上就默认加密。

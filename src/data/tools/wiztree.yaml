@@ -25,9 +25,11 @@ badges:
 tagline:
   zh: 直接读取 NTFS 主文件表，几秒钟扫完几 TB 硬盘的极速空间分析器
   en: The fastest disk space analyzer for Windows — scans whole TB drives in seconds via NTFS MFT
+  ar: "أسرع محلل لمساحة القرص على Windows — يفحص أقراصًا بسعة تيرابايت في ثوانٍ عبر NTFS MFT"
 description:
   zh: Windows 下最快的磁盘空间占用分析工具（个人免费、无广告）。不同于传统工具逐个文件夹递归遍历，WizTree 直接读取 NTFS 分区底层的主文件表（MFT），几秒钟就能生成直观的方块树图（Treemap），瞬间揪出吃满 C 盘的元凶。
   en: Instead of walking directories file by file, WizTree reads the NTFS Master File Table (MFT) directly from disk, rendering a visual treemap of multi-terabyte drives in seconds so you can spot space hogs instantly.
+  ar: "بدلًا من المرور على المجلدات ملفًا تلو الآخر، يقرأ WizTree جدول الملفات الرئيسي NTFS Master File Table (MFT) مباشرةً من القرص، فيرسم خريطة شجرية بصرية لأقراص متعددة التيرابايت خلال ثوانٍ لتكتشف مستهلكي المساحة فورًا."
 review:
   zh: |
     WizTree 是 开源工具 领域中一款值得长期留存的代表作。Windows 下最快的磁盘空间占用分析工具（个人免费、无广告）。不同于传统工具逐个文件夹递归遍历，WizTree 直接读取 NTFS 分区底层的主文件表（MFT），几秒钟就能生成直观的方块树图（Treemap），瞬间揪出吃满 C 盘的元凶。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 一行 curl 就能把消息推到手机上
   en: Push a notification to your phone with one line of curl
+  ar: "أرسل إشعارًا فوريًا إلى هاتفك بسطر واحد من curl"
 description:
   zh: 基于 HTTP 的消息推送服务。手机 App 订阅一个主题，任何能发 PUT/POST 请求的脚本、程序或服务往这个主题发消息，手机就收到通知。可以直接用公共服务器 ntfy.sh，不用注册；也可以自建服务端。
   en: An HTTP-based push notification service. Subscribe to a topic in the phone app, and any script, program or service that can send a PUT or POST to that topic makes your phone buzz. Use the public ntfy.sh server without signing up, or host the server yourself.
+  ar: "خدمة إشعارات دفعية قائمة على HTTP. اشترك في موضوع (Topic) داخل تطبيق الهاتف، وسيجعل أي سكربت أو برنامج أو خدمة قادرة على إرسال طلب PUT أو POST إلى ذلك الموضوع هاتفك يتنبه فورًا. يمكنك استخدام خادم ntfy.sh العام دون تسجيل أو استضافة الخادم بنفسك."
 review:
   zh: |
     Apache-2.0 和 GPL-2.0 双协议，34,413 颗星。

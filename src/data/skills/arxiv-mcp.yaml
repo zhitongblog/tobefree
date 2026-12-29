@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 搜索、下载与研读 arXiv 论文
   en: Search, download and read arXiv papers
+  ar: "ابحث في أوراق arXiv وحمّلها واقرأها"
 description:
   zh: 一个 MCP 服务器，让 Agent 按关键词、日期和分类搜索 arXiv 论文，下载全文并本地缓存后逐篇研读，适合做文献调研与科研辅助。直接查询 arXiv 公共接口，无需 API Key。
   en: An MCP server that lets agents search arXiv by keyword, date and category, download full papers and read them from a local cache — ideal for literature review and research assistance. Queries arXiv's public API directly, no API key needed.
+  ar: "خادم MCP يتيح للوكلاء البحث في arXiv بالكلمة المفتاحية والتاريخ والفئة، وتحميل الأوراق الكاملة وقراءتها من ذاكرة تخزين محلية مؤقتة — مثالي لمراجعة الأدبيات والمساعدة البحثية. يستعلم مباشرة من واجهة arXiv العامة دون الحاجة إلى مفتاح API."
 review:
   zh: |
     arXiv MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。一个 MCP 服务器，让 Agent 按关键词、日期和分类搜索 arXiv 论文，下载全文并本地缓存后逐篇研读，适合做文献调研与科研辅助。直接查询 arXiv 公共接口，无需 API Key。

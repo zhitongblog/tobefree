@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: MATLAB 的语法，不用买授权
   en: MATLAB's language, without the licence
+  ar: "لغة MATLAB من دون الحاجة إلى الترخيص"
 description:
   zh: 数值计算软件，语法与 MATLAB 高度兼容。做矩阵运算、线性代数、数值积分与求解、信号处理、统计和二三维绘图。大部分 MATLAB 脚本可以直接运行或只需少量修改，提供图形界面和命令行两种用法。
   en: Numerical computing software with syntax largely compatible with MATLAB. It handles matrix operations, linear algebra, numerical integration and solving, signal processing, statistics and 2D/3D plotting. Most MATLAB scripts run directly or with minor changes, and it offers both a GUI and a command line.
+  ar: "برنامج حوسبة عددية تتوافق صياغته إلى حد كبير مع MATLAB. يتعامل مع عمليات المصفوفات والجبر الخطي والتكامل والحل العددي ومعالجة الإشارات والإحصاء والرسوم ثنائية وثلاثية الأبعاد. تعمل معظم نصوص MATLAB مباشرة أو بتعديلات طفيفة، ويوفر واجهة رسومية وسطر أوامر."
 review:
   zh: |
     工科专业几乎人人都学过 MATLAB，但离开学校之后你会发现它的商业授权很贵，

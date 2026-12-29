@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 不用买开发板也能跑通代码的开源模拟/数字电路与 Arduino / AVR 单片机实时仿真器
   en: Real-time open-source electronic circuit simulator supporting PIC, AVR and Arduino microcontrollers
+  ar: "محاكي دوائر إلكترونية مفتوح المصدر في الوقت الفعلي يدعم متحكمات PIC وAVR وArduino"
 description:
   zh: GPL-3.0 开源的实时电子电路与单片机仿真软件。不仅能仿真电阻、电容、运放、示波器等模拟与数字电路，还能直接把编译好的固件（或 Arduino 代码）烧进画面里的虚拟 AVR / PIC 单片机芯片中实时运行，观察小灯闪烁、电机转动与串口输出。
   en: A fast GPL-3.0 real-time electronic circuit simulator that runs analog/digital components alongside virtual Arduino, AVR and PIC microcontrollers with built-in oscilloscopes and logic analyzers.
+  ar: "محاكي دوائر إلكترونية سريع في الوقت الفعلي بترخيص GPL-3.0 يشغّل المكوّنات التناظرية والرقمية إلى جانب متحكمات Arduino وAVR وPIC الافتراضية، مع راسمات إشارة ومحلّلات منطقية مدمجة."
 review:
   zh: |
     SimulIDE 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的实时电子电路与单片机仿真软件。不仅能仿真电阻、电容、运放、示波器等模拟与数字电路，还能直接把编译好的固件（或 Arduino 代码）烧进画面里的虚拟 AVR / PIC 单片机芯片中实时运行，观察小灯闪烁、电机转动与串口输出。

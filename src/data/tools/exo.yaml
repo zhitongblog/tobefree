@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 把家里闲置的 MacBook、Mac mini、Linux 台式机甚至手机自动拼成一台超大显存的本地 AI 集群
   en: Run your own AI cluster at home by pooling memory across everyday devices (MacBooks, Linux PCs, iPads, phones)
+  ar: "شغّل عنقود الذكاء الاصطناعي الخاص بك في المنزل عبر دمج ذاكرة أجهزتك اليومية (MacBook وLinux وiPad والهواتف)"
 description:
   zh: 零配置局域网自动发现设备，按每台设备的内存大小智能切分模型网络层（Pipeline Parallelism）。让你用两三台普通电脑的内存总和，在本地离线跑起单机装不下的超大参数开源模型。
   en: Automatically discovers devices on your local network and splits large language models across their combined memory—letting you run massive models that wouldn’t fit on a single machine.
+  ar: "يكتشف الأجهزة تلقائياً على شبكتك المحلية ويقسّم نماذج اللغة الكبيرة عبر ذاكرتها المجمّعة — ما يتيح لك تشغيل نماذج ضخمة لا تتسع لها ذاكرة جهاز واحد."
 review:
   zh: |
     手头有一台 16GB 的 MacBook 和一台 16GB 的台式机，单台跑不动 32B/70B 的大模型怎么办？exo 可以自动把局域网里的多台设备串联成一个统一内存池，无需复杂主从节点配置，打开就能合体跑大模型。

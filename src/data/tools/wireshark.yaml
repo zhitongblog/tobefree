@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 把网线里跑的每一个数据包摊开给你看
   en: Lays out every packet on the wire for you to read
+  ar: "يعرض لك كل حزمة تمر عبر الشبكة لتقرأها بوضوح"
 description:
   zh: 网络协议分析工具，事实上的行业标准。抓取网卡上的原始数据包并逐层解析成可读结构，支持数千种协议。用于排查网络故障、分析应用通信行为、学习网络协议原理。也有命令行版本 tshark 用于脚本化分析。
   en: The de facto industry-standard network protocol analyzer. It captures raw packets from a network interface and decodes them layer by layer into readable structures across thousands of protocols. It is used for diagnosing network faults, analyzing how applications communicate, and learning how protocols actually work, with a command-line version, tshark, for scripted analysis.
+  ar: "المعيار الصناعي الفعلي لتحليل بروتوكولات الشبكة. يلتقط الحزم الخام من واجهة الشبكة ويفك تشفيرها طبقة تلو الأخرى إلى بنى مقروءة عبر آلاف البروتوكولات. يُستخدم لتشخيص أعطال الشبكة، وتحليل طريقة تواصل التطبيقات، وفهم عمل البروتوكولات فعليًا، مع إصدار سطر أوامر باسم tshark للتحليل المؤتمت."
 review:
   zh: |
     网络出问题时，大多数排查停留在猜测层面：能 ping 通吗、

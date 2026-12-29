@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: Windows 开源轻量录屏与逐帧 GIF/MP4 编辑器，写文档做演示的利器
   en: Lightweight open-source Windows screen recorder and frame-by-frame GIF/MP4 editor
+  ar: "مسجّل شاشة مفتوح المصدر وخفيف لنظام Windows ومحرّر GIF/MP4 إطارًا بإطار"
 description:
   zh: 拖一个透明取景框套住屏幕区域就能直接录制，录完立刻进入内置逐帧时间轴：删掉多余停顿帧、加按键提示、加标注箭头、裁切画幅、压缩体积，一键导出无水印 GIF、APNG、WebP 或 MP4。
   en: 'Place a resizable capture frame over any area of your screen, hit record, and edit every single frame in the built-in timeline: trim pauses, add keystroke overlays, arrows, captions, crop, and export watermark-free GIF, APNG, WebP, or MP4.'
+  ar: "ضع إطار التقاط قابلًا لتغيير الحجم فوق أي جزء من شاشتك واضغط تسجيل، ثم حرّر كل إطار في الخط الزمني المدمج: قصّ التوقفات، وأضف تراكبات نقرات المفاتيح والأسهم والتعليقات التوضيحية، واقتصّ الشاشة، وصدّر GIF أو APNG أو WebP أو MP4 دون علامات مائية."
 review:
   zh: |-
     MS-PL 开源协议，GitHub 2.8 万+ 星，是 Windows 上做产品演示动图和 Bug 复现录屏的绝对神器。

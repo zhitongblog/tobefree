@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费的专业图像编辑器，Photoshop 的开源替代
   en: A free, professional image editor — the open-source answer to Photoshop
+  ar: "محرر صور احترافي ومجاني — البديل مفتوح المصدر لـ Photoshop"
 description:
   zh: 功能完整的位图编辑软件：图层、蒙版、通道、滤镜、脚本一应俱全。装完即用，永不订阅。
   en: A full-featured raster editor with layers, masks, channels, filters and scripting. Install once, never subscribe.
+  ar: "محرر صور نقطية متكامل يدعم الطبقات والأقنعة والقنوات والمرشحات والبرمجة النصية. ثبّته مرة واحدة ولا تدفع أي اشتراك."
 review:
   zh: |
     当 Photoshop 走向每月订阅，GIMP 依然是那个"下载完就能用一辈子"的选择。图层、蒙版、路径、批处理，

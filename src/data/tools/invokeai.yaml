@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "像正经图像软件的 AI 画图工具，画布和局部重绘都在界面里"
   en: "AI image generation that feels like real image software — canvas and inpainting in the UI"
+  ar: "توليد صور بالذكاء الاصطناعي يبدو كبرنامج صور حقيقي — لوحة رسم وترميم داخل الواجهة"
 description:
   zh: "Apache-2.0 开源的本地 AI 画图工具，27,896 颗星，走产品化路线：界面接近正经图像软件，画布、图层、局部重绘都在图形界面里完成，不用连节点。协议是这批里最宽松的，2026 年 8 月仍在活跃提交。"
   en: "An Apache-2.0 local AI image tool with 27,896 stars taking a product-first approach: the interface resembles real image software, with canvas, layers and inpainting all in the GUI rather than a node graph. Its licence is the most permissive here, and it was still receiving commits in August 2026."
+  ar: "أداة صور AI محلية برخصة Apache-2.0 مع 27,896 نجمة تتبنى نهجًا يركز على المنتج: تشبه واجهتها برامج الصور الحقيقية بلوحة رسم وطبقات وترميم (inpainting) كلها داخل الواجهة الرسومية بدلًا من مخطط عقد. رخصتها الأكثر تساهلًا هنا، وما زالت تتلقى تعديلات في أغسطس 2026."
 review:
   zh: |
     第一次碰本地 AI 画图、又不想学节点的话，InvokeAI 是最省事的入口。27,896 颗星，

@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: Lazygit 作者出品的 Docker 终端管理面板，一个界面看全日志、容器与占用
   en: The lazier way to manage everything Docker from a single terminal UI
+  ar: "الطريقة الأسهل لإدارة كل ما يتعلق بـ Docker من واجهة طرفية واحدة"
 description:
   zh: 与 Lazygit 出自同一作者的 MIT 开源终端工具。无需记一长串 docker 与 docker-compose 命令，在终端里用键盘或鼠标就能实时查看容器状态、实时日志流、CPU/内存折线图，并一键重启、清理悬空镜像或进入容器 Shell。
   en: An MIT-licensed terminal UI for Docker and docker-compose by the creator of Lazygit. Inspect container state, tail logs, watch live CPU/memory graphs, prune unused images and jump into shells with single keystrokes.
+  ar: "واجهة طرفية برخصة MIT لـ Docker وdocker-compose من صنّاع Lazygit. تفحّص حالة الحاويات، وتابع السجلات، وراقب رسوم CPU/الذاكرة المباشرة، وامسح الصور غير المستخدمة، وادخل إلى الـ shell بضغطات مفاتيح مفردة."
 review:
   zh: |
     Lazydocker 是 开源工具 领域中一款值得长期留存的代表作。与 Lazygit 出自同一作者的 MIT 开源终端工具。无需记一长串 docker 与 docker-compose 命令，在终端里用键盘或鼠标就能实时查看容器状态、实时日志流、CPU/内存折线图，并一键重启、清理悬空镜像或进入容器 Shell。

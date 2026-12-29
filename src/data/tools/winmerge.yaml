@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 两份文件哪里不一样，一眼看出来
   en: See exactly where two files differ, at a glance
+  ar: "شاهد مواضع الاختلاف بين ملفين بلمحة واحدة"
 description:
   zh: Windows 上的文件与文件夹差异对比工具。左右并排高亮显示差异，可以逐处合并，也能整棵目录树递归比较。支持文本、二进制、图片、Word/Excel/PDF（通过插件转换）对比，可以作为 Git 的外部 diff 和 merge 工具。
   en: A file and folder comparison tool for Windows. Differences are highlighted side by side and can be merged hunk by hunk, and entire directory trees compare recursively. It handles text, binary, image and — through plugins — Word, Excel and PDF comparison, and can serve as Git's external diff and merge tool.
+  ar: "أداة لمقارنة الملفات والمجلدات على Windows. تبرز الاختلافات جنبًا إلى جنب مع إمكانية الدمج مقطعًا تلو الآخر، وتقارن هياكل المجلدات الكاملة بشكل تكراري. تدعم المقارنة النصية والثنائية ومقارنة الصور، وكذلك Word وExcel وPDF عبر الإضافات، ويمكن استخدامها كأداة diff وmerge خارجية لـ Git."
 review:
   zh: |
     "这两个版本到底哪不一样"是个高频问题：同事发回来一份改过的文档、

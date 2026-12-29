@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 给扫描版 PDF 加一层看不见的文字，从此能搜能复制
   en: Adds an invisible text layer to scanned PDFs so they become searchable
+  ar: "يضيف طبقة نصية غير مرئية إلى ملفات PDF الممسوحة ضوئيًا لتصبح قابلة للبحث"
 description:
   zh: 命令行工具，给扫描版 PDF 添加不可见的 OCR 文字层，页面外观完全不变，但可以搜索、选中和复制。基于 Tesseract 引擎，支持一百多种语言，自动纠正倾斜、去噪、压缩体积，可以批量处理整个目录。
   en: A command-line tool that adds an invisible OCR text layer to scanned PDFs, leaving the page appearance untouched while making it searchable, selectable and copyable. Built on Tesseract, it covers more than a hundred languages, corrects skew, removes noise, reduces file size and processes whole directories in batch.
+  ar: "أداة سطر أوامر تضيف طبقة نصية غير مرئية بتقنية OCR إلى ملفات PDF الممسوحة ضوئيًا، فتحافظ على مظهر الصفحة كما هو مع جعلها قابلة للبحث والتحديد والنسخ. مبنية على Tesseract، وتدعم أكثر من مئة لغة وتصحح الميل وتزيل الضوضاء وتقلّص حجم الملف وتعالج مجلدات كاملة دفعةً واحدة."
 review:
   zh: |
     MPL-2.0 协议，3.48 万颗星。

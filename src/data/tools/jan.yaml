@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: 开源的 ChatGPT 替代品，100% 离线跑在自己机器上
   en: An open-source ChatGPT alternative that runs 100% offline on your own machine
+  ar: "بديل ChatGPT مفتوح المصدر يعمل دون اتصال 100% على جهازك الخاص"
 description:
   zh: Apache 2.0 开源的桌面端大模型客户端，定位是可以完全离线运行的 ChatGPT 替代品。模型下载与对话都在同一个窗口完成，不需要命令行、不需要注册账号。安装包在同类里最小，Windows 版仅 55 MB。
   en: An Apache 2.0 desktop LLM client positioned as a fully offline ChatGPT alternative. Model downloads and chat happen in one window — no command line, no account. Its installer is the smallest of its class at 55 MB on Windows.
+  ar: "عميل LLM لسطح المكتب برخصة Apache 2.0 مصمم كبديل لـ ChatGPT يعمل دون اتصال تمامًا. يتم تنزيل النماذج والدردشة في نافذة واحدة — دون سطر أوامر أو حساب. ويُعد مثبّته الأصغر في فئته بحجم 55 MB على Windows."
 review:
   zh: |
     先澄清一件容易被误会的事：GitHub 上 Jan 的协议显示成 NOASSERTION，看起来像协议不明。

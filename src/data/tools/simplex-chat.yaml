@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 连用户 ID 都没有的聊天工具
   en: A messenger with no user identifiers at all
+  ar: "تطبيق مراسلة بلا أي معرّفات للمستخدمين على الإطلاق"
 description:
   zh: 不使用任何用户标识的加密通讯工具——没有账号、没有用户名、没有手机号，甚至没有随机生成的 ID。加好友靠一次性的链接或二维码，消息通过单向队列中转，服务器无法知道谁在和谁说话。
   en: An encrypted messenger with no user identifiers whatsoever — no account, no username, no phone number, not even a random ID. Contacts are added through one-time links or QR codes, and messages travel through unidirectional queues, so servers cannot tell who is talking to whom.
+  ar: "تطبيق مراسلة مشفّر بلا أي معرّفات للمستخدمين — لا حساب، ولا اسم مستخدم، ولا رقم هاتف، ولا حتى معرّف عشوائي. تُضاف جهات الاتصال عبر روابط تُستخدم لمرة واحدة أو رموز QR، وتنتقل الرسائل عبر طوابير أحادية الاتجاه بحيث لا تستطيع الخوادم معرفة من يتحدث مع من."
 review:
   zh: |
     Signal 已经很注重隐私了，但它仍然需要你的手机号——手机号是一个能定位到人的标识。

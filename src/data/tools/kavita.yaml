@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 被誉为「数字阅读界的 Plex」，极速自建漫画、EPUB 电子书与轻小说在线书库
   en: Fast, feature-rich self-hosted digital reading server for comics, manga, EPUBs, and PDFs
+  ar: "خادم قراءة رقمية مستضاف ذاتيًا سريع وغني بالميزات للقصص المصورة والمانغا وEPUB وPDF"
 description:
   zh: 一站式扫描并管理你硬盘里的漫画压缩包（CBZ/CBR/ZIP）、电子书（EPUB）与 PDF。内置极其流畅的网页端条漫/双页翻转漫画阅读器与高颜值 EPUB 阅读器，支持多设备阅读进度实时同步与 OPDS。
   en: Organizes your manga, comics (CBZ/CBR), light novels (EPUB), and PDFs into a sleek web library with built-in webtoon/dual-page comic readers, progress sync across devices, and OPDS support.
+  ar: "ينظّم المانغا والقصص المصورة (CBZ/CBR) والروايات الخفيفة (EPUB) وملفات PDF في مكتبة ويب أنيقة مع قارئات مدمجة بوضع الويب تون أو الصفحة المزدوجة، ومزامنة التقدم عبر الأجهزة، ودعم OPDS."
 review:
   zh: |
     Calibre 适合在电脑上整理电子书元数据，但它的网页阅读体验比较古早；Kavita 则像影音界的 Jellyfin/Plex 一样，把你的电子书和漫画文件夹变成了现代化的私人在线图书馆。

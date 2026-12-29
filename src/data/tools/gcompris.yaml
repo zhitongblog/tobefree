@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 给 2 到 10 岁孩子的将近两百个小游戏，没有广告也没有内购
   en: Nearly two hundred learning activities for ages 2 to 10, with no ads and no in-app purchases
+  ar: "قرابة مئتي نشاط تعليمي للأعمار من 2 إلى 10 سنوات، دون إعلانات أو مشتريات داخل التطبيق"
 description:
   zh: KDE 社区维护的儿童教育软件合集，面向 2 到 10 岁。26.0 版共 197 个活动，覆盖认识电脑、鼠标键盘操作、识字阅读、算术、科学、地理、逻辑游戏和盲文。全部离线运行，不需要账号，另有给老师用的配套程序 GCompris-teachers。
   en: A collection of educational activities for children aged 2 to 10, maintained by the KDE community. Version 26.0 ships 197 activities covering computer basics, mouse and keyboard skills, reading, arithmetic, science, geography, logic games and Braille. Everything runs offline with no account, and a companion app, GCompris-teachers, is available for classrooms.
+  ar: "مجموعة أنشطة تعليمية للأطفال بين سنتين وعشر سنوات يرعاها مجتمع KDE. يتضمن الإصدار 26.0 نحو 197 نشاطاً تغطي أساسيات الحاسوب ومهارات الفأرة ولوحة المفاتيح والقراءة والحساب والعلوم والجغرافيا وألعاب المنطق ونظام Braille. يعمل كل شيء دون إنترنت ودون حساب، ويتوفر تطبيق مرافق باسم GCompris-teachers للفصول الدراسية."
 review:
   zh: |
     AGPL-3.0 协议，代码托管在 KDE 自己的 GitLab 上。项目从 2000 年做到现在，

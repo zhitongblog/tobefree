@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 专业矢量绘图，Illustrator 的开源替代
   en: Professional vector graphics — the open-source answer to Illustrator
+  ar: "رسوميات متجهة احترافية — الرد مفتوح المصدر على Illustrator"
 description:
   zh: 以 SVG 为原生格式的矢量设计工具，做 logo、图标、插画都合适。功能扎实，完全免费开源。
   en: A vector design tool with SVG as its native format — great for logos, icons and illustration. Solid and completely free and open.
+  ar: "أداة تصميم متجهات تتخذ SVG صيغة أصلية لها — مثالية للشعارات والأيقونات والرسوم التوضيحية. متينة وحرة ومفتوحة المصدر بالكامل."
 review:
   zh: |
     Inkscape 是 设计、图像与音视频创作 领域中一款值得长期留存的代表作。以 SVG 为原生格式的矢量设计工具，做 logo、图标、插画都合适。功能扎实，完全免费开源。

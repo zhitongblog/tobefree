@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, self-hostable, cr
 tagline:
   zh: 用自然语言管理 Docker 容器与镜像
   en: Manage Docker containers and images in natural language
+  ar: "أدر حاويات وصور Docker باللغة الطبيعية"
 description:
   zh: 一个开源 MCP 服务器，连接本机或远程（SSH）的 Docker 守护进程，让模型创建容器、跑 compose、查看日志与实时状态，并管理镜像、网络和卷。完全本地运行，无需账号或 API Key。
   en: An open-source MCP server that connects to your local or remote (SSH) Docker daemon, letting the model create containers, run compose, inspect logs and live status, and manage images, networks and volumes. Runs fully locally with no account or API key.
+  ar: "خادم MCP مفتوح المصدر يتصل بخادم Docker المحلي أو البعيد (عبر SSH)، فيتيح للنموذج إنشاء الحاويات، وتشغيل compose، وفحص السجلات والحالة المباشرة، وإدارة الصور والشبكات والأحجام. يعمل محليًا بالكامل دون حساب أو مفتاح API."
 review:
   zh: |
     Docker 几乎是现代软件的默认打包与运行方式，而这个 MCP 服务器把「起容器、看日志、查状态、跑 compose」这些日常操作用自然语言接到了模型手里。它连接你本机（或通过 SSH 的远程）Docker 守护进程，让 Agent 直接管理容器、镜像、网络和卷，还能读取每个容器的 CPU、内存等实时指标。

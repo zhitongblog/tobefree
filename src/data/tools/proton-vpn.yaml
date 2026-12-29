@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform]
 tagline:
   zh: 免费版不限流量的 VPN，这在行业里几乎是孤例
   en: A free VPN tier with no data cap — nearly unique in this industry
+  ar: "باقة VPN مجانية بلا حد للبيانات — ميزة نادرة جدًا في هذا المجال"
 description:
   zh: 瑞士公司 Proton 提供的 VPN 服务，全部客户端开源并经过独立审计。免费版不限流量、不限速、没有广告，可同时连接 1 台设备，服务器国家有限。采用无日志政策，不记录你的浏览活动。
   en: A VPN from the Swiss company Proton, with all clients open source and independently audited. The free tier has no data cap, no speed limit and no ads, allows one device at a time, and offers a limited set of server countries. It operates under a no-logs policy and does not record your browsing activity.
+  ar: "خدمة VPN من شركة Proton السويسرية، وجميع تطبيقاتها مفتوحة المصدر وخاضعة لتدقيق مستقل. تأتي الباقة المجانية بلا حد للبيانات أو السرعة ودون إعلانات، وتسمح بجهاز واحد في الوقت نفسه مع مجموعة محدودة من دول الخوادم. تعمل بسياسة عدم الاحتفاظ بالسجلات ولا تسجّل نشاط تصفحك."
 review:
   zh: |
     "免费 VPN"通常是一个危险的词。这个行业的免费产品，商业模式往往就是你本人：

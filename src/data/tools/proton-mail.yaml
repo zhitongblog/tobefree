@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform]
 tagline:
   zh: 瑞士出品的端到端加密邮箱，免费额度够日常用
   en: Swiss end-to-end encrypted email with a free tier that covers everyday use
+  ar: "بريد إلكتروني سويسري مشفّر من طرف إلى طرف مع باقة مجانية تكفي الاستخدام اليومي"
 description:
   zh: 世界最大的端到端加密邮件服务，邮件在离开设备前就加密，Proton 自己也读不到内容。位于瑞士、受严格隐私法保护，客户端开源、经独立审计。免费版即可拥有一个私密邮箱。
   en: The world's largest end-to-end encrypted email service — mail is encrypted before it leaves your device, so not even Proton can read it. Based in Switzerland under strict privacy law, with open-source, independently audited clients. The free tier gives you a private mailbox.
+  ar: "أكبر خدمة بريد إلكتروني مشفّر من طرف إلى طرف في العالم — يُشفَّر البريد قبل مغادرة جهازك، حتى Proton نفسها لا تستطيع قراءته. مقرها سويسرا تحت قوانين خصوصية صارمة، وتطبيقاتها مفتوحة المصدر وخاضعة لتدقيق مستقل. تمنحك الباقة المجانية صندوق بريد خاصًا."
 review:
   zh: |
     Proton Mail 是 隐私、加密与安全防护 领域中一款值得长期留存的代表作。世界最大的端到端加密邮件服务，邮件在离开设备前就加密，Proton 自己也读不到内容。位于瑞士、受严格隐私法保护，客户端开源、经独立审计。免费版即可拥有一个私密邮箱。

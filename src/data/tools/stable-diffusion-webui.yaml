@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "星数最高的 AI 画图工具，但已停止维护"
   en: "The most-starred AI image tool — but no longer maintained"
+  ar: "أشهر أداة لتوليد الصور بالذكاء الاصطناعي من حيث النجوم — لكنها لم تعد قيد الصيانة"
 description:
   zh: "AGPL-3.0 开源的本地 AI 画图前端，164,499 颗星，是这个领域星数最高、教程最多的项目。但它已经停止维护：最后一次代码提交是 2024 年 7 月 27 日，最新版本 v1.10.1 发布于 2025 年 2 月，仓库里有 2,502 个未关闭的 issue。代码仍可运行，但新模型和新硬件的适配不会再有。"
   en: "An AGPL-3.0 local AI image front end with 164,499 stars — the most-starred and most-tutorialed project in the space. It is however no longer maintained: the last code commit was 27 July 2024, the last release v1.10.1 in February 2025, and 2,502 issues sit open. It still runs, but support for new models and new hardware is not coming."
+  ar: "واجهة محلية لتوليد الصور بالذكاء الاصطناعي بترخيص AGPL-3.0 حققت 164,499 نجمة — وهو المشروع الأكثر شهرة وتوثيقًا بالشروحات في مجاله. لكنه لم يعد قيد الصيانة: آخر تعديل برمجي كان في 27 يوليو 2024، وآخر إصدار v1.10.1 في فبراير 2025، مع بقاء 2,502 مشكلة مفتوحة. لا يزال يعمل، لكن دعم النماذج والعتاد الجديد لن يصل."
 review:
   zh: |
     这是大多数中文教程的默认推荐，164,499 颗星，AGPL-3.0。也是这批里最需要先说清状态的。

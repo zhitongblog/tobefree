@@ -17,9 +17,11 @@ badges: [no-ads, no-tracking, offline, cross-platform]
 tagline:
   zh: 本地优先、点对点同步、端到端加密的知识库
   en: A local-first, peer-to-peer, end-to-end encrypted knowledge base
+  ar: "قاعدة معرفية تعمل محليًا أولًا بنمط الند للند وتشفير من طرف إلى طرف"
 description:
   zh: 本地优先的个人知识库，数据默认存在自己设备上，多设备之间走点对点同步和端到端加密，没有中心服务器保管你的内容。用「对象」和关系来组织信息，可以自己定义类型和属性，像给自己搭一个小型数据库而不是记流水账。
   en: A local-first personal knowledge base that keeps data on your own devices by default and syncs between them peer-to-peer with end-to-end encryption, so no central server holds your content. It organises information as objects and relations with types and properties you define — closer to building yourself a small database than keeping a running log.
+  ar: "قاعدة معرفية شخصية تعمل محليًا أولًا، تحفظ البيانات على أجهزتك افتراضيًا وتزامن بينها بنمط الند للند مع تشفير من طرف إلى طرف، فلا يحتفظ أي خادم مركزي بمحتواك. تنظّم المعلومات ككائنات وعلاقات بأنواع وخصائص تعرّفها بنفسك — أقرب إلى بناء قاعدة بيانات صغيرة لنفسك من مجرّد تدوين ملاحظات."
 review:
   zh: |
     源码可见，协议是自定的 Any Source Available License 1.0，桌面端仓库 8.8k 颗星。

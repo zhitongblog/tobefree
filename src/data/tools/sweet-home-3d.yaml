@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 画完户型图，直接走进去看看
   en: Draw the floor plan, then walk through it
+  ar: "ارسم مخطط المنزل ثم تجوّل داخله"
 description:
   zh: 面向装修和家居布置的三维设计软件。上方画二维平面图（拖墙、放门窗），下方实时生成三维效果，可以第一人称走进去看。自带家具库，也能导入模型，最后能渲染出照片级效果图和视频。
   en: Home design software for renovation and furniture layout. Draw the 2D floor plan on top — drag walls, drop in doors and windows — while a 3D view builds live below, which you can walk through in first person. It ships a furniture library, imports models, and renders photo-quality stills and videos.
+  ar: "برنامج تصميم منزلي للترميم وتوزيع الأثاث. ارسم المخطط ثنائي الأبعاد في الأعلى — اسحب الجدران وضع الأبواب والنوافذ — بينما يُبنى العرض ثلاثي الأبعاد مباشرةً في الأسفل ويمكنك التجوّل داخله بمنظور الشخص الأول. يأتي بمكتبة أثاث، ويستورد النماذج، وينتج صورًا وفيديوهات بجودة فوتوغرافية."
 review:
   zh: |
     装修时最难的事情之一，是在脑子里想象"这面墙拆了之后客厅会不会显得空"、

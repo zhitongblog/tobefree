@@ -17,9 +17,11 @@ badges: [open-source, no-ads, cross-platform, self-hostable]
 tagline:
   zh: 群聊按话题分流，几百人也不会刷屏
   en: Group chat organized by topic — hundreds of people without the flood
+  ar: "دردشة جماعية منظمة حسب المواضيع — مئات الأشخاص من دون فوضى الرسائل"
 description:
   zh: 开源团队沟通工具，核心特色是"频道 + 话题"两层结构。每条消息都属于一个具体话题，可以像邮件一样按话题回看和回复，异步协作时不用把几百条混在一起的消息全部翻一遍。可以完全自建。
   en: An open-source team communication tool built around a two-level structure of channels and topics. Every message belongs to a specific topic that can be read and replied to like an email thread, so asynchronous collaboration does not require scrolling through hundreds of interleaved messages. Fully self-hostable.
+  ar: "أداة تواصل مفتوحة المصدر للفرق مبنية على هيكل ثنائي المستوى من القنوات والمواضيع. تنتمي كل رسالة إلى موضوع محدد يمكن قراءته والرد عليه كما في سلاسل البريد الإلكتروني، فلا يتطلب التعاون غير المتزامن التمرير عبر مئات الرسائل المتداخلة. قابلة للاستضافة الذاتية بالكامل."
 review:
   zh: |
     Slack 和一般群聊有个共同的结构问题：**所有话题挤在一条时间线上**。

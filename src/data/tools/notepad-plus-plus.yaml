@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: Windows 上的经典开源代码与文本编辑器
   en: The classic open-source code and text editor for Windows
+  ar: "محرر الشيفرة والنصوص الكلاسيكي مفتوح المصدر لنظام Windows"
 description:
   zh: 轻快的 Windows 源码编辑器与记事本替代品，支持约 80 种语言的语法高亮、代码折叠与多标签编辑。基于 Scintilla，启动快、占用小，永久免费开源。
   en: A fast Windows source-code editor and Notepad replacement with syntax highlighting for around 80 languages, code folding and tabbed editing. Built on Scintilla — quick to launch, light on resources, free and open source forever.
+  ar: "محرر شيفرة مصدري سريع لنظام Windows وبديل عن Notepad، مع إبراز صيغة لنحو 80 لغة وطيّ الشيفرة وتحرير بالتبويبات. مبني على Scintilla — سريع الإقلاع، خفيف على الموارد، ومجاني ومفتوح المصدر دائمًا."
 review:
   zh: |
     Notepad++ 是 开源工具 领域中一款值得长期留存的代表作。轻快的 Windows 源码编辑器与记事本替代品，支持约 80 种语言的语法高亮、代码折叠与多标签编辑。基于 Scintilla，启动快、占用小，永久免费开源。

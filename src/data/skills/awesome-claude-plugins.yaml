@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: 收录 100+ 顶级 Claude Code 插件、生命周期 Hooks、自定义斜杠命令与多 Agent 技能的导航库
   en: Curated directory of 100+ top Claude Code plugins, lifecycle hooks, slash commands, and multi-agent skills
+  ar: "دليل منتقى لأفضل أكثر من 100 إضافة وخطاف دورة حياة وأمر مائل ومهارة متعددة الوكلاء لـ Claude Code"
 description:
   zh: 系统整理社区最受欢迎的 Claude Code 插件市场源（Marketplace）、自动化 Git/测试 Hooks、状态栏定制以及跨框架技能包，并附带一键安装指令。
   en: Catalogs the best community plugin marketplaces, pre-commit/post-edit hooks, custom slash commands, and domain skills for Claude Code and compatible terminal agents.
+  ar: "يفهرس أفضل متاجر إضافات المجتمع، وخطافات pre-commit/post-edit، والأوامر المائلة المخصصة، والمهارات المتخصصة لـ Claude Code ووكلاء الطرفية المتوافقين."
 review:
   zh: |
     想一站式了解 Claude Code 的插件市场（`/plugin marketplace`）、Hooks 自动化脚本和热门斜杠命令？这份高星开源清单按实战场景做了极佳的分类整理，所有项目均开源免费。

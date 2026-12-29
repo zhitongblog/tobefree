@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: KDE 社区官方维护的轻量级浏览器，开箱自带 AdBlock 与零遥测纯净体验
   en: KDE’s lightweight cross-platform QtWebEngine web browser with built-in AdBlock
+  ar: "متصفح ويب خفيف متعدد المنصات من KDE مبني على QtWebEngine مع AdBlock مدمج"
 description:
   zh: 隶属 KDE 开源社区（前身为 QupZilla）的 GPL-3.0 桌面浏览器。基于 QtWebEngine 构建，不捆绑任何云端商业账号体系、新闻推荐或遥测埋点，开箱即内置完整的 AdBlock 广告拦截器、书签与历史记录侧边栏合二为一，干净轻快。
   en: Maintained by the KDE community under GPL-3.0, Falkon is a clean QtWebEngine browser that ships with integrated AdBlock, unified sidebar management and zero corporate telemetry or account walls.
+  ar: "متصفح QtWebEngine نظيف يرعاه مجتمع KDE برخصة GPL-3.0، ويأتي مع مانع إعلانات مدمج وإدارة موحدة للشريط الجانبي دون أي تتبع تجاري أو جدران حسابات."
 review:
   zh: |
     Falkon 是 开源工具 领域中一款值得长期留存的代表作。隶属 KDE 开源社区（前身为 QupZilla）的 GPL-3.0 桌面浏览器。基于 QtWebEngine 构建，不捆绑任何云端商业账号体系、新闻推荐或遥测埋点，开箱即内置完整的 AdBlock 广告拦截器、书签与历史记录侧边栏合二为一，干净轻快。

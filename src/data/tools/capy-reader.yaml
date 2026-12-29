@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 轻巧克制、活跃维护的 Android 开源 RSS 阅读器，原生支持本地订阅与 Miniflux/FreshRSS
   en: Fast, actively maintained open-source Android RSS reader supporting local feeds, FreshRSS, and Miniflux
+  ar: "قارئ RSS سريع ومفتوح المصدر ونشط الصيانة لنظام Android، يدعم الخلاصات المحلية وFreshRSS وMiniflux"
 description:
   zh: 一款设计干练、响应极快的开源 Android RSS 客户端。支持免账号本地订阅、离线缓存与全文提取，同时原生对接 FreshRSS、Miniflux 和 Feedbin，无广告、无订阅费，也没有臃肿的社区推荐流。
   en: A crisp, fast open-source Android RSS client focused purely on reading. Supports local account-free feeds with offline caching and full-text extraction alongside native FreshRSS, Miniflux, and Feedbin sync — zero ads or paywalls.
+  ar: "عميل RSS نظيف وسريع ومفتوح المصدر لنظام Android يركّز على القراءة فحسب. يدعم الخلاصات المحلية دون حساب مع التخزين المؤقت للعمل دون اتصال واستخراج النص الكامل، إلى جانب المزامنة الأصلية مع FreshRSS وMiniflux وFeedbin — بلا إعلانات أو حواجز دفع."
 review:
   zh: |-
     GPL-3.0 协议开源，持续高频迭代，是 Android 上非常顺手的现代轻量 RSS 阅读器。

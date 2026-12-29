@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 七十多种云存储，一套命令全管
   en: Seventy-plus cloud storage services, one set of commands
+  ar: "أكثر من سبعين خدمة تخزين سحابي بمجموعة أوامر واحدة"
 description:
   zh: 云存储的通用命令行工具。支持七十多种服务和协议——各家网盘、S3 兼容对象存储、WebDAV、FTP、SFTP、本地磁盘——用统一的命令在它们之间同步、复制、挂载和加密。可以把云盘挂载成本地磁盘，也能对上传内容做端到端加密。
   en: A universal command-line tool for cloud storage. It speaks over seventy services and protocols — consumer cloud drives, S3-compatible object storage, WebDAV, FTP, SFTP and local disks — with one set of commands to sync, copy, mount and encrypt between them. It can mount remote storage as a local drive and encrypt everything before upload.
+  ar: "أداة سطر أوامر شاملة للتخزين السحابي. تتعامل مع أكثر من سبعين خدمة وبروتوكولًا — من خدمات التخزين السحابي للمستهلكين إلى التخزين الكائني المتوافق مع S3 وWebDAV وFTP وSFTP والأقراص المحلية — عبر مجموعة أوامر واحدة للمزامنة والنسخ والتركيب والتشفير بينها. تستطيع تركيب التخزين البعيد كقرص محلي وتشفير كل شيء قبل رفعه."
 review:
   zh: |
     云存储的现实是：你可能同时有几家的空间——工作用一个、

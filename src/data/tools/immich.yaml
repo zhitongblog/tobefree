@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自己的 Google 相册，容量等于你的硬盘
   en: Google Photos on your own disk, with your disk as the storage limit
+  ar: "بديل Google Photos على قرصك الخاص، وسعة قرصك هي الحد الوحيد"
 description:
   zh: 自建照片和视频备份服务。手机装上 App 自动上传，网页端按时间线浏览，支持人脸识别聚类、地图视图、以图搜图、去重和多用户共享相册。全部在本地运行，不看广告、不限容量、不压缩画质。
   en: A self-hosted photo and video backup service. The mobile app uploads automatically, the web app browses by timeline, and it does face grouping, map views, search by image content, deduplication and shared albums for multiple users — all running locally, with no ads, no storage caps and no quality reduction.
+  ar: "خدمة مستضافة ذاتيًا لنسخ الصور والفيديو احتياطيًا. يرفع تطبيق الجوال الملفات تلقائيًا، ويتصفحها تطبيق الويب زمنيًا، مع تجميع الوجوه، وعرض الخريطة، والبحث بمحتوى الصورة، وإزالة التكرار، والألبومات المشتركة لعدة مستخدمين — كلها تعمل محليًا دون إعلانات أو حدود تخزين أو تقليل للجودة."
 review:
   zh: |
     Google 相册免费额度用完之后，很多人才意识到十几年的照片被押在了别人手里。

@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 用现代开源引擎重制的《红色警戒》《命令与征服》与《沙丘 2000》，原生高分屏与联机大厅
   en: Open-source classic RTS game engine recreating Red Alert, Command & Conquer and Dune 2000
+  ar: "محرك ألعاب RTS كلاسيكية مفتوح المصدر يعيد بناء Red Alert وCommand & Conquer وDune 2000"
 description:
   zh: GPL-3.0 开源的经典即时战略（RTS）游戏重制引擎。完美支持现代高分辨率宽屏、战争迷雾、单位生产队列、战局录像回放以及全球免费多人联机大厅，装完即可直接免费畅玩初代《红色警戒》《泰伯利亚黎明》与《沙丘 2000》。
   en: A GPL-3.0 engine that modernizes classic Westwood strategy games (Red Alert, Tiberian Dawn, Dune 2000) for current operating systems with widescreen support, fog of war, replays and built-in online multiplayer.
+  ar: "محرك برخصة GPL-3.0 يحدّث ألعاب الاستراتيجية الكلاسيكية من Westwood (Red Alert وTiberian Dawn وDune 2000) لأنظمة التشغيل الحديثة مع دعم الشاشات العريضة وضباب الحرب والإعادات واللعب الجماعي المدمج عبر الإنترنت."
 review:
   zh: |
     OpenRA 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的经典即时战略（RTS）游戏重制引擎。完美支持现代高分辨率宽屏、战争迷雾、单位生产队列、战局录像回放以及全球免费多人联机大厅，装完即可直接免费畅玩初代《红色警戒》《泰伯利亚黎明》与《沙丘 2000》。

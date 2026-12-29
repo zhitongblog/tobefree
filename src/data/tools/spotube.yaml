@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 轻量无广告的开源跨平台音乐客户端，支持同步歌单与逐字滚动歌词
   en: Open-source, cross-platform music client with synced lyrics and zero ads or telemetry
+  ar: "عميل موسيقى مفتوح المصدر ومتعدد المنصات بكلمات متزامنة وبلا إعلانات أو قياس عن بُعد"
 description:
   zh: 用 Flutter 编写的开源跨平台音乐播放器。不捆绑沉重的 Electron 浏览器内核，内存占用极低，支持歌单曲库管理、桌面端与移动端逐字同步歌词以及无广告纯净播放体验。
   en: A lightweight Flutter-based open-source music client across desktop and mobile featuring time-synced lyrics, playlist management and an ad-free, telemetry-free listening experience.
+  ar: "عميل موسيقى خفيف ومفتوح المصدر مبني بـ Flutter للحاسوب والهاتف، يتميز بكلمات أغانٍ متزامنة زمنيًا، وإدارة قوائم التشغيل، وتجربة استماع خالية من الإعلانات والتتبع."
 review:
   zh: |
     Spotube 是 开源工具 领域中一款值得长期留存的代表作。用 Flutter 编写的开源跨平台音乐播放器。不捆绑沉重的 Electron 浏览器内核，内存占用极低，支持歌单曲库管理、桌面端与移动端逐字同步歌词以及无广告纯净播放体验。

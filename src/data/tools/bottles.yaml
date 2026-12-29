@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 每个 Windows 程序住一个独立环境，互不干扰
   en: Every Windows program gets its own isolated environment
+  ar: "يحصل كل برنامج Windows على بيئته المعزولة الخاصة"
 description:
   zh: Linux 上运行 Windows 程序的图形化工具。每个程序装在一个独立的「瓶子」里，各自带自己的 Wine 版本、依赖库和注册表，互不影响。可以给瓶子做快照后回滚，也可以打包导出搬到另一台机器。
   en: A graphical way to run Windows programs on Linux. Each program lives in its own "bottle" with its own Wine build, dependencies and registry, isolated from the others. Bottles can be snapshotted and rolled back, or packaged and exported to another machine.
+  ar: "طريقة رسومية لتشغيل برامج Windows على Linux. يعيش كل برنامج داخل «قارورته» (bottle) الخاصة مع نسخة Wine واعتماديات وسجلّ (registry) مستقل ومعزول عن البقية. يمكن أخذ لقطات للقوارير والتراجع عنها، أو حزمها وتصديرها إلى جهاز آخر."
 review:
   zh: |
     GPL-3.0 协议，8839 颗星。

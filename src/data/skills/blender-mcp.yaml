@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 用自然语言驱动 Blender 做 3D 建模
   en: Drive Blender for 3D modeling with natural language
+  ar: "تحكّم في Blender للنمذجة ثلاثية الأبعاد باللغة الطبيعية"
 description:
   zh: 开源的 MCP 服务器，通过一个 Blender 插件把本地 Blender 会话交给模型，让 AI 用自然语言创建、修改场景、调材质、跑 Python 脚本，还能接入 Poly Haven 素材库。
   en: An open-source MCP server that hands a live local Blender session to the model via an add-on, letting AI create and modify scenes, tweak materials and run Python scripts in natural language, with optional Poly Haven asset access.
+  ar: "خادم MCP مفتوح المصدر يربط جلسة Blender محلية حيّة بالنموذج عبر إضافة، مما يتيح للذكاء الاصطناعي إنشاء المشاهد وتعديلها وضبط الخامات وتشغيل سكربتات Python باللغة الطبيعية، مع وصول اختياري إلى أصول Poly Haven."
 review:
   zh: |
     Blender MCP 把「用嘴建模」从概念变成了现实。它由一个 Blender 插件和一个 Python MCP 服务器组成，通过本地 socket 把你正在编辑的 Blender 会话直接暴露给模型——AI 能读取场景状态、创建和摆放物体、调整材质与灯光，甚至直接在 Blender 里执行 Python 脚本来完成复杂操作。

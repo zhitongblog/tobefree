@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 为 GitHub、YouTube、Reddit 等站点原生点赞旁加上 600+ 开源可验证 Emoji 表情反应
   en: Open-source browser extension adding 600+ verifiable emoji reactions beside Likes, Stars and upvotes
+  ar: "إضافة متصفح مفتوحة المصدر تضيف أكثر من 600 تفاعل رمزي قابل للتحقق بجانب أزرار الإعجاب والنجوم والتصويت"
 description:
   zh: GPL-3.0 开源浏览器扩展，在 GitHub、GitLab、YouTube、Reddit、Amazon、X、IMDb 等站点的点赞或星标旁嵌入独立的 600+ Emoji 反应层，支持 26 种语言搜索与深浅色主题自适应，所有公开计数均可通过开源工具独立复算验证。
   en: A GPL-3.0 browser extension that places a 600+ emoji reaction palette beside native Like, Star and upvote buttons on GitHub, GitLab, YouTube, Reddit, Amazon, X and more — with 26-language search, auto light/dark theming, and publicly auditable counts.
+  ar: "إضافة متصفح برخصة GPL-3.0 تضع لوحة تفاعلات تضم أكثر من 600 رمز تعبيري بجانب أزرار الإعجاب والنجمة والتصويت الأصلية على GitHub وGitLab وYouTube وReddit وAmazon وX وغيرها — مع بحث بـ 26 لغة، وتبديل تلقائي للوضع الفاتح/الداكن، وعدادات قابلة للتدقيق علناً."
 review:
   zh: |-
     GPL-3.0 开源协议，支持 Chrome、Firefox、Edge 及各类 Chromium 衍生浏览器，完全免费、无付费档、无广告、无第三方追踪，依靠捐赠维持运营。

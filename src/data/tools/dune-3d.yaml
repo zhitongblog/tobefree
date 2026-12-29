@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: SolveSpace 的约束手感，加上 SolveSpace 做不到的 STEP 和倒角
   en: SolveSpace-style constraints, plus the STEP support and fillets SolveSpace lacks
+  ar: "قيود بأسلوب SolveSpace مع دعم STEP واستدارة الحواف التي يفتقر إليها SolveSpace"
 description:
   zh: 开源的参数化三维 CAD，作者也是 Horizon EDA 的开发者。草图可以直接在三维空间里画、加约束，拉伸也能约束；几何内核用 Open CASCADE，能导入导出 STEP、做倒圆角和倒角，约束求解器来自 SolveSpace。导出 STEP、STL 和 DXF。
   en: Open-source parametric 3D CAD from the developer of Horizon EDA. Sketches can be drawn and constrained directly in 3D, and extrusions can be constrained too. The geometry kernel is Open CASCADE, so it imports and exports STEP and does fillets and chamfers; the constraint solver comes from SolveSpace. It exports STEP, STL and DXF.
+  ar: "برنامج تصميم ثلاثي الأبعاد بارامتري (CAD) مفتوح المصدر من مطوّر Horizon EDA. يمكن رسم المخططات وفرض القيود عليها مباشرة في الفضاء ثلاثي الأبعاد، وتقييد عمليات البثق أيضاً. يعتمد على نواة الهندسة Open CASCADE لاستيراد وتصدير STEP وتنفيذ استدارة الحواف وشطفها، بينما يستمد محرك القيود من SolveSpace. يصدّر ملفات STEP وSTL وDXF."
 review:
   zh: |
     GPL-3.0 协议，2,090 颗星。2024 年 1 月发布 1.0，最新的 1.4.0 发布于 2026 年 1 月。

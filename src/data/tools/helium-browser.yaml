@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 剔除全部 Google 追踪与臃肿功能、原生内置 uBlock Origin 的开源极简 Chromium 浏览器
   en: Privacy-first, bloat-free open-source Chromium browser with zero Google telemetry and uBlock Origin built in
+  ar: "متصفح Chromium مفتوح المصدر يركز على الخصوصية وخالٍ من الانتفاخ، بدون قياسات Google ومع uBlock Origin مدمجًا"
 description:
   zh: 由知名开源工具团队 imput（Cobalt 作者）打造的 GPL-3.0 隐私浏览器。基于 ungoogled-chromium 进一步打磨，默认零遥测、无加密货币钱包、无强制 AI 侧边栏，开箱自带 uBlock Origin 广告拦截与干净的现代界面。
   en: A GPL-3.0 privacy browser from the imput team (makers of Cobalt). Built atop ungoogled-chromium with zero Google telemetry, no crypto clutter, no forced AI sidebars, and uBlock Origin pre-installed for clean, fast browsing out of the box.
+  ar: "متصفح خصوصية برخصة GPL-3.0 من فريق imput (صنّاع Cobalt). مبني على ungoogled-chromium دون أي قياسات عن بُعد من Google، أو فوضى عملات رقمية، أو أشرطة AI جانبية مفروضة، ومع uBlock Origin مثبتًا مسبقًا لتصفح نظيف وسريع منذ اللحظة الأولى."
 review:
   zh: |-
     GPL-3.0 协议开源，GitHub 2.3 万+ 星，是近年来增长极快的「干净版 Chrome」替代选择。

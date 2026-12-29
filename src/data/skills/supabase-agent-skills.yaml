@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: Supabase 官方开源的 PostgreSQL 性能调优、索引设计与安全策略 Agent 技能
   en: Official MIT-licensed Agent Skills from Supabase for PostgreSQL performance, indexing, and Row-Level Security
+  ar: "مهارات Agent Skills الرسمية بترخيص MIT من Supabase لأداء PostgreSQL والفهرسة وأمن مستوى الصفوف (Row-Level Security)"
 description:
   zh: Supabase 官方推出的开源 Agent Skills（MIT 协议），核心包含详尽的 PostgreSQL 最佳实践技能——覆盖索引选型、慢查询排查、连接池、Schema 设计、行级安全策略（RLS）与 Edge Functions，哪怕不托管在 Supabase 云上也极有价值。
   en: Official MIT-licensed Agent Skills from Supabase focused heavily on PostgreSQL engineering best practices — indexing, query optimization, schema design, connection pooling, and Row-Level Security — valuable for any Postgres codebase, not just Supabase cloud.
+  ar: "مهارات Agent Skills رسمية بترخيص MIT من Supabase تركّز بشدة على أفضل ممارسات هندسة PostgreSQL: الفهرسة وتحسين الاستعلامات وتصميم المخططات وتجميع الاتصالات وأمن مستوى الصفوف — مفيدة لأي مشروع Postgres، وليس لسحابة Supabase فحسب."
 review:
   zh: |-
     MIT 协议开源，GitHub 3100+ 星，亮点在于它并非浮于表面的云产品推销，而是实打实的 PostgreSQL 生产级数据库工程规范。

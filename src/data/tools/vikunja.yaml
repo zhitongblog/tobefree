@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 同一批任务，用列表、看板、甘特或日历随便看
   en: The same tasks as a list, a board, a Gantt chart or a calendar
+  ar: "المهام نفسها في صورة قائمة أو لوحة أو مخطط Gantt أو تقويم"
 description:
   zh: 自建的任务与项目管理工具。同一组任务可以切换成列表、看板、表格、甘特图和日历五种视图。支持子任务、依赖关系、标签、提醒、附件、指派和团队共享，提供 API 和 CalDAV 接入。
   en: A self-hosted task and project manager. The same set of tasks can be viewed as a list, a kanban board, a table, a Gantt chart or a calendar. It supports subtasks, dependencies, labels, reminders, attachments, assignment and team sharing, with an API and CalDAV access.
+  ar: "مدير مهام ومشاريع مستضاف ذاتيًا. يمكن عرض مجموعة المهام نفسها كقائمة، أو لوحة kanban، أو جدول، أو مخطط Gantt، أو تقويم. يدعم المهام الفرعية، والتبعيات، والوسوم، والتذكيرات، والمرفقات، والتعيين، والمشاركة الجماعية، مع واجهة API ودعم CalDAV."
 review:
   zh: |
     任务管理工具的商业化路径高度一致：免费版限项目数、

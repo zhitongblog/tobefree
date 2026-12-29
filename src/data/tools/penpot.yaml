@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 开源的界面设计与原型平台，Figma 的自由替代
   en: An open-source design and prototyping platform — the free answer to Figma
+  ar: "منصة تصميم وبناء نماذج أولية مفتوحة المصدر — البديل المجاني لـ Figma"
 description:
   zh: 面向产品团队的设计与原型工具，设计即代码（SVG/CSS/HTML）。可用官方云端，也能完全自托管掌控数据。
   en: A design and prototyping tool for product teams where designs are real code (SVG/CSS/HTML). Use the official cloud, or self-host it to fully own your data.
+  ar: "أداة تصميم ونماذج أولية لفرق المنتجات، حيث تكون التصاميم عبارة عن شيفرة حقيقية (SVG/CSS/HTML). يمكنك استخدام السحابة الرسمية أو استضافتها ذاتيًا لامتلاك بياناتك بالكامل."
 review:
   zh: |
     Penpot 是 设计、图像与音视频创作 领域中一款值得长期留存的代表作。面向产品团队的设计与原型工具，设计即代码（SVG/CSS/HTML）。可用官方云端，也能完全自托管掌控数据。

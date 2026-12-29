@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 在网页里管容器：看日志、进终端、改配置、重启
   en: Manage containers from a browser — logs, shell, config, restart
+  ar: "أدر حاوياتك من المتصفح — السجلات والطرفية والإعدادات وإعادة التشغيل"
 description:
   zh: Docker 与 Kubernetes 的网页管理界面。容器列表、实时日志、进容器终端、镜像与卷管理、compose 栈部署和更新全在浏览器里完成，不用 ssh 到机器上敲命令。社区版 Zlib 协议开源，功能完整。
   en: A web management interface for Docker and Kubernetes. Container lists, live logs, an in-container shell, image and volume management, and deploying or updating compose stacks all happen in the browser instead of over ssh. The community edition is open source under Zlib and functionally complete.
+  ar: "واجهة إدارة عبر الويب لـ Docker وKubernetes. تتم قوائم الحاويات والسجلات المباشرة والطرفية داخل الحاوية وإدارة الصور والأحجام ونشر أو تحديث حزم compose كلها من المتصفح بدلًا من SSH. النسخة المجتمعية مفتوحة المصدر بترخيص Zlib وكاملة الوظائف."
 review:
   zh: |
     社区版 Zlib 协议，3.85 万颗星。

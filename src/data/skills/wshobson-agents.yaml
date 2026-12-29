@@ -2,30 +2,40 @@ kind: skill
 name: wshobson Agents
 accent: '#6366F1'
 initials: WA
-license: 'MIT'
+license: MIT
 website: https://github.com/wshobson/agents
 repo: https://github.com/wshobson/agents
-install: '/plugin marketplace add wshobson/agents'
+install: /plugin marketplace add wshobson/agents
 featured: true
 popular: true
 selfMade: false
 added: '2026-07-05'
-tags: [claude-code, subagents, 插件市场, 技能集, 多客户端]
-clients: [Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - claude-code
+  - subagents
+  - 插件市场
+  - 技能集
+  - 多客户端
+clients:
+  - Claude Code
+  - Codex
+  - Cursor
+  - OpenCode
+  - Gemini CLI
+  - GitHub Copilot
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: 生产级的 Agent / Skill 插件市场，按需组装
   en: A production-grade agent & skill plugin marketplace you compose on demand
+  ar: سوق إضافات وكلاء ومهارات بمستوى إنتاجي تركّبها حسب الحاجة
 description:
-  zh: >-
-    Will Hobson 开源（MIT）的大型 Claude Code 插件市场，含约 88 个插件、190+ 专职子 Agent、
-    150+ 技能与 100+ 斜杠命令。理念是可组合：只装你需要的，控制 token 预算，用多个专家 Agent
-    协作完成复杂任务。GitHub 上 3.7 万+ star。
-  en: >-
-    Will Hobson's open-source (MIT) marketplace for Claude Code — around 88 plugins,
-    190+ specialized subagents, 150+ skills and 100+ slash commands. The bet is
-    composability: install only what you need, keep token budgets tight, and orchestrate
-    multiple expert agents for complex tasks. 37k+ GitHub stars.
+  zh: Will Hobson 开源（MIT）的大型 Claude Code 插件市场，含约 88 个插件、190+ 专职子 Agent、 150+ 技能与 100+ 斜杠命令。理念是可组合：只装你需要的，控制 token 预算，用多个专家 Agent 协作完成复杂任务。GitHub 上 3.7 万+ star。
+  en: 'Will Hobson''s open-source (MIT) marketplace for Claude Code — around 88 plugins, 190+ specialized subagents, 150+ skills and 100+ slash commands. The bet is composability: install only what you need, keep token budgets tight, and orchestrate multiple expert agents for complex tasks. 37k+ GitHub stars.'
+  ar: 'سوق Will Hobson مفتوح المصدر (MIT) لـ Claude Code — يضم نحو 88 إضافة وأكثر من 190 وكيلاً فرعياً متخصصاً و150+ مهارة و100+ أمر سلاش. يقوم على مبدأ القابلية للتركيب: ثبّت ما تحتاجه فقط، وحافظ على ميزانية الرموز (tokens)، ونسّق بين عدة وكلاء خبراء للمهام المعقدة. يتجاوز 37 ألف نجمة على GitHub.'
 review:
   zh: |
     很多 Agent 合集是"一大坨都塞给你"，wshobson/agents 反其道而行：它是一个插件市场，把子 Agent、

@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 主打高吞吐与前缀缓存复用的开源大模型与多模态推理服务引擎
   en: High-throughput Apache-2.0 serving framework for local LLMs and multimodal models with RadixAttention
+  ar: "إطار خدمة عالي الإنتاجية بترخيص Apache-2.0 لنماذج اللغة والوسائط المتعددة المحلية مع RadixAttention"
 description:
   zh: 由 LMSYS 社区打造的开源高性能大模型推理引擎，与 vLLM 并列自建推理双雄。凭借 RadixAttention 自动复用多轮对话与 Agent 系统提示词的 KV Cache，显著降低首字延迟、提升并发吞吐，提供完整 OpenAI 兼容接口。
   en: An open-source high-performance serving engine from the LMSYS community alongside vLLM. Uses RadixAttention to reuse KV cache across multi-turn chats and agent system prompts, slashing latency and boosting throughput behind an OpenAI-compatible API.
+  ar: "محرّك خدمة مفتوح المصدر عالي الأداء من مجتمع LMSYS إلى جانب vLLM. يستخدم RadixAttention لإعادة استخدام ذاكرة KV cache عبر المحادثات متعددة الأدوار وموجّهات النظام للوكلاء، مما يقلّص زمن الاستجابة ويرفع الإنتاجية خلف واجهة API متوافقة مع OpenAI."
 review:
   zh: |-
     Apache-2.0 协议开源，GitHub 3.9 万+ 星，是自建生产级开源大模型（DeepSeek、Qwen、Llama 及视觉多模态模型）服务的核心引擎之一。

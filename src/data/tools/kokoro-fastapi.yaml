@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 用 82M 超轻模型跑出自然人声的本地 TTS 服务，原生兼容 OpenAI 语音接口
   en: Dockerized ultra-fast local TTS server for Kokoro-82M with an OpenAI-compatible API and web UI
+  ar: "خادم TTS محلي فائق السرعة في Docker لنموذج Kokoro-82M مع API متوافق مع OpenAI وواجهة ويب"
 description:
   zh: 把爆火的开源轻量模型 Kokoro-82M 封装成开箱即用的本地 Docker/FastAPI 服务与网页播放器。仅 8200 万参数在普通 CPU 上也能高速实时出声，完整兼容 OpenAI `/v1/audio/speech` 接口，可直接接入 Open WebUI 与电子书朗读器。
   en: Wraps the remarkably natural 82M-parameter Kokoro TTS model into a ready-to-run local FastAPI server, Docker image, and web UI. Fast enough for real-time CPU synthesis and drop-in compatible with OpenAI’s `/v1/audio/speech` endpoint.
+  ar: "يغلّف نموذج Kokoro TTS الطبيعي بشكل لافت ذي 82M معامل في خادم FastAPI محلي جاهز للتشغيل وصورة Docker وواجهة ويب. سريع بما يكفي للتوليف الفوري على CPU ومتوافق مباشرة مع نقطة `/v1/audio/speech` الخاصة بـ OpenAI."
 review:
   zh: |-
     Apache-2.0 协议开源，解决了很多大模型 TTS 吃显存、部署麻烦的问题。

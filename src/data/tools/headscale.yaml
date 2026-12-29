@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 自己跑 Tailscale 的控制服务器，不用登录官方账号
   en: Run the Tailscale control server yourself, no official account needed
+  ar: "شغّل خادم التحكم لـ Tailscale بنفسك، دون الحاجة لحساب رسمي"
 description:
   zh: Tailscale 控制服务器的开源自建实现。在自己的服务器上跑起来后，把 Tailscale 官方客户端的登录服务器指向它，设备照样组成 WireGuard 内网，但设备注册、密钥和访问规则都由你自己管理。
   en: An open-source, self-hosted implementation of the Tailscale control server. Run it on your own server, point the official Tailscale clients' login server at it, and your devices still form a WireGuard network, while device registration, keys and access rules stay under your control.
+  ar: "تطبيق مفتوح المصدر ومستضاف ذاتيًا لخادم التحكم الخاص بـ Tailscale. شغّله على خادمك، ووجّه عملاء Tailscale الرسميين نحوه، وستظل أجهزتك تكوّن شبكة WireGuard بينما يبقى تسجيل الأجهزة والمفاتيح وقواعد الوصول تحت سيطرتك."
 review:
   zh: |
     BSD-3-Clause 协议，44,094 颗星。

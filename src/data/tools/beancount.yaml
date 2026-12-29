@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 账本就是一个文本文件，能进 Git
   en: Your ledger is a text file — and it belongs in Git
+  ar: "دفتر أستاذك ملف نصي — ومكانه الطبيعي داخل Git"
 description:
   zh: 纯文本复式记账工具。账本是人类可读的文本文件，用命令行工具校验和查询，配套的 Fava 提供网页报表界面。数据格式开放且永久可读，可以用 Git 做版本管理，也能用脚本批量处理。
   en: Plain-text double-entry accounting. The ledger is a human-readable text file, validated and queried by command-line tools, with the companion Fava providing a web reporting interface. The format is open and permanently readable, version-controllable with Git and scriptable in bulk.
+  ar: "محاسبة القيد المزدوج بالنص العادي. يكون دفتر الأستاذ ملفًا نصيًا مقروءًا للبشر يُتحقَّق منه ويُستعلَم عنه عبر أدوات سطر الأوامر، مع أداة Fava المرافقة التي توفّر واجهة تقارير عبر الويب. الصيغة مفتوحة وقابلة للقراءة دائمًا، وقابلة لإدارة الإصدارات عبر Git والأتمتة بالبرمجة النصية."
 review:
   zh: |
     Beancount 属于"纯文本记账"这一流派，它的账本长这样：

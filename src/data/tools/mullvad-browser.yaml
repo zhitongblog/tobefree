@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: Tor 浏览器的反指纹能力，但不走 Tor 网络
   en: Tor Browser's anti-fingerprinting, without the Tor network
+  ar: "حماية Tor Browser ضد البصمة الرقمية، دون المرور عبر شبكة Tor"
 description:
   zh: 由 Tor Project 与 Mullvad 合作开发的隐私浏览器。把 Tor 浏览器那套成熟的反指纹技术拿出来，去掉 Tor 网络本身——所有用户呈现出几乎相同的浏览器指纹，但走的是你自己的网络连接，速度正常。
   en: A privacy browser developed jointly by the Tor Project and Mullvad. It takes Tor Browser's mature anti-fingerprinting stack and removes the Tor network itself — every user presents a nearly identical browser fingerprint while traffic goes over your own connection at normal speed.
+  ar: "متصفح خصوصية طُوّر بشكل مشترك بين Tor Project وMullvad. يأخذ منظومة مقاومة البصمة الرقمية الناضجة من Tor Browser ويزيل شبكة Tor نفسها — بحيث يظهر كل مستخدم ببصمة متصفح متطابقة تقريبًا بينما تمر حركة البيانات عبر اتصالك المعتاد بسرعتها الطبيعية."
 review:
   zh: |
     追踪你的方式不只有 Cookie。**浏览器指纹**是更难防的一种：

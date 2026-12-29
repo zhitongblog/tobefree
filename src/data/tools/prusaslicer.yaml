@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 稳的那一个，很多切片器都是从它分出去的
   en: The stable one — and the ancestor of several other slicers
+  ar: "الأكثر استقرارًا — والأساس الذي انطلقت منه عدة برامج تقطيع أخرى"
 description:
   zh: 3D 打印切片软件，由 Prusa Research 开发并开源。支持熔丝打印和光固化树脂打印两种工艺，提供可变层高、有机支撑、多材料和按对象参数。OrcaSlicer、Bambu Studio 等都源自它的代码。
   en: 3D printing slicer software developed and open-sourced by Prusa Research. It covers both filament and resin printing, with variable layer height, organic supports, multi-material handling and per-object settings. OrcaSlicer and Bambu Studio both descend from its codebase.
+  ar: "برنامج تقطيع للطباعة ثلاثية الأبعاد طوّرته وأتاحته مفتوح المصدر شركة Prusa Research. يغطي الطباعة بالخيوط والراتنج مع ارتفاع طبقات متغير ودعامات عضوية ودعم متعدد المواد وإعدادات لكل مجسّم. انبثق كل من OrcaSlicer وBambu Studio من قاعدته البرمجية."
 review:
   zh: |
     PrusaSlicer 在这个领域的位置有点特殊：**它是很多其他切片器的源头**。

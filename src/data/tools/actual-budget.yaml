@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 信封预算法，把每一块钱都先分配好工作
   en: Envelope budgeting — give every dollar a job before you spend it
+  ar: "ميزانية الأظرف — خصّص وظيفة لكل دولار قبل أن تنفقه"
 description:
   zh: 采用信封预算法（零基预算）的开源理财工具：把这个月实际有的钱分配到各个类别，超支的类别必须从别处调剂。数据本地优先，可以自建同步服务器实现多设备同步，同步内容端到端加密。
   en: "An open-source budgeting app built on envelope (zero-based) budgeting: allocate the money you actually have across categories, and an overspent category must be covered by moving money from another. It is local-first, with an optional self-hosted sync server and end-to-end encrypted sync."
+  ar: "تطبيق ميزانية مفتوح المصدر يعتمد على ميزانية الأظرف (الميزانية الصفرية): وزّع المال الذي تملكه فعلًا على الفئات، وإذا تجاوزت إحدى الفئات حدّها يجب تغطية العجز بنقل المال من فئة أخرى. يعمل محليًا أولًا، مع خادم مزامنة اختياري قابل للاستضافة الذاتية ومزامنة مشفّرة من طرف إلى طرف."
 review:
   zh: |
     Actual 的核心方法叫**零基预算**：不是记录你花了什么，而是在花之前，

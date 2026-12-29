@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: Rust 编写的极速 Git 终端界面，面对超大代码仓库依然丝滑不卡顿
   en: Blazing-fast terminal UI for Git written in Rust that stays responsive on massive repositories
+  ar: "واجهة طرفية فائقة السرعة لـ Git مكتوبة بلغة Rust تبقى مستجيبة حتى في المستودعات الضخمة"
 description:
   zh: 用纯异步 Rust 开发的终端 Git 客户端。专门针对包含数十万次提交的大型单仓（Monorepo）做了性能优化，绝不冻结界面；底部常驻当前上下文快捷键提示，无需死记硬背键位即可高速完成分块暂存（Hunk Stage）、Blame 溯源与分支变基。
   en: An MIT-licensed terminal UI for Git written in async Rust. Engineered to stay responsive without UI freezes even on massive monorepos with hundreds of thousands of commits, featuring context-sensitive key hints at the bottom so you never have to memorize shortcuts.
+  ar: "واجهة طرفية لـ Git برخصة MIT مكتوبة بلغة Rust غير المتزامنة. صُمّمت لتبقى سريعة الاستجابة دون تجمّد حتى في مستودعات monorepo الضخمة التي تضم مئات الآلاف من التعديلات، مع تلميحات مفاتيح سياقية في الأسفل كي لا تضطر إلى حفظ الاختصارات."
 review:
   zh: |
     GitUI 是 开源工具 领域中一款值得长期留存的代表作。用纯异步 Rust 开发的终端 Git 客户端。专门针对包含数十万次提交的大型单仓（Monorepo）做了性能优化，绝不冻结界面；底部常驻当前上下文快捷键提示，无需死记硬背键位即可高速完成分块暂存（Hunk Stage）、Blame 溯源与分支变基。

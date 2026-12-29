@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 在电脑上搭乐高，搭完导出零件清单去买砖
   en: Build LEGO models on screen, then export the parts list and go buy the bricks
+  ar: "ابنِ نماذج LEGO على الشاشة، ثم صدّر قائمة القطع واشترِ المكعبات"
 description:
   zh: 开源的虚拟积木搭建软件，基于 LDraw 标准，自带一万多种零件。可以分步骤、分子模型搭建并生成搭建说明书，能导入 LEGO Digital Designer 的 LXF 文件和官方套装的零件清单，导出 BrickLink 采购清单、CSV、POV-Ray 和 OBJ 等格式。
   en: Open-source virtual brick building software based on the LDraw standard, with more than 10,000 parts included. Build in steps and submodels to produce building instructions, import LEGO Digital Designer LXF files and official set inventories, and export BrickLink wanted lists, CSV, POV-Ray, OBJ and other formats.
+  ar: "برنامج بناء مكعبات افتراضي مفتوح المصدر مبني على معيار LDraw، ويضم أكثر من 10,000 قطعة. ابنِ على خطوات ونماذج فرعية لإنتاج إرشادات بناء، واستورد ملفات LXF من LEGO Digital Designer وقوائم المجموعات الرسمية، وصدّر قوائم BrickLink المطلوبة وCSV وPOV-Ray وOBJ وغيرها."
 review:
   zh: |
     GPL-2.0 协议，2,874 颗星。2026 年 9 月 20 日发布 26.09，前一版是 2025 年 9 月的 25.09，

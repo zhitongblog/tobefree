@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, cross-platform, self-hostabl
 tagline:
   zh: 把不同品牌的智能设备收进一个界面，还能断网运行
   en: One interface for every smart-home brand — and it keeps working offline
+  ar: "واجهة واحدة لكل علامة تجارية للمنزل الذكي — وتواصل العمل دون إنترنت"
 description:
   zh: 开源智能家居中枢，支持数千种设备和品牌，把分散在各家 App 里的灯、插座、空调、传感器、摄像头统一到一个界面，并用自动化把它们串起来。控制在本地完成，厂商服务器挂了或断网了，家里的设备照常工作。
   en: An open-source smart home hub supporting thousands of devices and brands. It gathers the lights, plugs, air conditioners, sensors and cameras scattered across a dozen vendor apps into one interface and wires them together with automations. Control happens locally, so devices keep working when a vendor's cloud goes down or the internet drops.
+  ar: "مركز منزل ذكي مفتوح المصدر يدعم آلاف الأجهزة والعلامات التجارية. يجمع الإضاءة والمقابس والمكيفات والحساسات والكاميرات الموزعة عبر عشرات التطبيقات في واجهة واحدة ويربطها بالأتمتة. يتم التحكم محليًا، لذا تبقى الأجهزة عاملة حتى لو تعطلت سحابة الشركة أو انقطع الإنترنت."
 review:
   zh: |
     买了三个牌子的智能设备，就得装三个 App，还互相不认识——这是智能家居最真实的体验。

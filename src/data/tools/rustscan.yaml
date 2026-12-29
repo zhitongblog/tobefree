@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 3 秒钟扫完 65535 个端口并自动把开放端口喂给 Nmap 深度识别的极速扫描器
   en: The modern port scanner written in Rust that sweeps all 65k ports in seconds and pipes into Nmap
+  ar: "ماسح المنافذ الحديث المكتوب بلغة Rust الذي يمسح جميع المنافذ الـ 65 ألفًا في ثوانٍ ويمرّرها إلى Nmap"
 description:
   zh: 用异步 Rust 编写的 GPL-3.0 现代端口扫描工具。传统用 Nmap 扫全量 65535 个端口往往要等很久，RustScan 先在几秒钟内极速探出哪些端口处于开放状态，随后自动把这几个开放端口传给 Nmap 做服务版本与脚本深度分析，兼顾速度与深度。
   en: Written in async Rust under GPL-3.0, RustScan sweeps all 65,535 TCP ports in seconds to find open ports and automatically pipes only the live ones into Nmap for service fingerprinting.
+  ar: "مكتوب بلغة Rust غير المتزامنة بترخيص GPL-3.0، يمسح RustScan جميع منافذ TCP الـ 65,535 في ثوانٍ للعثور على المنافذ المفتوحة ويمرّر المنافذ النشطة فقط تلقائيًا إلى Nmap للتعرّف على الخدمات."
 review:
   zh: |
     RustScan 是 开源工具 领域中一款值得长期留存的代表作。用异步 Rust 编写的 GPL-3.0 现代端口扫描工具。传统用 Nmap 扫全量 65535 个端口往往要等很久，RustScan 先在几秒钟内极速探出哪些端口处于开放状态，随后自动把这几个开放端口传给 Nmap 做服务版本与脚本深度分析，兼顾速度与深度。

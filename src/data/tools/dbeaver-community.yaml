@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-signup, offline, cross-platform]
 tagline:
   zh: 一款工具连遍所有数据库的开源 SQL 客户端
   en: One open-source SQL client for every database
+  ar: "عميل SQL واحد مفتوح المصدر لكل قواعد البيانات"
 description:
   zh: 通用数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Oracle 等上百种数据库。强大的 SQL 编辑器、数据浏览、导入导出与图形化管理，Community 版永久免费开源。
   en: A universal database tool supporting MySQL, PostgreSQL, SQLite, Oracle and 100+ more. Powerful SQL editor, data browsing, import/export and visual admin — the Community edition is free and open source forever.
+  ar: "أداة شاملة لقواعد البيانات تدعم MySQL وPostgreSQL وSQLite وOracle وأكثر من 100 قاعدة بيانات أخرى. محرر SQL قوي وتصفح للبيانات واستيراد وتصدير وإدارة بصرية — ونسخة Community مجانية ومفتوحة المصدر للأبد."
 review:
   zh: |
     DBeaver Community 解决了每个开发者都头疼的问题：为不同数据库装一堆各不相同的客户端。它用一套界面连通几乎所有主流数据库，

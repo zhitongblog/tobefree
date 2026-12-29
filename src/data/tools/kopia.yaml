@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 加密去重的增量备份，存哪由你决定
   en: Encrypted, deduplicated incremental backup — you choose where it lands
+  ar: "نسخ احتياطي تزايدي مشفر مع إزالة التكرار — وأنت تختار أين يستقر"
 description:
   zh: 跨平台备份工具，有图形界面也有命令行。备份前在本地加密并去重，只上传变化的数据块。存储位置可以是本地硬盘、NAS、S3、Backblaze B2、Google Drive、WebDAV 等，服务商拿到的只有密文。支持快照、保留策略和定时任务。
   en: A cross-platform backup tool with both a GUI and a CLI. Data is encrypted and deduplicated locally before upload, so only changed blocks travel. Destinations include local disks, NAS, S3, Backblaze B2, Google Drive and WebDAV — and the provider only ever holds ciphertext. Snapshots, retention policies and scheduling are built in.
+  ar: "أداة نسخ احتياطي متعددة المنصات بواجهة رسومية وCLI. تُشفّر البيانات ويُزال تكرارها محليًا قبل الرفع، فتنتقل الكتل المتغيرة فقط. تشمل الوجهات الأقراص المحلية وNAS وS3 وBackblaze B2 وGoogle Drive وWebDAV — ولا يحمل المزود سوى نص مشفر. تتضمن لقطات وسياسات احتفاظ وجدولة مدمجة."
 review:
   zh: |
     备份是那种"平时觉得没必要、出事时后悔一辈子"的事。

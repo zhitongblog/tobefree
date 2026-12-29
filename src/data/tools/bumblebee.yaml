@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Perplexity 开源的只读开发者供应链与 MCP 配置安全扫描器，全离线秒级排查
   en: Read-only offline developer endpoint & supply-chain security scanner by Perplexity
+  ar: "ماسح أمان للقراءة فقط يعمل دون اتصال لأجهزة المطورين وسلسلة التوريد من Perplexity"
 description:
   zh: 使用 Go 编写的零网络外联本地安全审计工具，数秒内扫描本机 npm、PyPI、Go 依赖、VS Code 插件、浏览器扩展以及 MCP 配置文件是否包含已知投毒包或高危漏洞。
   en: A fast, read-only Go CLI that scans your local machine for compromised npm/PyPI/Go packages, malicious VS Code or browser extensions, and risky MCP configurations without making outbound network calls.
+  ar: "أداة CLI سريعة للقراءة فقط مكتوبة بـ Go تفحص جهازك المحلي بحثًا عن حزم npm/PyPI/Go المخترقة، وإضافات VS Code أو المتصفحات الخبيثة، وإعدادات MCP الخطيرة دون إجراء أي اتصالات خارجية."
 review:
   zh: |
     随着开发者在本地安装越来越多的第三方 MCP Server、VS Code 插件和开源包，供应链投毒已经成为头号安全威胁。Perplexity 安全团队开源的 Bumblebee 是一款专为开发者打造的「本机体检仪」。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 一张图告诉你 C 盘到底被什么占满了
   en: One picture showing exactly what filled your drive
+  ar: "صورة واحدة توضح لك بالضبط ما الذي ملأ قرصك"
 description:
   zh: 磁盘空间可视化分析工具。扫描磁盘后用矩形树图把每个文件画成一个方块，面积等于文件大小，颜色区分类型——占空间的东西一眼就能看见，点一下就能定位到具体路径。安装包约 3 MB。
   en: A disk space visualizer. After scanning, it renders every file as a rectangle in a treemap where area equals size and color indicates type — whatever is consuming your drive is immediately visible, and one click locates its exact path. The installer is about 3 MB.
+  ar: "أداة لتصوير مساحة القرص بصريًا. بعد الفحص، تعرض كل ملف على هيئة مستطيل ضمن خريطة شجرية تمثل فيها المساحة الحجم ويشير اللون إلى النوع، فيتضح فورًا ما يستهلك سعة التخزين، وبنقرة واحدة تحدد مساره الدقيق. يبلغ حجم المثبّت نحو 3 MB."
 review:
   zh: |
     "C 盘满了"是 Windows 上最经典的问题，而系统自带的存储设置只会告诉你

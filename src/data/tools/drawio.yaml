@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 画流程图和架构图，不用注册、不限图数
   en: Flowcharts and architecture diagrams — no account, no diagram limits
+  ar: "مخططات انسيابية ومعمارية — دون حساب ودون حدود لعدد المخططات"
 description:
   zh: 开源的图表绘制工具，用于流程图、架构图、UML、网络拓扑、思维导图和原型草图。桌面版完全离线，文件存在你自己的硬盘上。图形库覆盖 AWS、Azure、Kubernetes、Cisco 等主流技术图标，可导出 PNG、SVG、PDF 和可再编辑的 XML。
   en: An open-source diagramming tool for flowcharts, architecture diagrams, UML, network topology, mind maps and wireframes. The desktop build works entirely offline with files stored on your own disk. Shape libraries cover AWS, Azure, Kubernetes, Cisco and other major technology icon sets, and exports include PNG, SVG, PDF and re-editable XML.
+  ar: "أداة مفتوحة المصدر لرسم المخططات الانسيابية والمعمارية وUML وطوبولوجيا الشبكات والخرائط الذهنية والإطارات الشبكية. تعمل نسخة سطح المكتب دون إنترنت بالكامل مع حفظ الملفات على قرصك. تغطي مكتبات الأشكال أيقونات AWS وAzure وKubernetes وCisco وغيرها، وتدعم التصدير إلى PNG وSVG وPDF وXML قابل لإعادة التحرير."
 review:
   zh: |
     画个流程图这件事，商业工具的套路已经很成熟了：免费版限 3 张图、

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 跑在自己机器上的 AI 助理，在你已有的聊天软件里找你
   en: An AI assistant that runs on your own machine and meets you in the chat apps you already use
+  ar: "مساعد AI يعمل على جهازك الخاص ويتواصل معك عبر تطبيقات الدردشة التي تستخدمها بالفعل"
 description:
   zh: 开源的个人 AI Agent，装在自己的电脑上，通过 Telegram、Discord、Slack、iMessage 等 20 多个通道跟你对话，也有 macOS、Windows、Linux、iOS、安卓的原生客户端。它不只回答问题，还会调用工具、执行任务，凭据、记忆和状态都存在你自己的硬件上。
   en: An open-source personal AI agent that installs on your own computer and talks to you through Telegram, Discord, Slack, iMessage and 20-plus other channels, with native clients for macOS, Windows, Linux, iOS and Android. It does not just answer — it calls tools and carries out tasks, while credentials, memory and state stay on your own hardware.
+  ar: "وكيل AI شخصي مفتوح المصدر يُثبَّت على حاسوبك الخاص ويتواصل معك عبر Telegram وDiscord وSlack وiMessage وأكثر من 20 قناة أخرى، مع عملاء أصليين لأنظمة macOS وWindows وLinux وiOS وAndroid. لا يكتفي بالإجابة، بل يستدعي الأدوات وينفّذ المهام، بينما تبقى بيانات الاعتماد والذاكرة والحالة على أجهزتك."
 review:
   zh: |
     MIT 协议，38.9 万颗星，作者是 PSPDFKit 的创始人 Peter Steinberger。

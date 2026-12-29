@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 把复杂学术 PDF、公式与表格精准转为 Markdown/JSON 的开源本地文档解析神器
   en: High-accuracy open-source local PDF-to-Markdown/JSON parser with formula, table, and multi-column OCR
+  ar: "محلل محلي مفتوح المصدر عالي الدقة لتحويل PDF إلى Markdown/JSON مع OCR للمعادلات والجداول والأعمدة المتعددة"
 description:
   zh: OpenDataLab 开源的高精度文档解析工具，专为解决双栏论文、复杂表格、LaTeX 数学公式、页眉页脚去噪和扫描件 OCR 而生，输出干净的结构化 Markdown 与 JSON，非常适合本地知识库与大模型 RAG 预处理。
   en: Open-source document extraction toolkit from OpenDataLab built to handle multi-column academic papers, tables, LaTeX equations, reading-order detection, and scanned PDFs — outputting clean Markdown and JSON locally for RAG and LLMs.
+  ar: "أداة استخراج مستندات مفتوحة المصدر من OpenDataLab صُممت للتعامل مع الأوراق البحثية متعددة الأعمدة والجداول ومعادلات LaTeX واكتشاف ترتيب القراءة وملفات PDF الممسوحة ضوئيًا — مع إخراج Markdown وJSON نظيفين محليًا لتطبيقات RAG ونماذج LLM."
 review:
   zh: |-
     GitHub 8.4 万+ 星，采用 Apache-2.0 协议（附 MinerU 开源补充条款），是目前本地 PDF 转 Markdown 与公式表格识别的第一梯队开源方案。

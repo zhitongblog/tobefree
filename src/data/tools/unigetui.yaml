@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 给 winget、Scoop、Chocolatey 套一个图形界面，装更新卸都在一处
   en: A graphical front end for winget, Scoop and Chocolatey — install, update and remove in one place
+  ar: "واجهة رسومية لـ winget وScoop وChocolatey — ثبّت وحدّث واحذف من مكان واحد"
 description:
   zh: Windows 上的软件管理界面，把 WinGet、Scoop、Chocolatey、pip、npm、Cargo、.NET Tool、vcpkg 这些包管理器统一到一个窗口里。搜索、安装、批量更新、卸载都点鼠标完成，也能导出一份软件清单，换电脑后一次性装回来。
   en: A software management interface for Windows that unifies WinGet, Scoop, Chocolatey, pip, npm, Cargo, .NET Tool and vcpkg into one window. Search, install, bulk-update and uninstall by mouse, and export a package list to reinstall everything at once on a new machine.
+  ar: "واجهة لإدارة البرامج على Windows توحّد WinGet وScoop وChocolatey وpip وnpm وCargo و.NET Tool وvcpkg في نافذة واحدة. ابحث وثبّت وحدّث بالجملة وأزل التثبيت بالفأرة، وصدّر قائمة الحزم لإعادة تثبيت كل شيء دفعةً واحدة على جهاز جديد."
 review:
   zh: |
     MIT 协议，2.61 万颗星。

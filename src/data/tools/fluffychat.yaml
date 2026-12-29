@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform]
 tagline:
   zh: 界面像普通聊天软件的 Matrix 客户端，给不想折腾的人用
   en: A Matrix client that looks like an ordinary messenger, for people who do not want to tinker
+  ar: "عميل Matrix يبدو كأي تطبيق مراسلة عادي، لمن لا يريد الخوض في الإعدادات المعقدة"
 description:
   zh: 用 Flutter 写的 Matrix 客户端，目标是让去中心化聊天用起来和普通聊天软件一样简单。支持端到端加密、交叉签名验证、Spaces、语音消息、音视频通话和自定义表情贴纸，推送可以走 Firebase 或 UnifiedPush。
   en: A Matrix client written in Flutter, aiming to make decentralized chat as easy as an ordinary messenger. It supports end-to-end encryption with cross-signing, Spaces, voice messages, audio and video calls and custom stickers, with push via Firebase or UnifiedPush.
+  ar: "عميل Matrix مكتوب بإطار Flutter، يهدف إلى جعل الدردشة اللامركزية بسهولة تطبيقات المراسلة العادية. يدعم التشفير من طرف إلى طرف مع التحقق المتبادل (cross-signing)، والمساحات، والرسائل الصوتية، والمكالمات الصوتية والمرئية، والملصقات المخصصة، مع الإشعارات عبر Firebase أو UnifiedPush."
 review:
   zh: |
     AGPL-3.0 协议，3,100 颗星，由 Christian Kußowski 主导，

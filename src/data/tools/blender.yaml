@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费开源的全流程三维创作套件
   en: The free and open-source 3D creation suite
+  ar: "مجموعة الإبداع ثلاثي الأبعاد المجانية ومفتوحة المصدر"
 description:
   zh: 覆盖建模、雕刻、绑定、动画、仿真、渲染、合成到视频剪辑的完整 3D 管线，功能媲美万元级商业软件。装完即用，永不订阅。
   en: A complete 3D pipeline covering modeling, sculpting, rigging, animation, simulation, rendering, compositing and even video editing — rivaling software that costs thousands. Install once, never subscribe.
+  ar: "بيئة عمل ثلاثية الأبعاد متكاملة تشمل النمذجة، والنحت، والتجهيز (rigging)، والتحريك، والمحاكاة، والتصيير، والتركيب، وحتى تحرير الفيديو — وتنافس برامج تكلّف آلاف الدولارات. ثبّته مرة واحدة ولا تشترك أبدًا."
 review:
   zh: |
     Blender 大概是开源界最不可思议的成就之一：一款完全免费的软件，却能撑起从个人短片到院线电影的完整 3D 制作，奥斯卡获奖动画《Flow》就是用它做出来的。建模、雕刻、动画、Cycles/Eevee 渲染、几何节点、视频剪辑全部内建，还有海量社区插件。

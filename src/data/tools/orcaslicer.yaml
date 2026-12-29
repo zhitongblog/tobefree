@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 把模型切成打印机能懂的路径，还帮你把机器调准
   en: Turns models into printer paths, and helps you calibrate the machine
+  ar: "يحوّل النماذج ثلاثية الأبعاد إلى مسارات طباعة، ويساعدك على معايرة الطابعة"
 description:
   zh: 3D 打印切片软件。把 STL、3MF、STEP 模型转换成打印机执行的 G-code，控制层高、填充、支撑、速度和温度。内置一整套校准流程（流量、压力提前量、回抽、温度塔），支持主流品牌的打印机配置。
   en: 3D printing slicer software. It converts STL, 3MF and STEP models into the G-code a printer executes, controlling layer height, infill, supports, speed and temperature. It ships a complete calibration suite — flow, pressure advance, retraction, temperature towers — and profiles for mainstream printer brands.
+  ar: "برنامج تقطيع (slicer) للطباعة ثلاثية الأبعاد. يحوّل نماذج STL و3MF وSTEP إلى أوامر G-code تنفّذها الطابعة، مع التحكم في ارتفاع الطبقات ونسبة الحشو والدعامات والسرعة ودرجة الحرارة. يأتي مزوّدًا بحزمة معايرة متكاملة — تشمل التدفّق وتقديم الضغط والارتداد وأبراج الحرارة — وملفات إعدادات لمعظم علامات الطابعات الشهيرة."
 review:
   zh: |
     用 FreeCAD 或 OpenSCAD 建好模型之后，还差一步才能打印：

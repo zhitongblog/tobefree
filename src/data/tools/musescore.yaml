@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 写乐谱、听回放、导出 PDF，专业打谱不用买软件
   en: Write scores, hear them play back, export PDFs — no licence needed
+  ar: "دوّن النوتات الموسيقية، واستمع إلى عزفها، وصدّرها بصيغة PDF — دون الحاجة إلى ترخيص"
 description:
   zh: 开源打谱软件。输入五线谱、六线谱和鼓谱，实时回放试听，导出印刷级 PDF、图片、MIDI 和 MusicXML。支持多声部总谱、分谱、和弦符号、歌词排版，可接 MIDI 键盘输入。AppImage 约 183 MB。
   en: Open-source music notation software. Enter standard notation, tablature and drum parts, hear them played back live, and export print-quality PDF, images, MIDI and MusicXML. It handles multi-part scores, extracted parts, chord symbols and lyric layout, and accepts MIDI keyboard input. The AppImage is about 183 MB.
+  ar: "برنامج مفتوح المصدر لتدوين النوتات الموسيقية. أدخل التدوين القياسي والتابلتشر وأجزاء الإيقاع، واستمع إليها مباشرة، وصدّر ملفات PDF جاهزة للطباعة وصورًا وMIDI وMusicXML. يدعم النوتات متعددة الأصوات واستخراج الأجزاء ورموز الكوردات وكلمات الأغاني وإدخال لوحات مفاتيح MIDI، ويبلغ حجم ملف AppImage نحو 183 MB."
 review:
   zh: |
     打谱软件长期是 Sibelius 和 Finale 的天下，正版价格对学生和业余音乐人来说很不友好。

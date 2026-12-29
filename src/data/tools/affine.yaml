@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 文档、白板、表格是同一份数据的三种视图
   en: Docs, whiteboard and tables as three views of the same data
+  ar: "المستندات واللوحة البيضاء والجداول كثلاث طرق عرض للبيانات نفسها"
 description:
   zh: 开源的知识工作空间，把 Notion 那样的块编辑器和 Miro 那样的无限白板做成同一份内容的两种视图——同一段文字既能在文档里排版，也能拖到白板上当卡片用。本地优先，数据存在自己的磁盘上，断网照常写，社区版 MIT 协议可自建。
   en: An open-source knowledge workspace where a Notion-style block editor and a Miro-style infinite canvas are two views of the same content — the same paragraph can be laid out in a document and dragged onto the whiteboard as a card. Local-first, with data on your own disk, fully usable offline, and the MIT-licensed community edition is self-hostable.
+  ar: "مساحة عمل معرفية مفتوحة المصدر يظهر فيها محرر الكتل بأسلوب Notion واللوحة اللانهائية بأسلوب Miro كعرضين للمحتوى نفسه — إذ يمكن تنسيق الفقرة ذاتها في مستند وسحبها إلى اللوحة البيضاء كبطاقة. تعمل محليًا أولًا مع حفظ بياناتك على قرصك، وقابلة للاستخدام بالكامل دون اتصال، ونسختها المجتمعية بترخيص MIT قابلة للاستضافة الذاتية."
 review:
   zh: |
     MIT 协议（社区版），72.3k 颗星。

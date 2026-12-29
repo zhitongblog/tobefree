@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 让 AI 直接开一个真实 Chrome 来调试
   en: Let AI drive a real Chrome to debug your app
+  ar: "اسمح للذكاء الاصطناعي بتشغيل متصفح Chrome حقيقي لتصحيح أخطاء تطبيقك"
 description:
   zh: Google 官方出品的 MCP 服务器，把 Chrome DevTools 的能力开放给编码 Agent：控制真实浏览器、录制性能 trace、分析网络请求、抓控制台报错、截图与自动化操作，全部在本地进行。
   en: 'An official Google MCP server that hands Chrome DevTools to your coding agent: drive a real browser, record performance traces, inspect network requests, read console errors, take screenshots and automate actions — all locally.'
+  ar: "خادم MCP رسمي من Google يسلم أدوات Chrome DevTools لوكيل البرمجة: قيادة متصفح حقيقي، وتسجيل تتبعات الأداء، وفحص طلبات الشبكة، وقراءة أخطاء وحدة التحكم، والتقاط لقطات الشاشة، وأتمتة الإجراءات — وكل ذلك محليًا."
 review:
   zh: |
     过去 AI 帮你写完前端代码，也只能靠你手动打开浏览器去验证。Chrome DevTools MCP 把这一步交还给 Agent——它能开一个真实的 Chrome，点击页面、看网络瀑布、读控制台报错、录制性能 trace，然后拿着真实数据来定位问题，而不是猜。

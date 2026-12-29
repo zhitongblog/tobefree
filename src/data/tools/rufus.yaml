@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 小巧快速的可启动 U 盘制作工具
   en: A tiny, fast bootable USB creator
+  ar: "أداة صغيرة وسريعة لإنشاء أقراص USB قابلة للإقلاع"
 description:
   zh: 只有几百 KB 的绿色小工具，把 Windows、Linux 等 ISO 快速写入 U 盘制成启动盘，支持 UEFI 与 BIOS、GPT 与 MBR。免安装、开源、无广告。
   en: A few-hundred-KB portable tool that writes Windows, Linux and other ISOs to USB as a bootable drive, with UEFI/BIOS and GPT/MBR support. No install, open source, ad-free.
+  ar: "أداة محمولة بحجم بضع مئات من الكيلوبايتات تكتب صور ISO لنظام Windows وLinux وغيرها على USB كقرص قابل للإقلاع، مع دعم UEFI/BIOS وGPT/MBR. بلا تثبيت ومفتوحة المصدر وخالية من الإعلانات."
 review:
   zh: |
     Rufus 是 开源工具 领域中一款值得长期留存的代表作。只有几百 KB 的绿色小工具，把 Windows、Linux 等 ISO 快速写入 U 盘制成启动盘，支持 UEFI 与 BIOS、GPT 与 MBR。免安装、开源、无广告。

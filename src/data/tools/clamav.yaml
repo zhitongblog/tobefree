@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 开源杀毒引擎，不弹窗、不推销、不上传你的文件
   en: An open-source antivirus engine that never pops up, upsells or uploads your files
+  ar: "محرك مكافحة فيروسات مفتوح المصدر لا يُظهر نوافذ منبثقة ولا يروّج لترقيات ولا يرفع ملفاتك"
 description:
   zh: 开源的病毒扫描引擎，由 Cisco Talos 维护。主要用于服务器、邮件网关和文件共享服务的按需扫描，也可以在桌面上手动扫描可疑文件。没有常驻弹窗、没有付费升级提示，病毒库免费且每日更新。
   en: An open-source virus scanning engine maintained by Cisco Talos. It is mainly used for on-demand scanning on servers, mail gateways and file shares, and also works on the desktop for manually checking suspicious files. No resident pop-ups, no upgrade prompts, and the signature database is free and updated daily.
+  ar: "محرك فحص فيروسات مفتوح المصدر تصونه Cisco Talos. يُستخدم أساسًا للفحص عند الطلب على الخوادم وبوابات البريد ومشاركات الملفات، ويعمل أيضًا على سطح المكتب لفحص الملفات المشبوهة يدويًا. بلا نوافذ منبثقة مقيمة، وبلا إلحاح للترقية، وقاعدة التوقيعات مجانية وتُحدَّث يوميًا."
 review:
   zh: |
     免费杀毒软件是这个行业最脏的一块：常驻弹窗提醒你"发现 3 个风险，升级到专业版修复"、

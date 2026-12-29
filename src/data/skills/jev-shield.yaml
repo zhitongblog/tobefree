@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: 基于 Jev 类型化概率决策的毫秒级 MCP 工具调用安全筛查护栏
   en: Low-latency prompt injection and tool-call screening guardrail powered by Jev
+  ar: "حاجز حماية منخفض الكمون لفحص حقن الأوامر واستدعاءات الأدوات بدعم من Jev"
 description:
   zh: 在 AI Agent 执行高危 Shell 命令或读取外部不可信网页/邮件内容前，利用 Jev 的百毫秒级二元与多选概率判定，快速识别潜在的间接提示词注入（Indirect Prompt Injection）与越权指令。
   en: Screens untrusted external content and outgoing tool calls in tens of milliseconds using Jev calibrated probability checks to catch indirect prompt injection.
+  ar: "يفحص المحتوى الخارجي غير الموثوق واستدعاءات الأدوات الصادرة في عشرات المللي ثوانٍ باستخدام فحوصات احتمالية معايَرة من Jev لاكتشاف حقن الأوامر غير المباشر."
 review:
   zh: |
     Jev Shield MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。在 AI Agent 执行高危 Shell 命令或读取外部不可信网页/邮件内容前，利用 Jev 的百毫秒级二元与多选概率判定，快速识别潜在的间接提示词注入（Indirect Prompt Injection）与越权指令。

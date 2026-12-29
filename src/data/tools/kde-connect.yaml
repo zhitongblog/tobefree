@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 手机和电脑打通：通知、剪贴板、文件、遥控
   en: Bridges phone and computer — notifications, clipboard, files, remote control
+  ar: "جسر بين الهاتف والحاسوب — إشعارات، حافظة، ملفات، وتحكم عن بُعد"
 description:
   zh: 把手机和电脑连成一体的工具。手机通知转到电脑上显示并可回复、两端剪贴板互通、拖拽传文件、用手机当触控板和演示遥控器、在电脑上看手机电量、找手机、接打电话时自动暂停播放。全程走局域网加密直连。
   en: A tool that joins your phone and computer. Phone notifications appear on the desktop and can be replied to, the clipboard is shared both ways, files transfer by drag and drop, the phone works as a trackpad and presentation remote, and the desktop shows phone battery, rings a lost phone and pauses media on incoming calls. Everything runs over an encrypted direct connection on your local network.
+  ar: "أداة تربط هاتفك وحاسوبك. تظهر إشعارات الهاتف على سطح المكتب مع إمكانية الرد، وتُشارك الحافظة في الاتجاهين، وتُنقل الملفات بالسحب والإفلات، ويعمل الهاتف كلوحة لمس وجهاز تحكم في العروض، ويعرض الحاسوب بطارية الهاتف ويرن على الهاتف الضائع ويوقف الوسائط مؤقتًا عند المكالمات. كل ذلك عبر اتصال مباشر مشفر على شبكتك المحلية."
 review:
   zh: |
     苹果生态里 iPhone 和 Mac 之间的连贯性（通知同步、

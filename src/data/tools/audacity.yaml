@@ -17,9 +17,11 @@ badges: [open-source, no-ads, offline, no-signup, cross-platform]
 tagline:
   zh: 全球最流行的免费录音与音频剪辑软件
   en: The world's most popular free audio recorder and editor
+  ar: "أشهر مسجّل ومحرّر صوت مجاني في العالم"
 description:
   zh: 多轨录音、剪辑、降噪、变调变速一应俱全，支持 WAV/MP3/FLAC 等多种格式，本地运行无水印。
   en: Multi-track recording, editing, noise reduction, pitch and tempo tools with support for WAV, MP3, FLAC and more — runs locally with no watermark.
+  ar: "تسجيل وتحرير متعدد المسارات، وإزالة الضوضاء، وأدوات تعديل النبرة والسرعة مع دعم WAV وMP3 وFLAC وغيرها — يعمل محليًا ودون أي علامة مائية."
 review:
   zh: |
     从播客剪辑到会议录音，从消除杂音到给音频变速，Audacity 二十多年来一直是无数人的第一款音频软件。多轨编辑、丰富的效果器和插件生态，几乎覆盖日常音频处理的全部需求。

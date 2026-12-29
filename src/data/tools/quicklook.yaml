@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 把 macOS 最爽的「按空格键秒看文件」带到 Windows 资源管理器
   en: Bring macOS-style spacebar instant file preview to Windows File Explorer
+  ar: "أضف معاينة الملفات الفورية بمفتاح المسافة على طريقة macOS إلى مستكشف ملفات Windows"
 description:
   zh: GPL-3.0 开源的 Windows 效率小工具。选中任意图片、视频、PDF、压缩包、Markdown 或代码文件，按下空格键即可在毫秒间弹出预览窗口，再按一下空格立刻关闭，无需等待笨重的 Office 或看图软件缓慢启动。
   en: A GPL-3.0 utility that brings macOS Quick Look to Windows. Highlight any image, video, PDF, archive, Markdown or source file in Explorer and press Spacebar for an instant preview window.
+  ar: "أداة بترخيص GPL-3.0 تنقل ميزة Quick Look من macOS إلى Windows. حدّد أي صورة أو فيديو أو PDF أو أرشيف أو ملف Markdown أو شيفرة مصدرية في Explorer واضغط مفتاح Spacebar لفتح نافذة معاينة فورية."
 review:
   zh: |
     QuickLook 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的 Windows 效率小工具。选中任意图片、视频、PDF、压缩包、Markdown 或代码文件，按下空格键即可在毫秒间弹出预览窗口，再按一下空格立刻关闭，无需等待笨重的 Office 或看图软件缓慢启动。

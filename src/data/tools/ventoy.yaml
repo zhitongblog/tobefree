@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 拖进 ISO 就能启动的多系统 U 盘方案
   en: Drop in an ISO and boot — the multi-ISO USB solution
+  ar: "ضع ملف ISO وأقلع — حل ذاكرة USB متعددة الأنظمة"
 description:
   zh: 一次安装到 U 盘，之后只需把 ISO/WIM/IMG 等文件直接拖进去即可启动，无需反复格式化。一个 U 盘承载多个系统，启动时菜单选择。
   en: Install once to a USB drive, then just drag ISO/WIM/IMG files onto it and boot directly — no reformatting ever again. One stick holds many systems with a boot-time menu.
+  ar: "ثبّته مرة واحدة على ذاكرة USB، ثم اسحب ملفات ISO/WIM/IMG إليها وأقلع مباشرةً — بلا إعادة تهيئة بعد اليوم. ذاكرة واحدة تحمل عدة أنظمة مع قائمة إقلاع تلقائية."
 review:
   zh: |
     Ventoy 是 开源工具 领域中一款值得长期留存的代表作。一次安装到 U 盘，之后只需把 ISO/WIM/IMG 等文件直接拖进去即可启动，无需反复格式化。一个 U 盘承载多个系统，启动时菜单选择。

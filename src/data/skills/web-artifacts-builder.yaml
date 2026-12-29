@@ -10,20 +10,29 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [react, tailwind, shadcn, 前端, 官方]
-clients: [Claude, Claude Code, Claude Desktop]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - react
+  - tailwind
+  - shadcn
+  - 前端
+  - 官方
+clients:
+  - Claude
+  - Claude Code
+  - Claude Desktop
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: 用 React + Tailwind + shadcn/ui 做复杂网页小应用
   en: Build rich web artifacts with React, Tailwind and shadcn/ui
+  ar: ابنِ تطبيقات ويب تفاعلية غنية باستخدام React وTailwind وshadcn/ui
 description:
-  zh: >-
-    Anthropic 官方开源（Apache-2.0）技能，给 Claude 一套 React、Tailwind CSS、shadcn/ui
-    的脚手架和打包脚本，用来做带状态管理、多组件的复杂网页小应用，最后打包成单个 HTML 文件。
-  en: >-
-    An official open-source (Apache-2.0) skill giving Claude a React + Tailwind CSS + shadcn/ui
-    scaffold and bundling scripts for multi-component, stateful web artifacts, shipped as a single
-    HTML file.
+  zh: Anthropic 官方开源（Apache-2.0）技能，给 Claude 一套 React、Tailwind CSS、shadcn/ui 的脚手架和打包脚本，用来做带状态管理、多组件的复杂网页小应用，最后打包成单个 HTML 文件。
+  en: An official open-source (Apache-2.0) skill giving Claude a React + Tailwind CSS + shadcn/ui scaffold and bundling scripts for multi-component, stateful web artifacts, shipped as a single HTML file.
+  ar: مهارة رسمية مفتوحة المصدر (Apache-2.0) تزوّد Claude بهيكل React + Tailwind CSS + shadcn/ui ونصوص تجميع لبناء تطبيقات ويب متعددة المكونات وذات حالة (stateful)، وتُسَلَّم كملف HTML واحد.
 review:
   zh: |
     Web Artifacts Builder 是面向现代 AI 辅助编程与工作流的开源 AI Agent 技能包（Agent Skill）。Anthropic 官方开源（Apache-2.0）技能，给 Claude 一套 React、Tailwind CSS、shadcn/ui 的脚手架和打包脚本，用来做带状态管理、多组件的复杂网页小应用，最后打包成单个 HTML 文件。

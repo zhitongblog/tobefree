@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 不会突然说你"疑似商业用途"的远程控制
   en: Remote desktop that will never accuse you of "commercial use"
+  ar: "سطح مكتب بعيد لن يتهمك أبدًا بـ \"الاستخدام التجاري\""
 description:
   zh: 开源远程桌面软件，用法和 TeamViewer 一样——报 ID 和密码就能连。区别是它可以把中继服务器部署成你自己的，连接不经过任何第三方，也没有免费版时长、设备数和商业用途的限制。Windows 安装包约 21 MB。
   en: An open-source remote desktop tool that works like TeamViewer — read out an ID and password and connect. The difference is you can point it at your own relay server, so nothing passes through a third party, and there are no free-tier session timers, device caps or commercial-use restrictions. The Windows installer is about 21 MB.
+  ar: "أداة سطح مكتب بعيد مفتوحة المصدر تعمل بطريقة شبيهة بـ TeamViewer — أعطِ المعرّف وكلمة المرور واتصل. الفرق أنك تستطيع توجيهها إلى خادم الترحيل الخاص بك، فلا يمرّ شيء عبر طرف ثالث، ولا توجد مؤقتات للجلسات المجانية أو حدود للأجهزة أو قيود للاستخدام التجاري. يبلغ حجم مثبّت Windows نحو 21 MB."
 review:
   zh: |
     帮家里长辈修电脑的人都遇过这一幕：TeamViewer 弹窗说检测到商业用途，会话五分钟就断。

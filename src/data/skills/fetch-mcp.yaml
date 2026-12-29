@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 抓取网页并转成 Markdown 喂给模型
   en: Fetch a web page and convert it to Markdown for the model
+  ar: "اجلب صفحة ويب وحوّلها إلى Markdown ليناسب النموذج"
 description:
   zh: 官方参考实现的 MCP 服务器，抓取指定 URL 的内容并转换为简洁的 Markdown，便于模型高效阅读，支持分段获取长页面。
   en: An official reference MCP server that fetches a URL and converts its content into clean Markdown for efficient model consumption, with chunked reading of long pages.
+  ar: "خادم MCP مرجعي رسمي يجلب رابط URL ويحوّل محتواه إلى Markdown نظيف لاستهلاك أكثر كفاءة من قِبل النموذج، مع دعم القراءة المجزّأة للصفحات الطويلة."
 review:
   zh: |
     Fetch MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。官方参考实现的 MCP 服务器，抓取指定 URL 的内容并转换为简洁的 Markdown，便于模型高效阅读，支持分段获取长页面。

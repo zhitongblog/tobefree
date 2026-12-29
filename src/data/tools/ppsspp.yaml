@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: PSP 游戏跑在现代设备上，画质还更好了
   en: PSP games on modern hardware, looking better than they did
+  ar: "ألعاب PSP على الأجهزة الحديثة بمظهر أفضل مما كانت عليه"
 description:
   zh: PSP 掌机模拟器，可以把当年 480×272 的游戏用高分辨率重新渲染，画面比原机清晰数倍。支持手柄、存档、即时存档、纹理替换和金手指。Windows 版免安装压缩包约 19 MB。
   en: A PlayStation Portable emulator that re-renders games originally running at 480×272 at high resolution, several times sharper than the handheld ever was. It supports controllers, saves, save states, texture replacement and cheats. The portable Windows build is about 19 MB.
+  ar: "محاكي PlayStation Portable يعيد تصيير الألعاب التي كانت تعمل أصلًا بدقة 480×272 إلى دقة عالية تفوق وضوح الجهاز المحمول الأصلي بعدة أضعاف. يدعم أذرع التحكم والحفظ وحفظ الحالة واستبدال الخامات والشفرات. يبلغ حجم النسخة المحمولة لنظام Windows نحو 19 MB."
 review:
   zh: |
     PSP 的屏幕是 480×272，放在今天看颗粒感很重。PPSSPP 最直观的价值是**内部渲染分辨率可以调高**——

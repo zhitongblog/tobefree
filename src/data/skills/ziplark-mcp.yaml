@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 让 AI 帮你打包解包各种压缩文件
   en: Lets AI pack and unpack archives for you
+  ar: "دع الذكاء الاصطناعي يضغط الملفات المؤرشفة ويفك ضغطها نيابةً عنك"
 description:
   zh: Ziplark 自带 ziplark-mcp 服务器，把解压 ZIP/RAR/7z/tar、创建 ZIP/7z/tar 的能力开放给 AI —— 全部在本地完成，无需联网。
   en: Ziplark ships a ziplark-mcp server that exposes extracting ZIP/RAR/7z/tar and creating ZIP/7z/tar to AI — all done locally, no network needed.
+  ar: "يأتي Ziplark مع خادم ziplark-mcp الذي يتيح للذكاء الاصطناعي فك ضغط ملفات ZIP/RAR/7z/tar وإنشاء ملفات ZIP/7z/tar — وكل ذلك محلياً دون الحاجة إلى اتصال بالشبكة."
 review:
   zh: |
     Ziplark 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Ziplark 自带 ziplark-mcp 服务器，把解压 ZIP/RAR/7z/tar、创建 ZIP/7z/tar 的能力开放给 AI —— 全部在本地完成，无需联网。

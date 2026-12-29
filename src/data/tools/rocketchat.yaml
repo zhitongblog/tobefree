@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 支持全套私有化部署的开源团队即时通讯平台，数据完全留在企业自己服务器
   en: Open-source, self-hostable team communications platform for organizations requiring full data ownership
+  ar: "منصة تواصل فرق مفتوحة المصدر وقابلة للاستضافة الذاتية للمؤسسات التي تشترط امتلاك بياناتها بالكامل"
 description:
   zh: 老牌开源团队协作与即时通讯平台。提供频道、私聊、消息话题串、文件共享、端到端加密以及与 Matrix 联邦互通能力，支持使用 Docker 在内网完全断外网环境独立部署，配套全平台桌面与手机客户端。
   en: A mature self-hostable team chat platform featuring channels, threads, file sharing, end-to-end encryption and Matrix federation, with native apps across desktop and mobile.
+  ar: "منصة دردشة فرق ناضجة وقابلة للاستضافة الذاتية، تضم القنوات والسلاسل ومشاركة الملفات والتشفير من طرف إلى طرف والاتحاد مع Matrix، مع تطبيقات أصلية لسطح المكتب والهاتف."
 review:
   zh: |
     Rocket.Chat 是 开源工具 领域中一款值得长期留存的代表作。老牌开源团队协作与即时通讯平台。提供频道、私聊、消息话题串、文件共享、端到端加密以及与 Matrix 联邦互通能力，支持使用 Docker 在内网完全断外网环境独立部署，配套全平台桌面与手机客户端。

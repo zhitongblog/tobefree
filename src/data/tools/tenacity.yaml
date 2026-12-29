@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 社区维护的零遥测、纯离线 Audacity 开源分支
   en: Community-maintained, telemetry-free open-source multi-track audio editor forked from Audacity
+  ar: "محرّر صوت متعدد المسارات مفتوح المصدر بصيانة مجتمعية وخالٍ من القياس عن بُعد، متفرّع من Audacity"
 description:
   zh: 在 Audacity 被商业公司收购并尝试引入遥测与云服务功能后，由开源社区分叉维护的纯净多轨音频录制与编辑软件。彻底移除了所有联网追踪、崩溃上报与云端推销代码，百分之百保留你熟悉的波形剪辑、降噪与 VST 插件支持。
   en: Forked by the community when Audacity introduced telemetry after its corporate acquisition, Tenacity delivers the exact multi-track waveform editing, noise reduction and plugin support you know, stripped of all networking and tracking.
+  ar: "تفرّع عنه المجتمع عندما أضاف Audacity خصائص القياس عن بُعد بعد الاستحواذ عليه؛ يقدّم Tenacity تجربة تحرير الموجات الصوتية متعددة المسارات وتقليل الضوضاء ودعم الإضافات نفسها تمامًا، لكنه منزوع من أي اتصال شبكي أو تتبع."
 review:
   zh: |
     Tenacity 是 开源工具 领域中一款值得长期留存的代表作。在 Audacity 被商业公司收购并尝试引入遥测与云服务功能后，由开源社区分叉维护的纯净多轨音频录制与编辑软件。彻底移除了所有联网追踪、崩溃上报与云端推销代码，百分之百保留你熟悉的波形剪辑、降噪与 VST 插件支持。

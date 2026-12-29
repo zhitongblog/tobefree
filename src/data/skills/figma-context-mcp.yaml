@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 把 Figma 设计稿喂给 AI，一次性还原界面
   en: Give AI your Figma designs to one-shot the UI
+  ar: "قدّم تصاميم Figma للذكاء الاصطناعي لبناء الواجهة من المرة الأولى"
 description:
   zh: 开源的 MCP 服务器，通过 Figma API 把设计稿的布局与样式信息精简后交给 Cursor、Claude 等编码 Agent，让它们据此更准确地实现界面。需要 Figma 访问令牌。
   en: An open-source MCP server that pulls layout and styling from the Figma API, simplifies it, and feeds it to coding agents like Cursor and Claude so they implement the UI far more accurately. Requires a Figma access token.
+  ar: "خادم MCP مفتوح المصدر يسحب التخطيط والتنسيق من Figma API، ويبسّطه ثم يمرره إلى وكلاء البرمجة مثل Cursor وClaude لتنفيذ الواجهة بدقة أعلى بكثير. يتطلب رمز وصول لـ Figma."
 review:
   zh: |
     Framelink Figma MCP 解决了「AI 照着设计稿写代码」这件事上最恼人的痛点：光靠截图，模型只能猜像素；而它直接读取 Figma 文件的结构化数据——图层、约束、间距、颜色、字体——再把冗余信息裁掉，只留最相关的布局与样式喂给模型，一次性还原的准确度因此高出一大截。

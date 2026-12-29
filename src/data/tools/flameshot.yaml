@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 简单顺手的开源截图标注工具
   en: A simple, handy open-source screenshot annotator
+  ar: "أداة لقطات شاشة وشرح بسيطة وعملية ومفتوحة المصدر"
 description:
   zh: 一键截取屏幕区域，即时用箭头、文字、马赛克、高亮等工具标注，快捷高效。跨平台、开源、无广告，命令行也能调用。
   en: Grab a screen region with one shortcut and annotate it on the spot with arrows, text, blur and highlight. Cross-platform, open source, ad-free, with a CLI as well.
+  ar: "التقط أي جزء من الشاشة باختصار واحد وأضف عليه فوراً الأسهم والنصوص والتمويه والتمييز. متعددة المنصات ومفتوحة المصدر وخالية من الإعلانات، وتوفر واجهة CLI أيضاً."
 review:
   zh: |
     Flameshot 是 开源工具 领域中一款值得长期留存的代表作。一键截取屏幕区域，即时用箭头、文字、马赛克、高亮等工具标注，快捷高效。跨平台、开源、无广告，命令行也能调用。

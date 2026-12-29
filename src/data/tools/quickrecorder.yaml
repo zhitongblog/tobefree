@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 基于 macOS 原生 ScreenCaptureKit 的轻量开源录屏工具，免虚拟声卡直接录系统声音
   en: Lightweight native macOS screen recorder built on ScreenCaptureKit with direct system audio capture
+  ar: "مسجّل شاشة أصلي وخفيف لنظام macOS مبني على ScreenCaptureKit مع التقاط مباشر لصوت النظام"
 description:
   zh: 体积仅几 MB 的原生 macOS 开源录屏工具。无需安装 BlackHole 等第三方虚拟声卡驱动，即可直接录制系统内录音频、单窗口、多应用组合、鼠标高亮与画中画摄像头，支持 HEVC 硬件编码且彻底无水印。
   en: A tiny native Swift screen recorder for macOS. Captures system audio directly without virtual audio drivers like BlackHole, supports window/app/area recording, presenter overlay, and hardware HEVC encoding — completely free and watermark-free.
+  ar: "مسجّل شاشة صغير أصلي بلغة Swift لنظام macOS. يلتقط صوت النظام مباشرةً دون الحاجة لمشغلات صوت افتراضية مثل BlackHole، ويدعم تسجيل النوافذ أو التطبيقات أو المناطق، وتراكب المقدّم، وترميز HEVC المسرّع بالعتاد — مجاني بالكامل ودون علامات مائية."
 review:
   zh: |-
     AGPL-3.0 协议开源，GitHub 8800+ 星，直击 macOS 原生 QuickTime 录屏不能录系统声音的多年老痛点。

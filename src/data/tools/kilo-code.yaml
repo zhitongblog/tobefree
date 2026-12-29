@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 开源多模型 AI 编程助手与终端 Agent，融合架构规划、编码执行与自动调试
   en: Open-source multi-model AI coding agent for VS Code and CLI with Architect, Code, and Debug modes
+  ar: "وكيل برمجة AI مفتوح المصدر متعدد النماذج لـ VS Code وCLI بأوضاع Architect وCode وDebug"
 description:
   zh: 结合 Cline 与 Roo Code 生态优势的 Apache-2.0 开源编程 Agent，支持自带 API Key（BYOK）或连接本地 Ollama / LM Studio 模型，无强制订阅，原生支持 MCP 与 Agent Skills。
   en: An Apache-2.0 open-source AI coding agent combining multi-mode orchestration (Architect, Code, Debug), native MCP and Agent Skills support, and full BYOK or local Ollama/LM Studio compatibility.
+  ar: "وكيل برمجة AI مفتوح المصدر برخصة Apache-2.0 يجمع بين التنسيق متعدد الأوضاع (Architect وCode وDebug)، ودعم MCP وAgent Skills الأصلي، والتوافق الكامل مع BYOK أو Ollama/LM Studio المحلي."
 review:
   zh: |
     Kilo Code 是近期开源 AI 编程社区增长极快的一匹黑马。它采用 Apache-2.0 协议完全开源，既提供深度的编辑器分身模式（架构师模式、编码模式、调试模式），又支持终端 CLI 运行。

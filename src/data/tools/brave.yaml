@@ -17,9 +17,11 @@ badges: [open-source, no-signup, cross-platform]
 tagline:
   zh: Chromium 内核，广告拦截做进浏览器本身
   en: A Chromium browser with ad blocking built into the engine
+  ar: "متصفح Chromium بحجب إعلانات مدمج في المحرك"
 description:
   zh: 基于 Chromium 的开源浏览器，内置 Brave Shields 在网络层拦截广告与追踪器，不依赖扩展，手机端同样有效。能装 Chrome 商店的扩展，兼容性和 Chrome 基本一致。
   en: An open-source Chromium browser whose built-in Brave Shields block ads and trackers at the network layer — no extension required, and it works on mobile too. Chrome Web Store extensions install normally, so site compatibility matches Chrome.
+  ar: "متصفح Chromium مفتوح المصدر تحجب دروعه المدمجة (Brave Shields) الإعلانات والمتعقّبات على مستوى الشبكة — دون الحاجة لأي إضافة، ويعمل على الهواتف أيضًا. تُثبَّت إضافات متجر Chrome بشكل طبيعي، لذا يطابق توافق المواقع متصفح Chrome."
 review:
   zh: |
     Brave 最实在的价值在手机上。iOS 和 Android 的 Chrome、Safari 都装不了 uBlock Origin，

@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 发原图和文档前一键扒光 GPS 经纬度、相机序列号与作者姓名的开源元数据粉碎机
   en: Metadata Anonymisation Toolkit to strip hidden GPS coordinates and author info from photos and PDFs
+  ar: "أداة إخفاء البيانات الوصفية لإزالة إحداثيات GPS المخفية ومعلومات المؤلف من الصور وملفات PDF"
 description:
   zh: 手机拍的原图、导出的 PDF 和 Office 文档里往往藏着精确到门牌号的 GPS 坐标、设备指纹与电脑用户名。MAT2（及其图形界面 Metadata Cleaner）是 Tails 隐私系统御用的开源元数据清理工具，把文件发上网前一键彻底抹除所有隐藏属性。
   en: The Metadata Anonymisation Toolkit (bundled in Tails OS and wrapped by the GTK Metadata Cleaner GUI) strips hidden EXIF GPS coordinates, device serials and author names from images, PDFs, Office docs and audio files.
+  ar: "تُزيل حزمة Metadata Anonymisation Toolkit (المدمجة في نظام Tails OS والمغلّفة بواجهة GTK في Metadata Cleaner) إحداثيات GPS المخفية في EXIF والأرقام التسلسلية للأجهزة وأسماء المؤلفين من الصور وملفات PDF ومستندات Office وملفات الصوت."
 review:
   zh: |
     MAT2 (Metadata Cleaner) 是 隐私、加密与安全防护 领域中一款值得长期留存的代表作。手机拍的原图、导出的 PDF 和 Office 文档里往往藏着精确到门牌号的 GPS 坐标、设备指纹与电脑用户名。MAT2（及其图形界面 Metadata Cleaner）是 Tails 隐私系统御用的开源元数据清理工具，把文件发上网前一键彻底抹除所有隐藏属性。

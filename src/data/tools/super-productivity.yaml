@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 待办、番茄钟、工时统计做在一起，还不收订阅费
   en: Tasks, pomodoro and time tracking in one app, with no subscription
+  ar: "المهام وبومودورو وتتبّع الوقت في تطبيق واحد، بلا اشتراك"
 description:
   zh: 集任务管理、番茄钟和时间追踪于一体的桌面应用。每个任务可以估时、计时、拆子任务，一天结束能看到时间实际花在了哪。数据默认存在本地，可选用 WebDAV、Dropbox 或自建服务同步。
   en: A desktop application combining task management, a pomodoro timer and time tracking. Each task takes an estimate, can be timed and broken into subtasks, and at the end of the day you can see where the hours actually went. Data stays local by default, with optional sync over WebDAV, Dropbox or your own service.
+  ar: "تطبيق سطح مكتب يجمع بين إدارة المهام ومؤقّت بومودورو وتتبّع الوقت. يمكنك وضع تقدير زمني لكل مهمة، وتوقيتها وتقسيمها إلى مهام فرعية، ثم مراجعة أين ذهبت ساعات يومك فعليًا. تبقى البيانات محلية افتراضيًا، مع مزامنة اختيارية عبر WebDAV أو Dropbox أو خادمك الخاص."
 review:
   zh: |
     待办类应用几乎全都走上了订阅制：免费版限项目数、限提醒、

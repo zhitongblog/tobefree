@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 非营利社区自治的轻量级自建 Git 代码托管平台（Codeberg 官方底座）
   en: Community-governed, lightweight self-hosted Git service and software forge powering Codeberg
+  ar: "خدمة Git ومنصة تطوير برمجيات خفيفة تحكمها الجماعة ومستضافة ذاتياً، وتشغّل Codeberg"
 description:
   zh: 由公益组织 Codeberg e.V. 托管治理由 Go 语言编写的开源软件锻造台。承诺永远100%自由开源、无商业企业版阉割，极低内存占用即可运行完整的代码仓库、PR 评审、容器镜像库与 Forgejo Actions CI/CD。
   en: Stewarded under non-profit governance by Codeberg e.V., Forgejo provides Git hosting, pull requests, package registries, and GitHub Actions-compatible CI/CD on minimal RAM with zero open-core paywalls.
+  ar: "يدار Forgejo بحوكمة غير ربحية عبر Codeberg e.V.، ويوفّر استضافة Git وطلبات السحب وسجلات الحزم وتكامل CI/CD متوافق مع GitHub Actions باستهلاك ذاكرة ضئيل ومن دون جدران دفع للنسخ الاحترافية."
 review:
   zh: |
     在不少开源自托管项目转向「商业公司控股 + 企业版功能锁定（Open-Core）」的背景下，Forgejo 是由德国非营利组织 Codeberg e.V. 守护的纯社区分支。它明确保证永远不会出现付费专属功能或遥测后门。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 全家共用的菜谱库、一周菜单和买菜清单
   en: A shared family recipe library, weekly meal plan and shopping list
+  ar: "مكتبة وصفات عائلية مشتركة وخطة وجبات أسبوعية وقائمة تسوق"
 description:
   zh: 自建的菜谱管理和膳食计划工具。粘贴菜谱网页的链接就能自动导入食材和步骤，排好一周的早中晚饭，再把需要的食材加进按超市分区整理的购物清单。一家人各有账号，共用同一个菜谱库。
   en: A self-hosted recipe manager and meal planner. Paste a recipe page's URL to import ingredients and steps automatically, plan the week's meals, then push the ingredients onto a shopping list organized by supermarket section. Each family member gets an account on a shared recipe library.
+  ar: "مدير وصفات ومخطط وجبات مستضاف ذاتيًا. الصق رابط أي صفحة وصفة لاستيراد المكونات والخطوات تلقائيًا، وخطّط وجبات الأسبوع، ثم انقل المكونات إلى قائمة تسوق مرتّبة حسب أقسام السوبرماركت. يحصل كل فرد من العائلة على حساب ضمن مكتبة وصفات مشتركة."
 review:
   zh: |
     AGPL-3.0 协议，13,307 颗星。

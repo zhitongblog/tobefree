@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: GitHub 2万+ 星的开源网页变动监控神器，商品降价、补货、公告发布第一时间自动推送
   en: Open-source web page change detection, price drop tracker, and restock notification server
+  ar: "خادم مفتوح المصدر لرصد تغيّرات صفحات الويب، وتتبّع انخفاض الأسعار، وتنبيهات إعادة التوفّر"
 description:
   zh: 支持用可视化点击选择器（CSS/XPath/JSONPath）精准盯住任意网页的局部区域或价格数字，支持无头浏览器渲染动态页面、PDF 内容比对与 90+ 渠道（微信/飞书/Telegram/Bark/邮件）实时告警。
   en: Monitors any web page, JSON API, or PDF for visual or text changes, price drops, and restocks—with visual element selectors, headless browser rendering, and alerts across 90+ notification channels.
+  ar: "يراقب أي صفحة ويب أو JSON API أو ملف PDF لرصد التغيّرات البصرية أو النصية وانخفاض الأسعار وعودة التوفّر — مع محدّدات عناصر مرئية، وتصيير عبر متصفح بلا واجهة، وتنبيهات عبر أكثر من 90 قناة إشعار."
 review:
   zh: |
     想盯住某款显卡什么时候补货、某个航班什么时候降价、某份官方文档或招考公告什么时候更新？商业网页监控工具免费版往往只给 5 个监控名额且间隔极长。

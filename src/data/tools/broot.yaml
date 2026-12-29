@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Rust 编写的自适应树状目录导航与磁盘空间分析工具，再庞大的目录也能一屏尽览
   en: Interactive tree-based directory navigator and disk usage analyzer written in Rust
+  ar: "متصفح مجلدات تفاعلي شجري ومحلّل استخدام القرص مكتوب بـ Rust"
 description:
   zh: 解决传统 tree 命令在大型项目里刷屏无法阅读的痛点：自动根据终端高度折叠次要层级，边输入边模糊过滤目录树，内置文件内容预览、Git 状态过滤与磁盘占用排序（鲸鱼模式）。
   en: Fits even massive directory trees onto a single screen by dynamically pruning hierarchy levels as you type fuzzy filters, complete with file previews, Git status filters, and a disk-usage "whale" mode.
+  ar: "يعرض حتى أضخم أشجار المجلدات في شاشة واحدة عبر تقليص مستويات الهيكلية ديناميكيًا أثناء كتابة المرشّحات التقريبية، مع معاينة الملفات وتصفية حالة Git ووضع «الحوت» لتحليل استهلاك المساحة."
 review:
   zh: |
     在一个包含几万个文件的项目里敲 `tree` 只会让屏幕疯狂滚动。Broot 的聪明之处在于它永远只用一屏展示最重要的目录骨架，你一边敲字母它一边实时展开匹配的分支，切到鲸鱼模式还能瞬间揪出占满硬盘的大文件夹。

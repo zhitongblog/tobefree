@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: Tabularis 内置的统一多数据库 MCP 服务，让 AI 安全读取 15+ 种数据库表结构与查询
   en: Unified local MCP server built into Tabularis for inspecting schemas and running queries across 15+ databases
+  ar: "خادم MCP محلي موحّد مدمج في Tabularis لفحص المخططات وتشغيل الاستعلامات عبر أكثر من 15 قاعدة بيانات"
 description:
   zh: 无需为 Postgres、MySQL、SQLite、DuckDB、ClickHouse 分别配置不同的 MCP 进程，直接复用 Tabularis 桌面端的连接池与只读安全权限控制，在本地供 AI 助手调用。
   en: Instead of configuring separate MCP servers for Postgres, MySQL, SQLite, DuckDB, and ClickHouse, expose your active connections safely to coding agents through Tabularis’s built-in local MCP endpoint.
+  ar: "بدلاً من تهيئة خوادم MCP منفصلة لـ Postgres وMySQL وSQLite وDuckDB وClickHouse، اعرض اتصالاتك النشطة بأمان لوكلاء البرمجة عبر نقطة نهاية MCP المحلية المدمجة في Tabularis."
 review:
   zh: |
     平时同时连着本地 SQLite、测试服 Postgres 和分析库 DuckDB 时，借助 Tabularis 内置的 MCP 服务，只需一个端点就能让 Claude 或 Cursor 理解所有库表关系并帮你编写、验证复杂 SQL。

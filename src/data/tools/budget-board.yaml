@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 简洁直观的 MIT 开源自建月度预算与个人净值追踪面板
   en: A simple, self-hosted personal finance app for tracking monthly budgets and net worth
+  ar: "تطبيق مالية شخصية بسيط وذاتي الاستضافة لتتبّع الميزانيات الشهرية وصافي الثروة"
 description:
   zh: MIT 开源的自托管个人财务看板（Mint 停服后的热门轻量替代方案）。界面清爽不复杂，一屏展示银行账户余额、信用卡账单、月度分类预算进度条与长期净值增长曲线，支持 CSV 导入与 Docker 一键部署。
   en: An MIT-licensed self-hosted finance dashboard built as a clean replacement for Mint, tracking transactions, monthly category budgets, savings goals and net worth trends.
+  ar: "لوحة مالية ذاتية الاستضافة بترخيص MIT بُنيت كبديل نظيف لـ Mint، لتتبّع المعاملات والميزانيات الشهرية حسب الفئات وأهداف الادخار واتجاهات صافي الثروة."
 review:
   zh: |
     Budget Board 是 开源工具 领域中一款值得长期留存的代表作。MIT 开源的自托管个人财务看板（Mint 停服后的热门轻量替代方案）。界面清爽不复杂，一屏展示银行账户余额、信用卡账单、月度分类预算进度条与长期净值增长曲线，支持 CSV 导入与 Docker 一键部署。

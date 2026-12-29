@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-signup, offline, cross-platform]
 tagline:
   zh: 最流行的代码编辑器，海量插件，完全免费
   en: The most popular code editor — endless extensions, completely free
+  ar: "أشهر محرّر شيفرة — إضافات لا تنتهي ومجاني تمامًا"
 description:
   zh: 轻量却强大的编辑器，插件生态几乎覆盖所有语言和框架。源码开源（想要零遥测可选 VSCodium 构建）。
   en: A lightweight yet powerful editor with an extension ecosystem covering nearly every language. Source is open (choose VSCodium builds for zero telemetry).
+  ar: "محرّر خفيف لكنه قوي مع منظومة إضافات تغطي تقريبًا كل لغة برمجة. الشيفرة المصدرية مفتوحة (اختر إصدارات VSCodium لتجنب القياس عن بُعد تمامًا)."
 review:
   zh: |
     VS Code 是 开源工具 领域中一款值得长期留存的代表作。轻量却强大的编辑器，插件生态几乎覆盖所有语言和框架。源码开源（想要零遥测可选 VSCodium 构建）。

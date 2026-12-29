@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 颜值极简、支持丰富导出插件的 macOS 开源录屏工具
   en: Clean, MIT-licensed macOS screen recorder with GIF/MP4/WebM export and a plugin ecosystem
+  ar: "مسجل شاشة نظيف لـ macOS برخصة MIT مع تصدير GIF/MP4/WebM ومنظومة إضافات"
 description:
   zh: 常驻 macOS 顶部菜单栏的开源录屏工具，框选区域或单个窗口即可一键开录，录完可直接裁切时长、调整分辨率与帧率，导出无水印 GIF、MP4、WebM 或 APNG，并支持隐藏桌面图标与显示按键等插件。
   en: A minimal menu-bar screen recorder for macOS. Select an area or window, record, trim the clip, adjust FPS and dimensions, and export watermark-free GIF, MP4, WebM, or APNG — extensible via community plugins for keystrokes, hiding desktop icons, and more.
+  ar: "مسجل شاشة بسيط في شريط القوائم لـ macOS. حدد منطقة أو نافذة، وسجّل، وقص المقطع، واضبط FPS والأبعاد، وصدّر GIF أو MP4 أو WebM أو APNG بدون علامة مائية — قابل للتوسيع عبر إضافات المجتمع لإظهار ضغطات المفاتيح وإخفاء أيقونات سطح المكتب وغيرها."
 review:
   zh: |-
     MIT 协议开源，GitHub 1.9 万+ 星，是很多设计师和开发者在 Mac 上用了多年的顺手录屏小工具。

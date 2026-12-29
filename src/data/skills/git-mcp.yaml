@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, self-hostable]
 tagline:
   zh: 让 AI 读取和操作 Git 仓库
   en: Let AI read and operate on Git repositories
+  ar: "اسمح للذكاء الاصطناعي بقراءة مستودعات Git والعمل عليها"
 description:
   zh: 官方参考实现的 MCP 服务器，提供查看状态、diff、日志、提交、分支等读取和操作本地 Git 仓库的工具。
   en: An official reference MCP server exposing tools to read and manipulate local Git repositories — status, diff, log, commit, branch and more.
+  ar: "خادم MCP مرجعي رسمي يوفر أدوات لقراءة مستودعات Git المحلية والتعامل معها — الحالة والفروقات والسجل والإيداع والفروع وغيرها."
 review:
   zh: |
     Git MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。官方参考实现的 MCP 服务器，提供查看状态、diff、日志、提交、分支等读取和操作本地 Git 仓库的工具。

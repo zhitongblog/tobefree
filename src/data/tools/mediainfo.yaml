@@ -34,9 +34,11 @@ badges:
 tagline:
   zh: 一秒看穿视频与音频文件的真实编码、码率、色深、HDR 格式与内封字幕轨
   en: Inspect exact codec, bitrate, color space, HDR metadata and audio/subtitle tracks of any media file
+  ar: "افحص الترميز الدقيق ومعدل البت وفضاء الألوان وبيانات HDR ومسارات الصوت والترجمة لأي ملف وسائط"
 description:
   zh: BSD 开源的音视频文件技术参数透视镜。右键点击任意视频或音频文件，立刻列出封装格式、视频编码（H.264/HEVC/AV1）、真实码率、帧率模式（恒定/可变）、色彩空间（10-bit/Dolby Vision/HDR10）以及每一条内封音轨和字幕轨的详细参数。
   en: 'A BSD-licensed utility that reveals the exact technical specifications inside any video or audio container: codec profiles, bitrates, constant vs. variable frame rates, 10-bit/HDR metadata, audio channels and embedded subtitle tracks.'
+  ar: "أداة برخصة BSD تكشف المواصفات التقنية الدقيقة داخل أي حاوية فيديو أو صوت: ملفات الترميز، ومعدلات البت، ومعدل الإطارات الثابت مقابل المتغير، وبيانات 10-bit/HDR، وقنوات الصوت، ومسارات الترجمة المدمجة."
 review:
   zh: |
     MediaInfo 是 开源工具 领域中一款值得长期留存的代表作。BSD 开源的音视频文件技术参数透视镜。右键点击任意视频或音频文件，立刻列出封装格式、视频编码（H.264/HEVC/AV1）、真实码率、帧率模式（恒定/可变）、色彩空间（10-bit/Dolby Vision/HDR10）以及每一条内封音轨和字幕轨的详细参数。

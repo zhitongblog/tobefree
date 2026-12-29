@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 极简、极快、专注纯粹文字阅读的 Go 语言自建 RSS 服务端
   en: Minimalist and opinionated self-hosted feed reader written in Go
+  ar: "قارئ خلاصات مستضاف ذاتيًا بسيط ومباشر ومكتوب بلغة Go"
 description:
   zh: Apache-2.0 开源的自托管 RSS 阅读器。用 Go 语言编写，推崇极简与键盘优先，默认自动剥离追踪像素与广告脚本，内置一键抓取全文规则，并完整兼容 Fever 与 Google Reader API，可无缝对接 NetNewsWire、Reeder 等各平台客户端。
   en: An Apache-2.0 self-hosted RSS reader written in Go. Strips tracking pixels, fetches full article text for truncated feeds, supports keyboard-driven reading and exposes Fever/Google Reader APIs for mobile clients.
+  ar: "قارئ RSS مستضاف ذاتيًا برخصة Apache-2.0 مكتوب بلغة Go. يزيل بكسلات التتبع، ويجلب النص الكامل للمقالات ذات الخلاصات المبتورة، ويدعم القراءة عبر لوحة المفاتيح، ويوفر واجهات Fever وGoogle Reader لتطبيقات الهواتف."
 review:
   zh: |
     Miniflux 是 开源工具 领域中一款值得长期留存的代表作。Apache-2.0 开源的自托管 RSS 阅读器。用 Go 语言编写，推崇极简与键盘优先，默认自动剥离追踪像素与广告脚本，内置一键抓取全文规则，并完整兼容 Fever 与 Google Reader API，可无缝对接 NetNewsWire、Reeder 等各平台客户端。

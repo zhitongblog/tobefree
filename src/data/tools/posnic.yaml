@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 开源离线收银系统，小店和餐馆在自己电脑上跑
   en: Open-source offline POS for small shops and restaurants, running on your own computer
+  ar: "نظام نقاط بيع مفتوح المصدر ويعمل دون اتصال للمتاجر الصغيرة والمطاعم على حاسوبك الخاص"
 description:
   zh: 面向零售店和餐馆的开源收银与开单软件。本地版把数据库和服务装在店里的电脑上，不需要账号，断网也能收银。覆盖收银小票、商品库存、客户供应商、采购报价、费用和报表、员工权限，以及常见的收银硬件。
   en: Open-source point-of-sale and billing software for retail shops and restaurants. The local edition runs its database and service on the shop's own computer, needs no account, and keeps checkout working offline. It covers receipts, products and inventory, customers and suppliers, purchases and quotes, expenses and reports, staff roles, and common POS hardware.
+  ar: "برنامج نقاط بيع وفوترة مفتوح المصدر لمتاجر التجزئة والمطاعم. تشغّل النسخة المحلية قاعدة البيانات والخدمة على حاسوب المتجر نفسه، ولا تحتاج إلى حساب، وتُبقي عملية الدفع عاملة دون إنترنت. يغطي الإيصالات والمنتجات والمخزون والعملاء والموردين والمشتريات وعروض الأسعار والمصروفات والتقارير وأدوار الموظفين وأجهزة نقاط البيع الشائعة."
 review:
   zh: |
     Posnic 自身代码是 AGPL-3.0-only，发布包里捆绑了 MongoDB Community Server 等组件，

@@ -10,20 +10,31 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [zotero, 论文, 科研, 文献, 学术]
-clients: [Claude Desktop, Claude Code, Cursor, Any MCP client]
-badges: [open-source, no-ads, no-tracking, no-signup, offline]
+tags:
+  - zotero
+  - 论文
+  - 科研
+  - 文献
+  - 学术
+clients:
+  - Claude Desktop
+  - Claude Code
+  - Cursor
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - offline
 tagline:
   zh: 让 AI 读你的 Zotero 文献库：检索、摘要、看批注
   en: Let AI search, summarize and annotate your Zotero library
+  ar: دع الذكاء الاصطناعي يبحث في مكتبة Zotero الخاصة بك ويلخّصها ويضيف التعليقات عليها
 description:
-  zh: >-
-    开源（MIT）的 Zotero MCP 服务器，让 Claude 直接检索本地 Zotero 文献库、读取全文和 PDF
-    批注、整理引用，可选开启语义搜索。写论文、做文献综述时很顺手；默认连本地 Zotero，文献不用上传。
-  en: >-
-    An open-source (MIT) Zotero MCP server that lets Claude search your local Zotero library, read
-    full text and PDF annotations and organize citations, with optional semantic search. Great for
-    papers and literature reviews — it talks to local Zotero by default.
+  zh: 开源（MIT）的 Zotero MCP 服务器，让 Claude 直接检索本地 Zotero 文献库、读取全文和 PDF 批注、整理引用，可选开启语义搜索。写论文、做文献综述时很顺手；默认连本地 Zotero，文献不用上传。
+  en: An open-source (MIT) Zotero MCP server that lets Claude search your local Zotero library, read full text and PDF annotations and organize citations, with optional semantic search. Great for papers and literature reviews — it talks to local Zotero by default.
+  ar: خادم MCP مفتوح المصدر (MIT) لـ Zotero يتيح لـ Claude البحث في مكتبة Zotero المحلية وقراءة النصوص الكاملة وتعليقات PDF وتنظيم الاستشهادات، مع بحث دلالي اختياري. رائع للأوراق البحثية ومراجعات الأدبيات، ويتصل بـ Zotero المحلي افتراضياً.
 review:
   zh: |
     Zotero MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。开源（MIT）的 Zotero MCP 服务器，让 Claude 直接检索本地 Zotero 文献库、读取全文和 PDF 批注、整理引用，可选开启语义搜索。写论文、做文献综述时很顺手；默认连本地 Zotero，文献不用上传。

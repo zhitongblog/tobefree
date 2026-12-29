@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform]
 tagline:
   zh: 一个版本一个实例，模组和存档互不打架
   en: One instance per setup, so mods and worlds never collide
+  ar: "نسخة مستقلة لكل إعداد، حتى لا تتعارض التعديلات والعوالم أبدًا"
 description:
   zh: 开源的《我的世界》Java 版第三方启动器，从 MultiMC 分支而来。每个实例有独立的游戏版本、模组、设置和存档，直接对接 Modrinth 和 CurseForge 装模组、装整合包。启动器免费，游戏本身要买，登录需要一个已购买游戏的微软账号。
   en: An open-source third-party launcher for Minecraft Java Edition, forked from MultiMC. Each instance keeps its own game version, mods, settings and worlds, and mods and modpacks install straight from Modrinth and CurseForge. The launcher is free; the game is not, and signing in requires a Microsoft account that owns it.
+  ar: "مشغّل طرف ثالث مفتوح المصدر للعبة Minecraft Java Edition، متفرّع عن MultiMC. يحتفظ كل مثيل بإصدار اللعبة والتعديلات والإعدادات والعوالم الخاصة به، وتُثبّت التعديلات وحزم التعديلات مباشرةً من Modrinth وCurseForge. المشغّل مجاني، أما اللعبة فليست مجانية، ويتطلب تسجيل الدخول حساب Microsoft يملكها."
 review:
   zh: |
     GPL-3.0-only 协议，截至 2026 年 9 月 10,480 颗星，当前版本 11.1.0（9 月 3 日发布）。

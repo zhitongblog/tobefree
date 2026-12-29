@@ -17,9 +17,11 @@ badges: [open-source, no-ads, offline, no-signup, cross-platform, self-hostable]
 tagline:
   zh: 把自己的文档喂给本地大模型，让它按你的资料回答
   en: Feed your own documents to a local model and get answers from your material
+  ar: "زوّد نموذجًا محليًا بمستنداتك الخاصة واحصل على إجابات من موادك"
 description:
   zh: 一体化的本地知识库问答工具。把 PDF、Word、网页、代码仓库导入工作区，模型回答时会引用这些内容并标出来源。内置向量数据库和嵌入模型，配合 Ollama 等本地模型可以做到全程离线。Windows 桌面版安装包约 378 MB。
   en: An all-in-one local knowledge base assistant. Import PDFs, Word files, web pages and code repositories into a workspace, and the model answers from that material with source citations. It bundles a vector database and embedding model, and paired with a local runner such as Ollama it works entirely offline. The Windows desktop installer is about 378 MB.
+  ar: "مساعد قاعدة معرفية محلي شامل. استورد ملفات PDF وWord وصفحات الويب ومستودعات الشيفرة إلى مساحة عمل، ليجيب النموذج من تلك المواد مع الاستشهاد بالمصادر. يضم قاعدة بيانات متجهية ونموذج تضمين مدمجين، وعند ربطه بمشغّل محلي مثل Ollama يعمل بالكامل دون اتصال. يبلغ حجم مثبّت Windows نحو 378 MB."
 review:
   zh: |
     "让 AI 读我的资料再回答"这件事（业内叫 RAG），

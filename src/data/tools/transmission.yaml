@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 安静、轻量、可以常年挂在后台的下载器
   en: A quiet, lightweight client you can leave running for years
+  ar: "عميل هادئ وخفيف يمكنك تركه يعمل لسنوات"
 description:
   zh: 以轻量著称的开源 BT 客户端，界面极简、占用极低。可以只跑守护进程加 Web 界面，是 NAS、树莓派和家庭服务器上最常见的下载后端之一。
   en: An open-source BitTorrent client known for staying out of the way — minimal interface, minimal footprint. It can run as a headless daemon with a web interface, which makes it the most common download backend on NAS boxes, Raspberry Pis and home servers.
+  ar: "عميل BitTorrent مفتوح المصدر معروف ببساطته وعدم إزعاجه — واجهة مختصرة وبصمة خفيفة للغاية. يمكنه العمل كخدمة خلفية بلا واجهة مع واجهة ويب، ما يجعله أكثر خلفيات التحميل شيوعًا على أجهزة NAS وRaspberry Pi والخوادم المنزلية."
 review:
   zh: |
     如果 qBittorrent 是「功能齐全的桌面下载器」，Transmission 就是另一条路：**尽可能少的界面，

@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "GPU 渲染的极简终端，故意不做标签页"
   en: "A GPU-rendered minimal terminal that deliberately omits tabs"
+  ar: "طَرَفية بسيطة مُصيَّرة بـ GPU تتعمد حذف ألسنة التبويب"
 description:
   zh: "Apache-2.0 开源的跨平台终端，65,406 颗星，用 Rust 写，GPU 渲染。配置写在 TOML 文件里。它刻意不做标签页和分屏——那些交给 tmux，所以喜欢的人觉得干净，不喜欢的人觉得功能缺失。"
   en: "An Apache-2.0 cross-platform terminal with 65,406 stars, written in Rust with GPU rendering and configured through a TOML file. It deliberately omits tabs and splits, leaving those to tmux — which reads as clean to some people and as missing features to others."
+  ar: "طَرَفية متعددة المنصات بترخيص Apache-2.0 تضم 65,406 نجمة، مكتوبة بـ Rust وتعتمد تصيير GPU وتُعَدّ عبر ملف TOML. تتعمد الاستغناء عن ألسنة التبويب وتقسيم النوافذ تاركةً ذلك لـ tmux — وهو ما يراه البعض بساطة ونقاءً، ويراه آخرون نقصًا في الميزات."
 review:
   zh: |
     Alacritty 的定位很清楚：把一件事做到最快，其余交给别的工具。65,406 颗星，Apache-2.0，

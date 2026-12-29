@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 把浏览器界面收进侧边，专心看内容
   en: Puts the browser's chrome on the side so the page can breathe
+  ar: "ينقل عناصر واجهة المتصفح إلى الجانب لتتنفس الصفحة بحرية"
 description:
   zh: 基于 Firefox 的开源浏览器，主打纵向标签栏、工作区分组和同屏分栏。界面尽量隐藏，把屏幕让给网页本身。不含广告、不含遥测，可以装 Firefox 扩展。
   en: An open-source Firefox-based browser built around vertical tabs, workspaces and split views. The interface stays out of the way so the page gets the screen. No ads, no telemetry, and Firefox extensions work.
+  ar: "متصفح مفتوح المصدر مبني على Firefox يركز على التبويبات الرأسية ومساحات العمل والعروض المنقسمة. تبقى الواجهة بعيدًا عن طريقك لتستحوذ الصفحة على كامل الشاشة. لا إعلانات ولا قياس عن بُعد، مع دعم إضافات Firefox."
 review:
   zh: |
     Zen 是这两年冒出来最快的浏览器项目之一，43,921 颗星，MPL-2.0 开源。它想解决的问题很具体：

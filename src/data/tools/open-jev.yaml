@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 开源复现的 Jev 类型化决策模型与推理框架，支持自建与离线部署
   en: Open-source reproduction of the Jev typed decision model and inference runtime
+  ar: "إعادة تنفيذ مفتوحة المصدر لنموذج القرار المُنمَّط Jev وبيئة تشغيل الاستدلال الخاصة به"
 description:
   zh: 面向研究与私有化部署的开源 Jev 实现（含 Open-Jev-27B 等权重与训练管线）。输入上下文与候选选项，一次前向传播直接输出带置信度的结构化决策，适合替代传统大模型在分类、审核与状态机跳转中的高延迟调用。
   en: An open-source implementation of Jev (including Open-Jev-27B weights and training pipelines) for research and self-hosted deployment. It evaluates context and candidate choices in a single forward pass to return structured decisions with calibrated confidence scores.
+  ar: "تنفيذ مفتوح المصدر لنموذج Jev (بما يشمل أوزان Open-Jev-27B ومسارات التدريب) لأغراض البحث والنشر المستضاف ذاتيًا. يقيّم السياق والخيارات المرشحة في تمريرة أمامية واحدة لإرجاع قرارات منظمة مع درجات ثقة مُعايَرة."
 review:
   zh: |-
     如果你需要较大参数规模（如 27B）的开源 Jev 决策能力，或者想研究 System 1 决策模型怎么从开源权重训练出来，Open-Jev 提供了完整的复现代码与开放权重。

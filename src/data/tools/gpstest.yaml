@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 开源无广告的 Android 多星座卫星定位与离线经纬度诊断工具
   en: Open-source, ad-free Android GNSS/GPS satellite monitor and offline coordinates utility
+  ar: "أداة Android مفتوحة المصدر وخالية من الإعلانات لمراقبة أقمار GNSS/GPS وعرض الإحداثيات دون إنترنت"
 description:
   zh: 实时查看手机接收到的 GPS、北斗、GLONASS、Galileo 双频卫星信号强度、定位精度、海拔高度与经纬度坐标，支持完全离线冷启动测试与清除/注入星历数据，彻底远离应用商店里满屏广告的测速定位工具。
   en: Displays real-time GPS, BeiDou, GLONASS, and Galileo satellite signal strength, dual-frequency status, accuracy, altitude, and raw coordinates completely offline — a clean open-source replacement for ad-ridden GPS utilities.
+  ar: "تعرض في الوقت الفعلي قوة إشارة أقمار GPS وBeiDou وGLONASS وGalileo، وحالة التردد المزدوج، والدقة، والارتفاع، والإحداثيات الخام دون اتصال بالإنترنت تمامًا — بديل مفتوح المصدر نظيف لتطبيقات GPS المليئة بالإعلانات."
 review:
   zh: |-
     Apache-2.0 协议开源，在 F-Droid 和 Google Play 上长期维护的 Android 卫星定位诊断标杆。

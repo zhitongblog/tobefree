@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Block（原 Square）开源的本地 AI 开发者 Agent，深度原生支持 MCP
   en: Block’s open-source local AI agent that automates engineering tasks with native MCP extensions
+  ar: "وكيل AI محلي مفتوح المصدر من Block يؤتمت المهام الهندسية بإضافات MCP أصلية"
 description:
   zh: 由支付巨头 Block 开源的本地 AI 工程智能体，提供桌面应用与 CLI 双形态。它运行在你的本机环境，可自主读写代码、执行测试、操作终端，并把 MCP（Model Context Protocol）作为一等公民扩展机制，支持接入任意大模型或本地 Ollama。
   en: An open-source on-machine AI agent by Block available as both a desktop app and CLI. Goose autonomously writes code, runs tests, drives the shell and uses Model Context Protocol (MCP) servers as first-class extensions with any LLM or local Ollama.
+  ar: "وكيل AI محلي مفتوح المصدر من Block يتوفر كتطبيق سطح مكتب وواجهة CLI. يكتب Goose الشيفرة البرمجية، ويشغّل الاختبارات، ويتحكم في الطرفية ذاتيًا، ويستخدم خوادم Model Context Protocol (MCP) كإضافات من الدرجة الأولى مع أي نموذج LLM أو Ollama المحلي."
 review:
   zh: |
     Goose 是 开源工具 领域中一款值得长期留存的代表作。由支付巨头 Block 开源的本地 AI 工程智能体，提供桌面应用与 CLI 双形态。它运行在你的本机环境，可自主读写代码、执行测试、操作终端，并把 MCP（Model Context Protocol）作为一等公民扩展机制，支持接入任意大模型或本地 Ollama。

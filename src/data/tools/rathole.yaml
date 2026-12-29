@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 用 Rust 编写的超轻量、高吞吐内网穿透工具，内存占用低至几百 KB，硬路由也能跑
   en: Lightweight, high-performance Rust reverse proxy for NAT traversal with Noise Protocol encryption and sub-megabyte RAM usage
+  ar: "وكيل عكسي خفيف وعالي الأداء بلغة Rust لاجتياز NAT مع تشفير Noise Protocol واستهلاك ذاكرة أقل من ميغابايت"
 description:
   zh: 专为追求极致吞吐量与超低硬件开销的场景设计。编译体积极小、空载内存不足 1MB，原生内置 Noise 协议与 TLS 传输加密，支持配置文件热重载。
   en: Engineered in Rust for high throughput and tiny memory footprints (~500KB RAM), making it ideal for embedded routers, Raspberry Pis, and low-spec VPS instances.
+  ar: "مُصمَّم بلغة Rust لتحقيق إنتاجية عالية وبصمة ذاكرة ضئيلة جدًا (نحو 500KB RAM)، ما يجعله مثاليًا للموجّهات المدمجة وأجهزة Raspberry Pi وخوادم VPS منخفضة المواصفات."
 review:
   zh: |
     如果你的软路由或嵌入式设备内存极其紧张，用 Rust 编写的 rathole 是 frp 最强悍的轻量替代方案：不仅高并发吞吐表现优异，而且内置 Noise 加密协议，几行 TOML 就能配好加密穿透隧道。

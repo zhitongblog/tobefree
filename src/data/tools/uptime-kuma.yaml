@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 网站挂了第一时间通知你，不用买监控服务
   en: Know the moment your site goes down, without paying for monitoring
+  ar: "اعرف لحظة توقف موقعك، دون الدفع لخدمات المراقبة"
 description:
   zh: 自建的服务可用性监控工具。定时检查网站、API、端口、容器和证书有效期，出问题时通过微信、Telegram、邮件、Webhook 等九十多种渠道推送告警，还能生成对外公开的状态页。界面清爽，部署只要一个容器。
   en: Self-hosted uptime monitoring. It checks websites, APIs, ports, containers and certificate expiry on a schedule, and pushes alerts through more than ninety channels including Telegram, email and webhooks when something breaks. It also generates public status pages. Clean interface, one container to deploy.
+  ar: "أداة لمراقبة التوافر مستضافة ذاتيًا. تفحص المواقع وواجهات API والمنافذ والحاويات وانتهاء صلاحية الشهادات بجدولة زمنية، وترسل التنبيهات عبر أكثر من تسعين قناة منها Telegram والبريد الإلكتروني وwebhooks عند حدوث أي عطل. وتولّد أيضًا صفحات حالة عامة. واجهة نظيفة وتُنشر بحاوية واحدة."
 review:
   zh: |
     商业监控服务的免费额度通常只给几个监控项、检查间隔五分钟起、告警渠道还要加钱。

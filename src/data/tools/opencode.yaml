@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-signup, cross-platform]
 tagline:
   zh: 终端里的开源编程 Agent，接得上 75 家模型
   en: An open-source coding agent for the terminal, wired to 75-plus model providers
+  ar: "وكيل برمجة مفتوح المصدر للطرفية، متصل بأكثر من 75 مزوّد نماذج"
 description:
   zh: 跑在终端里的 AI 编程 Agent，能读代码库、改文件、执行命令、跑测试并根据报错继续修。除了终端界面，还有 macOS、Windows、Linux 桌面版和 IDE 扩展。模型接哪家由你决定，支持 75 家以上的供应商，也包括本地模型。
   en: An AI coding agent that lives in your terminal, reading a codebase, editing files, running commands and tests, then iterating on the errors. Besides the terminal UI there are desktop builds for macOS, Windows and Linux plus IDE extensions. You choose the model from 75-plus providers, local ones included.
+  ar: "وكيل برمجة بالذكاء الاصطناعي يعمل داخل طرفيتك: يقرأ قاعدة الشيفرة، ويعدل الملفات، ويشغّل الأوامر والاختبارات، ثم يكرر المحاولة بناءً على الأخطاء. وإلى جانب واجهة الطرفية تتوفر نسخ مكتبية لـ macOS وWindows وLinux وإضافات لبيئات التطوير (IDE)، مع حرية اختيار النموذج من بين أكثر من 75 مزوّدًا بما فيها النماذج المحلية."
 review:
   zh: |
     MIT 协议，20.5 万颗星，950 位贡献者，作者是 SST 团队和 terminal.shop 那帮人。

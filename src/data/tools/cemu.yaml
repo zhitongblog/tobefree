@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: Wii U 游戏换成 4K 和 60 帧来玩
   en: Wii U games at 4K and 60 fps
+  ar: "ألعاب Wii U بدقة 4K وسرعة 60 إطارًا في الثانية"
 description:
   zh: Wii U 主机模拟器，2022 年开源并加入 Linux 支持。配合社区的图形包，可以把原本 720P 或 1080P、30 帧的游戏改成更高分辨率和更高帧率。支持 Vulkan 和 OpenGL，可以用普通手柄，也能把手机或第二个窗口当 GamePad 屏幕。游戏要从自己的 Wii U 主机转储。
   en: A Wii U emulator, open-sourced in 2022 with Linux support added. With community graphic packs, games originally at 720p or 1080p and 30 fps can run at higher resolutions and frame rates. It supports Vulkan and OpenGL, works with ordinary controllers, and shows the GamePad screen in a separate window. Games must be dumped from your own Wii U.
+  ar: "محاكي Wii U فُتح مصدره عام 2022 مع إضافة دعم Linux. بفضل حزم الرسوميات المجتمعية، يمكن تشغيل الألعاب التي كانت أصلًا بدقة 720p أو 1080p و30 إطارًا في الثانية بدقات ومعدلات إطارات أعلى. يدعم Vulkan وOpenGL ويعمل مع وحدات التحكم العادية ويعرض شاشة GamePad في نافذة منفصلة. يجب استخراج الألعاب من جهاز Wii U الخاص بك."
 review:
   zh: |
     MPL-2.0 协议，截至 2026 年 9 月 9,867 颗星。

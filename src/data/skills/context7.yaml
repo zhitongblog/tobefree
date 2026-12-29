@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 给 AI 实时、版本准确的库文档
   en: Up-to-date, version-accurate library docs for AI
+  ar: "توثيق مكتبات محدّث ودقيق حسب الإصدار للذكاء الاصطناعي"
 description:
   zh: 一个 MCP 服务器，把最新的官方库文档和代码示例按版本喂给模型，减少过时或凭空捏造的 API 用法。在提示词里加一句 use context7 即可拉取。
   en: An MCP server that feeds current, version-specific official library docs and code examples to the model, cutting stale or hallucinated APIs. Just add "use context7" to your prompt.
+  ar: "خادم MCP يغذي النموذج بتوثيق رسمي محدّث ومخصص لكل إصدار من المكتبات مع أمثلة شيفرات، ما يقلل واجهات API القديمة أو المهلوسة. فقط أضف \"use context7\" إلى أمرك."
 review:
   zh: |
     大模型对库的记忆停在训练截止那一刻，写出来的代码常常引用早已改名或废弃的 API。Context7 的思路很直接：在你提问时实时抓取该库当前版本的官方文档和示例，塞进上下文，让模型照着最新写法来。

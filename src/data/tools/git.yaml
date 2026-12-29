@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 版本控制的事实标准，仓库完整存在你本机
   en: The de facto version control system — the whole repository lives on your machine
+  ar: "نظام التحكم في الإصدارات الفعلي — المستودع بالكامل يعيش على جهازك"
 description:
   zh: 分布式版本控制系统，记录文件的每一次改动，支持分支、合并、回退和多人协作。每个克隆都是完整仓库，包含全部历史，断网可以照常提交、切分支、查历史。GitHub、GitLab 这些平台是托管服务，Git 本身与它们无关。
   en: A distributed version control system that records every change to your files, with branching, merging, reverting and multi-person collaboration. Every clone is a complete repository including the full history, so committing, branching and reading history all work offline. GitHub and GitLab are hosting services; Git itself is independent of them.
+  ar: "نظام موزع للتحكم في الإصدارات يسجل كل تغيير في ملفاتك، مع دعم التفرع والدمج والتراجع والتعاون الجماعي. كل نسخة مستنسخة هي مستودع كامل يشمل السجل التاريخي بالكامل، لذا يعمل الحفظ والتفرع وقراءة السجل دون إنترنت. أما GitHub وGitLab فهما خدمتا استضافة، بينما Git مستقل عنهما تماماً."
 review:
   zh: |
     GPL-2.0 协议，2005 年由 Linus Torvalds 写出来。

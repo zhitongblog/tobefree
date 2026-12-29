@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Go 编写的极速终端 TUI 多线程下载管理器，支持 32 并发分块与浏览器接管
   en: Blazing-fast Go TUI multi-connection download manager with 32 parallel streams and browser integration
+  ar: "مدير تحميلات فائق السرعة بلغة Go مع واجهة طرفية TUI بـ 32 اتصالًا متوازيًا وتكامل مع المتصفح"
 description:
   zh: 告别单线程慢速 curl/wget 与收费的 IDM。支持单文件最高 32 并发连接、多镜像源加速、断点续传、剪贴板 cURL 自动解析、后台守护进程模式以及浏览器扩展接管。
   en: Splits downloads into up to 32 concurrent chunks across multiple mirrors with a rich terminal UI, clipboard cURL parsing, background daemon mode, and companion browser extensions.
+  ar: "يقسّم التحميلات إلى ما يصل إلى 32 جزءًا متزامنًا عبر مرايا متعددة مع واجهة طرفية غنية، وتحليل أوامر cURL من الحافظة، ووضع خدمة خلفية، وإضافات مرافقة للمتصفحات."
 review:
   zh: |
     无论是拉取几十 GB 的大模型权重文件，还是下载大型开源数据集，单流下载往往跑不满带宽。Surge 是用 Go 语言打造的现代终端下载器，兼具高颜值 TUI 进度面板与硬核的多线程分块引擎。

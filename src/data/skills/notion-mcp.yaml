@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 让 AI 读写你的 Notion 页面和数据库
   en: Let AI read and write your Notion pages and databases
+  ar: "دع الذكاء الاصطناعي يقرأ صفحات وقواعد بيانات Notion ويكتب فيها"
 description:
   zh: Notion 官方的开源 MCP 服务器，通过 Notion API 让 Agent 检索、创建和更新页面、数据库、块与评论。适合把 Notion 当知识库或任务系统交给 AI 操作。需要 Notion 集成 Token。
   en: Notion's official open-source MCP server that lets agents search, create and update pages, databases, blocks and comments through the Notion API. Great for handing your Notion knowledge base or task system to AI. Requires a Notion integration token.
+  ar: "خادم MCP الرسمي ومفتوح المصدر من Notion، يتيح للوكلاء البحث عن الصفحات وقواعد البيانات والكتل والتعليقات وإنشاءها وتحديثها عبر واجهة Notion API. مثالي لتفويض قاعدة معارفك أو نظام مهامك في Notion للذكاء الاصطناعي. يتطلب رمز تكامل Notion."
 review:
   zh: |
     Notion MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Notion 官方的开源 MCP 服务器，通过 Notion API 让 Agent 检索、创建和更新页面、数据库、块与评论。适合把 Notion 当知识库或任务系统交给 AI 操作。需要 Notion 集成 Token。

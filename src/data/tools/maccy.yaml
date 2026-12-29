@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: macOS 的剪贴板历史，⇧⌘C 翻出复制过的东西
   en: Clipboard history for macOS — ⇧⌘C brings back what you copied
+  ar: "سجل الحافظة لنظام macOS — اختصار ⇧⌘C يُعيد إليك ما نسخته"
 description:
   zh: 常驻菜单栏的剪贴板历史工具，记录复制过的文字和图片，用快捷键唤出搜索并粘贴。可以设定保留条数和时长，支持忽略密码管理器等敏感来源，所有记录存在本机。
   en: A menu-bar clipboard history that records copied text and images and brings them back through a searchable shortcut. The retention count and duration are configurable, sensitive sources such as password managers can be ignored, and everything stays on the machine.
+  ar: "أداة لسجل الحافظة في شريط القوائم تسجّل النصوص والصور المنسوخة وتتيح استعادتها عبر اختصار قابل للبحث. يمكن تخصيص عدد العناصر ومدة الاحتفاظ بها، وتجاهل المصادر الحساسة مثل مديري كلمات المرور، مع بقاء كل شيء على جهازك."
 review:
   zh: |
     MIT 协议，2.16 万颗星。

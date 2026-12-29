@@ -17,9 +17,11 @@ badges: [open-source, no-ads, cross-platform, self-hostable]
 tagline:
   zh: 把你所有设备连成一个私有内网，不用配路由器
   en: Wires all your devices into one private network — no router config
+  ar: "يربط جميع أجهزتك في شبكة خاصة واحدة — دون إعداد جهاز التوجيه"
 description:
   zh: 基于 WireGuard 的组网工具。装上并登录后，你的电脑、手机、家里的服务器会自动获得固定内网 IP，彼此直接互通，不需要公网 IP、不需要端口映射、不需要动路由器。个人免费额度为 100 台设备、3 个用户。
   en: A WireGuard-based mesh network. Install it, sign in, and your laptop, phone and home server all get stable private IPs and can reach each other directly — no public IP, no port forwarding, no router configuration. The personal free plan covers 100 devices and 3 users.
+  ar: "شبكة متداخلة (Mesh) مبنية على WireGuard. ثبّته وسجّل الدخول ليحصل حاسوبك المحمول وهاتفك وخادمك المنزلي على عناوين IP خاصة ثابتة ويتصل بعضها ببعض مباشرةً — بلا عنوان IP عام، ولا إعادة توجيه منافذ، ولا إعداد للراوتر. تغطي الخطة المجانية الشخصية 100 جهاز و3 مستخدمين."
 review:
   zh: |
     远程访问家里的机器，传统做法是折腾公网 IP、DDNS、端口映射、防火墙规则，运营商还可能不给你公网 IP。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 把家里游戏主机的画面串到任何一块屏幕上
   en: Stream your gaming PC to any screen in the house
+  ar: "بُثّ حاسوب الألعاب الخاص بك إلى أي شاشة في المنزل"
 description:
   zh: 开源的游戏串流客户端，把家里高性能电脑的画面和声音实时传到笔记本、平板、手机、电视盒子上，手柄和鼠标操作反向传回。局域网内延迟通常只有个位数毫秒，支持 4K、HDR 和高刷新率。
   en: An open-source game streaming client that sends video and audio from a powerful desktop to a laptop, tablet, phone or TV box in real time, with controller and mouse input travelling back. Latency on a local network is typically single-digit milliseconds, with 4K, HDR and high refresh rates supported.
+  ar: "عميل بث ألعاب مفتوح المصدر يرسل الصوت والفيديو من حاسوب مكتبي قوي إلى حاسوب محمول أو جهاز لوحي أو هاتف أو صندوق تلفاز في الوقت الفعلي، مع إرجاع مدخلات ذراع التحكم والفأرة. يبلغ زمن الاستجابة في الشبكة المحلية عادةً بضع مللي ثانية، مع دعم 4K وHDR ومعدلات التحديث العالية."
 review:
   zh: |
     场景很明确：显卡在书房那台台式机里，而你想躺在客厅沙发上用电视玩。

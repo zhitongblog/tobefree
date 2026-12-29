@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 参数化 3D 建模，改一个尺寸整个模型跟着变
   en: Parametric 3D modeling — change one dimension and the whole model follows
+  ar: "نمذجة ثلاثية الأبعاد بارامترية — غيّر بُعداً واحداً فيتبعك النموذج كله"
 description:
   zh: 开源的参数化三维建模软件。模型由带尺寸约束的草图和特征构成，改动任意一个参数，整个模型自动重算。覆盖零件设计、装配、工程图出图、有限元分析和 CAM，可导出 STL 用于 3D 打印。商用免费。Windows 安装包约 495 MB。
   en: Open-source parametric 3D modeling. Models are built from dimensioned sketches and features, so changing any parameter recomputes the whole part. It covers part design, assemblies, technical drawings, finite element analysis and CAM, and exports STL for 3D printing. Free for commercial use. The Windows installer is about 495 MB.
+  ar: "برنامج تصميم ثلاثي الأبعاد بارامتري مفتوح المصدر. تُبنى النماذج من مخططات ذات أبعاد وعمليات تصميم، لذا يؤدي تغيير أي معامل إلى إعادة حساب القطعة بأكملها. يغطي تصميم الأجزاء والتجميعات والرسومات الهندسية وتحليل العناصر المحدودة وCAM، ويصدّر ملفات STL للطباعة ثلاثية الأبعاد. مجاني للاستخدام التجاري. يبلغ حجم مثبّت Windows نحو 495 MB."
 review:
   zh: |
     参数化建模和"画个立体图形"是两回事。你先画一张带尺寸标注的草图，

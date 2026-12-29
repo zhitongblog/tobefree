@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自己搭的碎片笔记，打开就写，不用想标题和文件夹
   en: Self-hosted quick notes — open it and write, no titles or folders
+  ar: "ملاحظات سريعة مستضافة ذاتيًا — افتح واكتب مباشرة دون عناوين أو مجلدات"
 description:
   zh: 自建的轻量笔记服务，界面是一条按时间排列的记录流，写法类似发一条微博。支持 Markdown、标签、待办和附件，数据存在自己服务器的 SQLite、MySQL 或 PostgreSQL 里，一条 Docker 命令就能部署。
   en: A lightweight self-hosted note service whose interface is a chronological stream of entries, written much like a short post. It supports Markdown, tags, to-dos and attachments, stores data in SQLite, MySQL or PostgreSQL on your own server, and deploys with a single Docker command.
+  ar: "خدمة ملاحظات خفيفة مستضافة ذاتيًا تعرض واجهتها كتسلسل زمني من التدوينات القصيرة. تدعم Markdown والوسوم وقوائم المهام والمرفقات، وتخزّن البيانات في SQLite أو MySQL أو PostgreSQL على خادمك الخاص، وتُنشر بأمر Docker واحد."
 review:
   zh: |
     MIT 协议，63,307 颗星。

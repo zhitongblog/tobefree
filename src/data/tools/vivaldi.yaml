@@ -17,9 +17,11 @@ badges: [no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 给同时开一百个标签页的人做的浏览器
   en: A browser built for people who keep a hundred tabs open
+  ar: "متصفح صُمّم لمن يُبقون مئة لسان تبويب مفتوحة"
 description:
   zh: 功能密度极高的 Chromium 浏览器：标签分组堆叠、分屏平铺、侧边栏面板，内置邮件客户端、日历和 RSS 阅读器，还带广告拦截。几乎每个界面元素都能自定义。免费、无广告，但不开源。
   en: "A famously dense Chromium browser: tab stacking, split-screen tiling, side panels, plus a built-in mail client, calendar and RSS reader, and an ad blocker. Almost every UI element is customizable. Free and ad-free, but not open source."
+  ar: "متصفح Chromium شهير بكثافة مزاياه: تكديس الألسنة، وتقسيم الشاشة، والألواح الجانبية، بالإضافة إلى عميل بريد وتقويم وقارئ RSS وحاجب إعلانات مدمجين. كل عنصر في الواجهة تقريبًا قابل للتخصيص. مجاني وخالٍ من الإعلانات، لكنه ليس مفتوح المصدر."
 review:
   zh: |
     Vivaldi 是为「重度标签页患者」做的。标签能堆成组、能两屏四屏平铺对照、能纵向排列，

@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: AWS 官方开源的 MCP 服务全家桶：实时查官方文档、生成架构图、CDK 与成本分析
   en: Official Apache-2.0 suite of AWS MCP servers for live documentation, architecture diagrams, CDK, Terraform, and cost analysis
+  ar: "حزمة رسمية برخصة Apache-2.0 من خوادم AWS MCP للتوثيق المباشر ومخططات البنية وCDK وTerraform وتحليل التكاليف"
 description:
   zh: AWS Labs 官方维护的开源 MCP Server 集合（近万星），模块化提供 AWS 实时官方文档查询、架构图自动绘制、CDK / Terraform 最佳实践、Lambda、EKS 与成本诊断等几十个专用服务，按需用 `uvx` 单条命令即可接入。
   en: Official modular open-source MCP server collection from AWS Labs covering live AWS documentation search, architecture diagram generation, CDK/Terraform guidance, EKS, serverless, and cost analysis — launched individually via `uvx`.
+  ar: "مجموعة خوادم MCP معيارية رسمية مفتوحة المصدر من AWS Labs تغطي البحث المباشر في توثيق AWS، وتوليد مخططات البنية المعمارية، وإرشادات CDK/Terraform، وEKS، والحوسبة دون خوادم، وتحليل التكاليف — وتُشغَّل منفردةً عبر `uvx`."
 review:
   zh: |-
     Apache-2.0 协议开源，GitHub 近 1 万星，是目前云厂商里工程化做得最完整、更新最勤快的官方 MCP 服务套件。

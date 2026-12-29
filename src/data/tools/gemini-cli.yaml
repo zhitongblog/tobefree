@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: Google 开源的终端 AI 编程与任务 Agent，原生支持 MCP 且带免费个人额度
   en: Google’s Apache-2.0 open-source terminal AI agent with native MCP support and a generous free personal tier
+  ar: "وكيل الذكاء الاصطناعي الطرفي مفتوح المصدر من Google برخصة Apache-2.0 مع دعم MCP أصلي وباقة شخصية مجانية سخية"
 description:
   zh: 完全开源（Apache-2.0）的命令行 AI Agent。可直接读取与编辑本地代码库、执行 Shell 命令、接入任意 MCP Server 和内置网页搜索，用个人 Google 账号登录即可获得每日免费调用额度，也支持自带 API Key。
   en: An Apache-2.0 open-source terminal AI agent that reads and edits codebases, runs shell commands, connects to MCP servers, and grounds answers with web search. Includes a free personal usage tier via Google login or bring-your-own API key.
+  ar: "وكيل ذكاء اصطناعي طرفي مفتوح المصدر برخصة Apache-2.0 يقرأ قواعد الشيفرة ويحررها، وينفذ أوامر الطرفية، ويتصل بخوادم MCP، ويدعم إجاباته بالبحث على الويب. يشمل باقة استخدام شخصية مجانية عبر تسجيل الدخول بحساب Google أو استخدام مفتاح API الخاص بك."
 review:
   zh: |-
     Apache-2.0 协议开源，GitHub 10.9 万+ 星，是少数既把客户端完全开源、又给个人开发者提供较高免费云端额度的终端 AI Agent。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 全程键盘上网，操作方式照搬 Vim
   en: Browse entirely from the keyboard, Vim-style
+  ar: "تصفّح الويب بالكامل من لوحة المفاتيح بأسلوب Vim"
 description:
   zh: 以键盘为中心的浏览器，界面几乎只剩网页本身。用 Python 和 Qt 写成，内核是基于 Chromium 的 QtWebEngine。按键照搬 Vim：hjkl 滚动，按 f 给页面上的链接标上字母，敲字母就点开。配置写在一个 Python 文件里，内置广告拦截。
   en: A keyboard-focused browser whose interface is little more than the page itself. Written in Python and Qt on top of QtWebEngine, which is based on Chromium. Keys follow Vim — hjkl to scroll, f to label every link with letters, type the letters to follow it. Configuration lives in a Python file, and ad blocking is built in.
+  ar: "متصفح يركّز على لوحة المفاتيح وتكاد واجهته تقتصر على الصفحة نفسها. مكتوب بلغة Python وQt فوق محرّك QtWebEngine المبني على Chromium. تتبع مفاتيحه أسلوب Vim — hjkl للتمرير، وf لترقيم كل رابط بحروف تكتبها لفتحه. تُحفظ الإعدادات في ملف Python، وحجب الإعلانات مدمج فيه."
 review:
   zh: |
     GPL-3.0-or-later 协议，截至 2026 年 9 月 11,708 颗星，当前版本 3.7.0（2026 年 4 月发布），代码仓库仍在持续提交。

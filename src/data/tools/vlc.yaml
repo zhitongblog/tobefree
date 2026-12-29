@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 什么格式都能播的万能播放器
   en: The universal player that plays anything
+  ar: "المشغّل الشامل الذي يشغّل أي شيء"
 description:
   zh: 几乎能播放任何音视频格式，无需另装解码器。开源、无广告、跨全平台，永远的桌面必备。
   en: Plays virtually any audio or video format with no extra codecs. Open source, ad-free, cross-platform — an eternal desktop staple.
+  ar: "يشغّل تقريبًا أي صيغة صوت أو فيديو دون الحاجة إلى برامج ترميز إضافية. مفتوح المصدر، خالٍ من الإعلانات، ومتعدد المنصات — ركيزة دائمة على سطح المكتب."
 review:
   zh: |
     VLC 是 开源工具 领域中一款值得长期留存的代表作。几乎能播放任何音视频格式，无需另装解码器。开源、无广告、跨全平台，永远的桌面必备。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 自建书签库，存的是页面全文不是一个会死的链接
   en: A self-hosted bookmark vault that keeps the page, not a link that will rot
+  ar: "خزنة إشارات مرجعية مستضافة ذاتيًا تحفظ الصفحة نفسها لا رابطًا قد يتعطل"
 description:
   zh: 自建的书签与稍后读服务。保存网页时把正文、截图和可选的完整存档一起存下来，原站删了内容还在。支持全文搜索、标签、列表整理，有浏览器扩展和移动端 App，可选接入大模型自动打标签。
   en: A self-hosted bookmarking and read-it-later service. Saving a page stores the article text, a screenshot and optionally a full archive, so the content survives the original going away. It offers full-text search, tags and lists, browser extensions and mobile apps, and optional LLM-assisted auto-tagging.
+  ar: "خدمة مستضافة ذاتيًا للإشارات المرجعية والقراءة لاحقًا. عند حفظ صفحة تخزن نص المقال، ولقطة شاشة، وأرشيفًا كاملًا اختياريًا حتى يبقى المحتوى حيًا لو اختفى الأصل. توفر بحثًا نصيًا كاملًا ووسومًا وقوائم، وإضافات متصفح وتطبيقات جوال، ووسمًا تلقائيًا اختياريًا بمساعدة LLM."
 review:
   zh: |
     AGPL-3.0 协议，2.91 万颗星。原名 Hoarder，2025 年改名。

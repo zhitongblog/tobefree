@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: 免费开源的 Markdown 编辑器，实时预览，界面干净
   en: A free, open-source Markdown editor with real-time preview and a clean interface
+  ar: "محرر Markdown مجاني ومفتوح المصدر مع معاينة فورية وواجهة نظيفة"
 description:
   zh: MIT 开源的跨平台 Markdown 编辑器：实时预览（所见即所得）、源码/打字机/专注三种编辑模式，支持 CommonMark、GFM 和部分 Pandoc 语法，内置 KaTeX 数学公式、表格编辑和图片粘贴，可导出 HTML 与 PDF。下载即用，不需要注册账号。
   en: An MIT-licensed cross-platform Markdown editor with real-time WYSIWYG preview and source / typewriter / focus modes. Supports CommonMark, GFM and part of Pandoc Markdown, with KaTeX math, table editing, clipboard image paste, and HTML / PDF export. No account required.
+  ar: "محرر Markdown متعدد المنصات برخصة MIT يتميز بمعاينة WYSIWYG فورية وأوضاع المصدر والآلة الكاتبة والتركيز. يدعم CommonMark وGFM وجزءًا من Pandoc Markdown، إلى جانب معادلات KaTeX وتحرير الجداول ولصق الصور من الحافظة والتصدير إلى HTML وPDF دون حاجة لحساب."
 review:
   zh: |
     MarkText 是免费开源阵营里最稳的一个选择。MIT 协议，GitHub 上 60,007 颗星，

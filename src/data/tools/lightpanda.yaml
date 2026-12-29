@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 用 Zig 语言从零编写的 AI 原生超轻量无头浏览器，比 Chrome 快 10 倍、省 90% 内存
   en: AI-native headless browser built from scratch in Zig — 10x faster and 9x lighter than headless Chrome
+  ar: "متصفح بدون واجهة موجه للذكاء الاصطناعي مبني من الصفر بلغة Zig — أسرع 10 مرات وأخف 9 مرات من Chrome بدون واجهة"
 description:
   zh: 非 Chromium 套壳，专为机器、爬虫与 AI Agent 打造的极速无头浏览器。砍掉冗余图形渲染层，内置 JavaScript 执行与 Web API 支持，原生兼容 Playwright 与 Puppeteer 的 CDP 协议。
   en: Built from scratch in Zig rather than forking Chromium, Lightpanda drops graphical rendering overhead while executing JS and exposing a Chrome DevTools Protocol (CDP) endpoint for Playwright, Puppeteer, and AI agents.
+  ar: "مبني من الصفر بلغة Zig بدلًا من التفريع من Chromium، يتخلى Lightpanda عن عبء التصيير الرسومي مع تنفيذ JS وكشف نقطة اتصال Chrome DevTools Protocol (CDP) لـ Playwright وPuppeteer ووكلاء AI."
 review:
   zh: |
     当你的 AI Agent 或自动化脚本需要并发打开几十个网页时，传统的 Headless Chrome 动辄吃掉十几个 GB 的内存。Lightpanda 做了一件极其硬核的事：用 Zig 语言从零写了一个专为机器服务的无头浏览器。

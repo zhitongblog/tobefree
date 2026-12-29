@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 代码、结果和说明写在同一份文档里
   en: Code, results and explanation living in one document
+  ar: "الشيفرة والنتائج والشرح معًا في مستند واحد"
 description:
   zh: 交互式笔记本环境。把代码、运行结果、图表和文字说明按单元格排在同一份文档里，改一段代码重跑一格就能看到新结果。支持 Python、R、Julia 等数十种内核，笔记本文件可以分享、可以进版本管理、别人拿到能重跑。
   en: An interactive notebook environment. Code, output, charts and prose live as cells in one document, and changing a snippet and re-running that cell shows the new result immediately. It supports dozens of kernels including Python, R and Julia, and notebook files can be shared, version-controlled and re-run by others.
+  ar: "بيئة دفاتر تفاعلية تعيش فيها الشيفرة والمخرجات والرسوم والنصوص كخلايا داخل مستند واحد، وعند تعديل مقطع وإعادة تشغيل الخلية تظهر النتيجة الجديدة فورًا. يدعم عشرات الأنوية منها Python وR وJulia، ويمكن مشاركة الدفاتر وتتبع إصداراتها وإعادة تشغيلها."
 review:
   zh: |
     做数据分析、写实验报告、准备教学材料时，

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 做游戏不用分成，赚多少都是你的
   en: Make games with no royalties — whatever you earn is yours
+  ar: "اصنع ألعاباً دون عوائد ملكية — كل ما تجنيه لك وحدك"
 description:
   zh: 开源游戏引擎，2D 和 3D 都支持。自带场景编辑器、动画系统、物理、UI、音频和可视化脚本，用自家的 GDScript（语法接近 Python）或 C# 开发，可导出到 Windows、macOS、Linux、网页、安卓和 iOS。MIT 协议，**没有版税、没有收入分成、没有授权费**。
   en: An open-source game engine covering both 2D and 3D. It includes a scene editor, animation system, physics, UI, audio and visual scripting, with development in its own GDScript (syntax close to Python) or C#, exporting to Windows, macOS, Linux, web, Android and iOS. MIT licensed — **no royalties, no revenue share, no licence fees.**
+  ar: "محرك ألعاب مفتوح المصدر يغطي الأبعاد الثنائية والثلاثية. يتضمن محرر مشاهد ونظام رسوم متحركة وفيزياء وواجهة مستخدم وصوت وبرمجة بصرية، مع التطوير بلغته الخاصة GDScript (بصياغة قريبة من Python) أو C#، والتصدير إلى Windows وmacOS وLinux والويب وAndroid وiOS. مرخص برخصة MIT — **دون عوائد ملكية أو مشاركة أرباح أو رسوم ترخيص.**"
 review:
   zh: |
     商业游戏引擎的授权条款是悬在独立开发者头上的一件事。

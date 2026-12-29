@@ -35,9 +35,11 @@ badges:
 tagline:
   zh: 由美国能源部科学网开发的行业标准内网真实带宽压测工具，测路由器与万兆 NAS 必用
   en: The industry-standard tool for active measurements of maximum achievable bandwidth on IP networks
+  ar: "الأداة القياسية في الصناعة للقياس الفعلي لأقصى عرض نطاق ترددي متاح على شبكات IP"
 description:
   zh: 由美国能源部 ESnet 维护的 BSD 开源网络吞吐量基准测试工具。家里的 Wi-Fi、网线或 NAS 到底能不能跑满 2.5G / 万兆？网页测速测的是外网宽带，而在两台设备间跑一条 `iperf3` 命令，几秒钟就能测出纯粹的内网极限 TCP/UDP 带宽、抖动与丢包率。
   en: Developed by ESnet under BSD-3-Clause, iPerf3 measures the true maximum TCP, UDP and SCTP throughput, jitter and packet loss between any two machines on your LAN or VPN.
+  ar: "طورتها ESnet تحت رخصة BSD-3-Clause، وتقيس iPerf3 أقصى إنتاجية حقيقية لـ TCP وUDP وSCTP، والتذبذب (jitter)، وفقدان الحزم بين أي جهازين على شبكتك المحلية LAN أو VPN."
 review:
   zh: |
     iPerf3 是 开源工具 领域中一款值得长期留存的代表作。由美国能源部 ESnet 维护的 BSD 开源网络吞吐量基准测试工具。家里的 Wi-Fi、网线或 NAS 到底能不能跑满 2.5G / 万兆？网页测速测的是外网宽带，而在两台设备间跑一条 `iperf3` 命令，几秒钟就能测出纯粹的内网极限 TCP/UDP 带宽、抖动与丢包率。

@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "用 C++ 重写的 Whisper，CPU 也能跑，不依赖 Python"
   en: "Whisper reimplemented in C++ — runs on CPU, no Python required"
+  ar: "إعادة تنفيذ Whisper بلغة C++ — يعمل على المعالج المركزي دون الحاجة إلى Python"
 description:
   zh: "OpenAI Whisper 的 C++ 推理实现，不依赖 Python 环境，CPU 上也能跑完整模型。没有图形界面，提供命令行和库两种用法，适合接进脚本和自己的程序。五个常见选择里最活跃的一个。"
   en: "A C++ inference implementation of OpenAI Whisper with no Python dependency, capable of running full models on CPU. No GUI; it ships as a command line tool and a library, suited to scripts and your own programs. The most actively developed of the common options."
+  ar: "تطبيق استدلال بلغة C++ لنموذج OpenAI Whisper دون أي اعتمادية على Python، وقادر على تشغيل النماذج الكاملة على المعالج المركزي CPU. لا يحتوي على واجهة رسومية؛ بل يُطرح كأداة سطر أوامر ومكتبة برمجية، ما يجعله ملائمًا للسكربتات وبرامجك الخاصة، وهو الأكثر تطويرًا ونشاطًا بين الخيارات الشائعة."
 review:
   zh: |
     whisper.cpp 是把本地语音转文字接进自己流程时最省心的一个。52,897 颗星，MIT 协议，

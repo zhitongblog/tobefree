@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: traceroute 和 ping 合在一起，哪一跳在丢包实时看得见
   en: Traceroute and ping in one, showing live which hop is dropping packets
+  ar: "Traceroute وping في أداة واحدة تعرض مباشرةً أي عقدة تُفقد عندها الحزم"
 description:
   zh: 终端里的网络诊断工具，把 traceroute 和 ping 合成一个持续刷新的界面，逐跳显示丢包率、延迟、抖动和历史图表。支持 ICMP、UDP、TCP 三种探测和 IPv4/IPv6，能查反向 DNS、ASN 和 GeoIP 并画在世界地图上，也能输出 JSON、CSV、Markdown 报告。
   en: A terminal network diagnostic tool that merges traceroute and ping into one continuously updating view, showing loss, latency, jitter and history charts per hop. It probes over ICMP, UDP or TCP on IPv4 and IPv6, looks up reverse DNS, ASN and GeoIP with a world map view, and can emit JSON, CSV or Markdown reports.
+  ar: "أداة تشخيص شبكات طرفية تدمج traceroute وping في عرض واحد متجدد باستمرار، يظهر فقدان الحزم وزمن الاستجابة والتذبذب ورسومًا بيانية تاريخية لكل قفزة. تفحص عبر ICMP أو UDP أو TCP على IPv4 وIPv6، وتستعلم عن DNS العكسي وASN وGeoIP مع خريطة عالمية، وتصدّر تقارير JSON أو CSV أو Markdown."
 review:
   zh: |
     Apache-2.0 协议，近 8,000 颗星，Rust 写的。

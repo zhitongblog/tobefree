@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 基于 Rust、WebGPU 与 SugarLoaf 引擎打造的硬件加速现代终端模拟器
   en: Hardware-accelerated GPU terminal emulator built in Rust using WebGPU and the SugarLoaf rendering engine
+  ar: "محاكي طرفية مسرّع بالـ GPU ومبني بلغة Rust باستخدام WebGPU ومحرّك التصيير SugarLoaf"
 description:
   zh: 100% 纯 Rust 编写，利用现代 WebGPU 管线实现超高帧率渲染。原生支持分屏（Splits）、图片协议（Sixel / iTerm2 / Kitty）、RetroArch 着色器特效（如 CRT 复古滤镜）与零依赖跨平台配置。
   en: Written in pure Rust on top of WebGPU, Rio delivers ultra-low-latency text rendering, native pane splits, Sixel/Kitty image protocols, and custom RetroArch shader support across Windows, macOS, and Linux.
+  ar: "مكتوب بلغة Rust الخالصة فوق WebGPU، ويقدّم Rio تصييرًا للنصوص بزمن استجابة بالغ الانخفاض، وتقسيم أجزاء أصلية، وبروتوكولات صور Sixel/Kitty، ودعم تظليلات (shaders) RetroArch المخصّصة عبر Windows وmacOS وLinux."
 review:
   zh: |
     在 Rust 终端阵营中，Rio 的独特之处在于它底层采用 WebGPU 和自研的 SugarLoaf 渲染引擎，不仅原生自带多窗格分屏和行内高清图片显示，还支持挂载自定义 GPU 着色器，轻量、开源且完全离线可用。

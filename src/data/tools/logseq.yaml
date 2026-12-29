@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 开源的大纲式笔记，双向链接构建你的知识网
   en: An open-source outliner with bidirectional links to grow your knowledge graph
+  ar: "أداة تدوين هيكلي مفتوحة المصدر بروابط ثنائية الاتجاه لتنمية رسمك المعرفي"
 description:
   zh: 以块为单位的大纲笔记，天生适合日记、任务和知识关联。数据是本地纯文本，完全开源。
   en: A block-based outliner built for journaling, tasks and linked thinking. Your data is local plain text, and it's fully open source.
+  ar: "محرر تدوين قائم على الكتل (Outliner) مصمم لتدوين اليوميات والمهام والتفكير المترابط. تُخزَّن بياناتك محليًا كنصوص عادية، والبرنامج مفتوح المصدر بالكامل."
 review:
   zh: |
     Logseq 是大纲式笔记里做得最彻底的一个。44,449 颗星，AGPL-3.0，数据是本地纯文本。

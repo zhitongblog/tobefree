@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: "高亮自动变 Markdown 笔记的全平台本地 PDF 阅读器与离线工具箱"
   en: "Local-first PDF reader & 20-tool offline suite where highlights become Markdown notes"
+  ar: "قارئ PDF محلي أولًا وحزمة من 20 أداة تعمل دون إنترنت تحوّل التظليلات إلى ملاحظات Markdown"
 description:
   zh: "免费无广告的跨平台 PDF 阅读器与 20+ 项全离线文档工具箱：划的高亮实时存为普通 .annotations.md 笔记；内置本机 OCR、扫描件自动纠偏与去阴影二值化、合同闪烁像素对比、框选公式转 LaTeX / 提表、底层真脱敏与 56 工具 MCP。MIT 开源，原文件永不修改。"
   en: "Free, ad-free cross-platform PDF reader and 20+ offline document tools: every highlight saves as a plain .annotations.md file; ships on-device OCR, scan auto-deskew & Sauvola binarization, visual blink diff, math-to-LaTeX & table snip, true redaction, and a 56-tool MCP server. MIT-licensed, strictly copy-out."
+  ar: "قارئ PDF مجاني وخالٍ من الإعلانات ومتعدد المنصات مع أكثر من 20 أداة مستندات تعمل دون إنترنت: يُحفظ كل تظليل في ملف نصي `.annotations.md`؛ ويضم OCR على الجهاز، وتصحيحًا تلقائيًا لميل المسح الضوئي وتحويله الثنائي بخوارزمية Sauvola، ومقارنة بصرية سريعة، واستخراج المعادلات إلى LaTeX وقص الجداول، وطمسًا حقيقيًا للبيانات، وخادم MCP بـ 56 أداة. بترخيص MIT وبأسلوب النسخ للخارج فقط."
 review:
   zh: |
     读 PDF 时划的重点，大多数软件要么直接改写 PDF 二进制，要么锁进私有数据库；而处理扫描件、合并拆分或涂黑脱敏时，商业软件弹广告收费，开源工具又常需要挂 Docker。

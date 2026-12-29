@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 支持 200+ 格式的跨平台归档管理器
   en: A cross-platform archive manager for 200+ formats
+  ar: "مدير أرشيفات متعدد المنصات يدعم أكثر من 200 صيغة"
 description:
   zh: 免费开源的文件压缩与解压工具，支持 7Z、RAR、TAR、ZIP 等 200 多种格式，内置强加密、分卷压缩和文件管理器。Windows、macOS、Linux 全平台可用。
   en: A free and open-source archiver supporting 200+ formats including 7Z, RAR, TAR and ZIP, with built-in strong encryption, split archives and a file manager. Runs on Windows, macOS and Linux.
+  ar: "برنامج أرشفة مجاني ومفتوح المصدر يدعم أكثر من 200 صيغة بما فيها 7Z وRAR وTAR وZIP، مع تشفير قوي مدمج وتقسيم الأرشيفات ومدير ملفات. يعمل على Windows وmacOS وLinux."
 review:
   zh: |
     PeaZip 是 开源工具 领域中一款值得长期留存的代表作。免费开源的文件压缩与解压工具，支持 7Z、RAR、TAR、ZIP 等 200 多种格式，内置强加密、分卷压缩和文件管理器。Windows、macOS、Linux 全平台可用。

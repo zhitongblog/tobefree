@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 用 Brave 独立搜索索引给 AI 联网
   en: Give AI the web via Brave's independent search index
+  ar: "امنح الذكاء الاصطناعي وصولًا إلى الويب عبر فهرس البحث المستقل من Brave"
 description:
   zh: Brave 官方的 MCP 服务器，通过 Brave Search API 提供网页、新闻、图片、视频和本地地点搜索。索引独立、注重隐私，适合给 Agent 做实时联网检索。需要免费 API Key。
   en: Brave's official MCP server exposing web, news, image, video and local search through the Brave Search API. An independent, privacy-focused index — ideal for giving agents live web retrieval. Requires a free API key.
+  ar: "خادم MCP الرسمي من Brave الذي يتيح البحث في الويب والأخبار والصور والفيديو والمواقع المحلية عبر Brave Search API. فهرس مستقل يركز على الخصوصية، مثالي لتزويد الوكلاء باسترجاع مباشر من الويب. يتطلب مفتاح API مجانيًا."
 review:
   zh: |
     Brave Search MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Brave 官方的 MCP 服务器，通过 Brave Search API 提供网页、新闻、图片、视频和本地地点搜索。索引独立、注重隐私，适合给 Agent 做实时联网检索。需要免费 API Key。

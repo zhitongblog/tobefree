@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: Linux 桌面端的交互式应用防火墙，哪个软件偷偷联网立刻弹窗抓现行
   en: GNU/Linux interactive application firewall inspired by Little Snitch to block sneaky outbound traffic
+  ar: "جدار حماية تفاعلي للتطبيقات على GNU/Linux مستوحى من Little Snitch لحظر حركة البيانات الصادرة المشبوهة"
 description:
   zh: 受 macOS 名作 Little Snitch 启发而开发的 GPL-3.0 Linux 应用级出站防火墙。每当系统里有未知程序尝试向外发起网络连接时，OpenSnitch 会第一时间弹出提示窗展示进程路径、目标 IP、域名与端口，由你决定放行一次还是永久拉黑。
   en: A GPL-3.0 application-level outbound firewall for Linux. Whenever a process attempts a new network connection, OpenSnitch prompts you with the binary path, destination host and port so you can allow or block it.
+  ar: "جدار حماية للاتصالات الصادرة على مستوى التطبيقات لنظام Linux برخصة GPL-3.0. كلما حاولت عملية فتح اتصال شبكة جديد، يعرض لك OpenSnitch مسار الملف التنفيذي والمضيف الوجهة والمنفذ لتقرر السماح به أو حظره."
 review:
   zh: |
     OpenSnitch 是 隐私、加密与安全防护 领域中一款值得长期留存的代表作。受 macOS 名作 Little Snitch 启发而开发的 GPL-3.0 Linux 应用级出站防火墙。每当系统里有未知程序尝试向外发起网络连接时，OpenSnitch 会第一时间弹出提示窗展示进程路径、目标 IP、域名与端口，由你决定放行一次还是永久拉黑。

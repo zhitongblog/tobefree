@@ -17,9 +17,11 @@ badges: [open-source, no-ads, offline, no-signup, cross-platform]
 tagline:
   zh: 比 LaTeX 好学十倍的排版系统，编译是秒级的
   en: A typesetting system ten times easier than LaTeX, compiling in milliseconds
+  ar: "نظام تنضيد طباعي أسهل بعشر مرات من LaTeX ويُصرّف في أجزاء من الثانية"
 description:
   zh: 现代排版系统，面向论文、报告、书籍和演示文稿。语法比 LaTeX 简洁得多，编译速度以毫秒计，改一行立刻看到结果。数学公式、参考文献、交叉引用、图表编号都是内置能力，不需要装几百兆的宏包生态。
   en: A modern typesetting system for papers, reports, books and slides. Its syntax is far simpler than LaTeX's and compilation happens in milliseconds, so an edit shows up instantly. Mathematics, bibliographies, cross-references and figure numbering are built in rather than requiring a sprawling package ecosystem.
+  ar: "نظام تنضيد حديث للأبحاث والتقارير والكتب والعروض التقديمية. صياغته أبسط بكثير من LaTeX ويتم تصريفه خلال أجزاء من الثانية ليظهر كل تعديل فورًا. تأتي الرياضيات والمراجع والإشارات المرجعية وترقيم الأشكال مدمجة دون الحاجة إلى منظومة حزم ضخمة."
 review:
   zh: |
     LaTeX 排出来的文档确实漂亮，尤其是数学公式，学术界用了几十年。

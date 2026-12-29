@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 让 AI 浏览 Reddit 的热帖和讨论
   en: Let AI browse Reddit posts and discussions
+  ar: "دع الذكاء الاصطناعي يتصفح منشورات ونقاشات Reddit"
 description:
   zh: 开源的 MCP 服务器，让模型抓取 Reddit 的首页与子版热门/最新/最佳帖子、版块信息以及帖子详情和评论。基于公开接口，无需 API 凭据或账号。
   en: An open-source MCP server that lets the model fetch Reddit frontpage and subreddit hot/new/top posts, subreddit info, and post details with comments. Built on the public API, so it needs no API credentials or account.
+  ar: "خادم MCP مفتوح المصدر يتيح للنموذج جلب الصفحة الرئيسية لـ Reddit وأبرز وأحدث المنشورات في المجتمعات الفرعية (subreddits)، ومعلوماتها، وتفاصيل المنشور مع التعليقات. مبني على الواجهة العامة ولا يحتاج إلى بيانات اعتماد أو حساب."
 review:
   zh: |
     Reddit MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。开源的 MCP 服务器，让模型抓取 Reddit 的首页与子版热门/最新/最佳帖子、版块信息以及帖子详情和评论。基于公开接口，无需 API 凭据或账号。

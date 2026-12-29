@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 开源 AI 原生矢量 UI 设计工具，主打「设计即代码」的 Figma 免费平替
   en: Open-source AI-native vector UI design tool & Figma alternative built on Design-as-Code
+  ar: "أداة مفتوحة المصدر لتصميم واجهات المتجهات بأسلوب AI-native وبديل لـ Figma مبني على مفهوم Design-as-Code"
 description:
   zh: 将界面设计直接存储为可 Git Diff 的结构化节点树与前端组件代码（React/Vue/Svelte/Tailwind），支持导入 .fig 文件，并内置 MCP 服务供 AI 编程助手实时协同改稿。
   en: Stores UI designs as diffable node trees and clean frontend components (React, Vue, Svelte, Tailwind), supports .fig files, and ships with a built-in MCP server so coding agents can inspect and edit canvases live.
+  ar: "تخزّن تصاميم الواجهات كأشجار عقد قابلة للمقارنة ومكونات واجهة أمامية نظيفة (React وVue وSvelte وTailwind)، وتدعم ملفات `.fig`، وتأتي مع خادم MCP مدمج ليتمكن وكلاء البرمجة من فحص اللوحات وتعديلها مباشرة."
 review:
   zh: |
     OpenPencil 切中了 AI 时代前端与设计协作的最大痛点：传统设计稿只是一张静态画布，而 OpenPencil 从底层把设计定义为可读写的语法树（Design-as-Code）。你在画布上拖拽图层，底层同步生成干净的 JSX 与样式代码，完全可以用 Git 进行版本对比与合并。

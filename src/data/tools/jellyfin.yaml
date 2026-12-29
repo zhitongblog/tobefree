@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable, cross-platf
 tagline:
   zh: 完全自主可控的免费媒体服务器
   en: A fully self-controlled, free media server
+  ar: "خادم وسائط مجاني وخاضع لسيطرتك الكاملة"
 description:
   zh: 把电影、剧集、音乐、照片整理成自己的私人流媒体库，架在自家服务器上随处观看。没有追踪、不回传数据、没有任何隐藏收费。
   en: Organize your movies, shows, music and photos into your own private streaming library on your own server, watchable anywhere — with no tracking, no phone-home, and no hidden fees.
+  ar: "نظّم أفلامك ومسلسلاتك وموسيقاك وصورك في مكتبة بث خاصة على خادمك الخاص، وشاهدها من أي مكان — دون تتبع أو إرسال بيانات للخارج أو رسوم خفية."
 review:
   zh: |
     Jellyfin 是 Plex、Emby 这类媒体服务器的自由软件替代品：把你收藏的影视音乐架在自己的机器上，自动刮削海报、分季归类，然后用手机、电视、浏览器随时随地流畅播放。全部数据留在你自己手里。

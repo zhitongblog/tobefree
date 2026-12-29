@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 苹果官方的容器工具，一个容器一台微虚机
   en: Apple's own container tool — one lightweight VM per container
+  ar: "أداة الحاويات الخاصة بـ Apple — آلة افتراضية خفيفة لكل حاوية"
 description:
   zh: 苹果开源的命令行工具，用 Swift 写成，在 Apple 芯片的 Mac 上跑 Linux 容器。每个容器有独立的轻量虚拟机，通过 macOS 虚拟化框架启动，隔离性比共享一台虚拟机的方案更强。完全兼容 OCI，Docker Hub 上的镜像不用改就能跑。
   en: An open-source command-line tool from Apple, written in Swift, that runs Linux containers on Apple silicon Macs. Each container gets its own lightweight virtual machine launched through the macOS Virtualization framework, giving stronger isolation than approaches that share a single VM. It is fully OCI-compatible, so images from Docker Hub run unmodified.
+  ar: "أداة سطر أوامر مفتوحة المصدر من Apple مكتوبة بـ Swift، تشغّل حاويات Linux على أجهزة Mac المزوّدة بمعالجات Apple Silicon. تحصل كل حاوية على آلة افتراضية خفيفة مستقلة تُطلَق عبر إطار العمل macOS Virtualization، ما يمنح عزلًا أقوى من الأساليب التي تتشارك آلة افتراضية واحدة. متوافقة تمامًا مع OCI، لذا تعمل صور Docker Hub دون تعديل."
 review:
   zh: |
     2026 年 6 月 9 日发布 1.0，Apache-2.0，49.8k 颗星。

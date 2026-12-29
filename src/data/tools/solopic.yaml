@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 一整个文件夹的图，一条命令处理完
   en: A whole folder of images, handled in one command
+  ar: "مجلد كامل من الصور، يُعالج بأمر واحد"
 description:
   zh: 免费离线的批量图像处理工具。批量裁边、按映射表改名、批量调整亮度对比度、以及把手机拍的文档一键变清楚（去阴影、背景变白、自动纠斜）。一个 Rust 内核，三种用法：图形界面、命令行 `pic`、MCP Server。
   en: A free, offline batch image processor. Crop from edges, rename in bulk from a mapping file, adjust brightness and contrast across a folder, and clean up photographed documents in one pass (shadow removal, background whitening, auto-deskew). One Rust core with three interfaces — GUI, a `pic` command line, and an MCP server.
+  ar: "أداة مجانية لمعالجة الصور دفعةً واحدة دون إنترنت. قصّ من الحواف، وأعد التسمية بالجملة من ملف ربط، واضبط السطوع والتباين لمجلد كامل، ونظّف المستندات المصوّرة في خطوة واحدة (إزالة الظلال، وتبييض الخلفية، وتصحيح الميل تلقائيًا). نواة واحدة بلغة Rust بثلاث واجهات — واجهة رسومية GUI، وأداة سطر أوامر `pic`، وخادم MCP."
 review:
   zh: |
     批量处理图片这件事，通常卡在两头：图形软件要一张张点，

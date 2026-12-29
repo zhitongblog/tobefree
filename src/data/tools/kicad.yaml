@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 画原理图、排 PCB、导出打样文件，全套免费
   en: Schematic capture, PCB layout and fab files — the whole chain, free
+  ar: "رسم المخططات، وتصميم لوحات PCB، وملفات التصنيع — السلسلة كاملة مجانًا"
 description:
   zh: 完整的电子设计自动化（EDA）套件：画原理图、分配封装、布线排版、3D 预览、导出 Gerber 打样文件。没有层数限制、没有板子尺寸限制、没有元件数量限制，商业项目同样免费。
   en: "A complete electronics design automation suite: schematic capture, footprint assignment, PCB routing, 3D preview and Gerber export for fabrication. No layer caps, no board size limits, no component count limits, and free for commercial projects too."
+  ar: "حزمة أتمتة تصميم إلكتروني كاملة: رسم المخططات، وتخصيص البصمات (footprints)، وتوجيه لوحات PCB، والمعاينة ثلاثية الأبعاد، وتصدير ملفات Gerber للتصنيع. دون قيود على الطبقات أو حجم اللوحة أو عدد المكونات، ومجانية للمشاريع التجارية أيضًا."
 review:
   zh: |
     电路设计软件的免费版通常有一堆隐形墙：只能两层板、板子不能超过 10 厘米、

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 只做二维图纸，轻、快、认 DXF
   en: 2D drafting only — light, fast, and it speaks DXF
+  ar: "رسم ثنائي الأبعاد فقط — خفيف وسريع ويتحدث DXF"
 description:
   zh: 轻量的二维 CAD 制图软件，专注平面图纸：建筑平面、机械二视图、装修图、示意图。原生使用 DXF 格式，能和 AutoCAD 互通。界面和快捷键沿袭传统 CAD 习惯，老用户上手很快。
   en: A lightweight 2D CAD program focused on flat drawings — floor plans, mechanical views, renovation layouts and diagrams. It uses DXF natively, so files move between it and AutoCAD, and its interface and shortcuts follow traditional CAD conventions that veterans pick up immediately.
+  ar: "برنامج CAD ثنائي الأبعاد خفيف يركز على الرسومات المسطحة — المخططات المعمارية والرسوم الميكانيكية وتخطيطات التجديد والمخططات التوضيحية. يستخدم DXF أصليًا لتنتقل الملفات بينه وبين AutoCAD، وتتبع واجهته واختصاراته تقاليد CAD المعتادة التي يتقنها المخضرمون فورًا."
 review:
   zh: |
     不是所有画图都需要三维。装修时画个户型图、做个零件的二视图、

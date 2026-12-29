@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 几 MB 的参数化 CAD，启动是瞬间的
   en: Parametric CAD in a few megabytes, opening instantly
+  ar: "برنامج CAD بارامتري بحجم بضعة ميجابايت يفتح فورًا"
 description:
   zh: 轻量的参数化三维 CAD。用几何约束驱动草图和实体，支持装配、机构运动分析和平面机构的自由度计算，可以导出 STL 用于 3D 打印，也能导出 DXF 二维图。程序体积只有几 MB，启动几乎不用等。
   en: A lightweight parametric 3D CAD program. Sketches and solids are driven by geometric constraints, with assemblies, mechanism motion analysis and degree-of-freedom calculation for planar linkages. It exports STL for 3D printing and DXF for 2D drawings, in a program of only a few megabytes that opens essentially instantly.
+  ar: "برنامج CAD ثلاثي الأبعاد بارامتري وخفيف الوزن. تُدار الرسومات والمجسمات عبر قيود هندسية، مع دعم التجميعات، وتحليل حركة الآليات، وحساب درجات الحرية للوصلات المستوية. يصدّر بصيغة STL للطباعة ثلاثية الأبعاد وDXF للرسومات ثنائية الأبعاد، في برنامج لا يتجاوز حجمه بضعة ميجابايت ويفتح فورًا تقريبًا."
 review:
   zh: |
     FreeCAD 功能强，但安装包接近 500 MB，启动要等，

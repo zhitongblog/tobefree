@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 本地跑大模型的地基，几乎所有工具都建在它上面
   en: The foundation nearly every local LLM tool is built on
+  ar: "الأساس الذي تُبنى عليه تقريبًا كل أدوات نماذج LLM المحلية"
 description:
   zh: 用 C/C++ 写的大模型推理引擎，支持 CPU 和各种显卡，靠量化技术把大模型压缩到普通电脑能跑的程度。GGUF 模型格式就出自这个项目。它是 Ollama、LM Studio 等大量本地 AI 工具的底层。
   en: A large language model inference engine written in C/C++ that runs on CPUs and a wide range of GPUs, using quantization to squeeze big models onto ordinary hardware. The GGUF model format originated here, and this project sits underneath Ollama, LM Studio and much of the local AI ecosystem.
+  ar: "محرك استدلال لنماذج اللغة الكبيرة مكتوب بلغة C/C++ ويعمل على وحدات CPU ومجموعة واسعة من وحدات GPU، باستخدام التكميم (Quantization) لتشغيل النماذج الضخمة على أجهزة عادية. نشأت صيغة النماذج GGUF من هنا، ويُشكّل هذا المشروع الركيزة الأساسية وراء Ollama وLM Studio وجزء كبير من منظومة الذكاء الاصطناعي المحلي."
 review:
   zh: |
     如果说 Ollama 是本地跑大模型的门面，llama.cpp 就是地基。123,874 颗星，MIT 协议。

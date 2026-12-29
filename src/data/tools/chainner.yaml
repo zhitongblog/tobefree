@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 开源节点式本地 AI 图像超分放大与批量处理工作台
   en: Open-source node-based local AI image upscaling and batch processing GUI
+  ar: "واجهة رسومية مفتوحة المصدر تعتمد على العقد لتحسين دقة الصور ومعالجتها دفعةً واحدة بالذكاء الاصطناعي محليًا"
 description:
   zh: 用可视化连线把传统图像处理与 PyTorch / NCNN / ONNX 开源超分模型串成自动化流水线。支持老照片修复、二次元高清放大、去噪去压缩纹、整文件夹批量处理，全程离线且免费替代 Topaz Photo AI。
   en: Chain classic image operations with PyTorch, NCNN, and ONNX AI upscaling models inside a visual node editor. Great for restoring old photos, upscaling art, removing JPEG artifacts, and batch-processing folders offline as a free alternative to Topaz Photo AI.
+  ar: "اربط عمليات الصور الكلاسيكية بنماذج التكبير والتحسين بالذكاء الاصطناعي (PyTorch وNCNN وONNX) داخل محرّر عقد بصري. مثالي لترميم الصور القديمة وتكبير الأعمال الفنية وإزالة تشوّهات JPEG ومعالجة المجلدات دفعةً واحدة دون اتصال كبديل مجاني لـ Topaz Photo AI."
 review:
   zh: |-
     GPL-3.0 协议开源，跨 Windows、macOS、Linux 三端桌面客户端。

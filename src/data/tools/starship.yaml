@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 一份配置，所有 shell 的提示符长得一样
   en: One config file, the same prompt in every shell
+  ar: "ملف إعداد واحد، والمحفّز نفسه في كل صدفة أوامر"
 description:
   zh: 跨 shell 的命令行提示符工具，在提示符里显示当前 Git 分支与改动状态、语言运行时版本、云账号上下文、上条命令的耗时和退出码。Bash、Zsh、Fish、PowerShell、Nushell 共用同一份 TOML 配置。
   en: A cross-shell prompt that displays the current Git branch and dirty state, language runtime versions, cloud context, and the previous command's duration and exit code. Bash, Zsh, Fish, PowerShell and Nushell all read the same TOML configuration.
+  ar: "محفّز (Prompt) متعدد الأصداف يعرض فرع Git الحالي وحالة التعديلات، وإصدارات بيئات التشغيل، وسياق السحابة، ومدة الأمر السابق ورمز الخروج. تقرأ Bash وZsh وFish وPowerShell وNushell ملف إعدادات TOML نفسه."
 review:
   zh: |
     ISC 协议，6 万颗星。

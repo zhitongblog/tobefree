@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 安卓播客客户端，订阅走 RSS，不进平台
   en: An Android podcast client that subscribes over RSS, with no platform in between
+  ar: "تطبيق بودكاست لنظام Android يشترك عبر RSS دون أي منصة وسيطة"
 description:
   zh: 开源的安卓播客客户端，直接订阅 RSS 源，不依赖任何播客平台的账号体系。支持自动下载、按节目设置播放速度、跳过片头片尾、章节跳转、睡眠定时和 OPML 导入导出，订阅和进度都存在手机上。
   en: An open-source Android podcast client that subscribes to RSS feeds directly, with no podcast platform account involved. It supports automatic downloads, per-show playback speed, intro and outro skipping, chapter navigation, a sleep timer and OPML import and export, with subscriptions and progress stored on the phone.
+  ar: "تطبيق بودكاست مفتوح المصدر لنظام Android يشترك مباشرةً في خلاصات RSS دون الحاجة إلى حساب على أي منصة بودكاست. يدعم التنزيل التلقائي، وسرعة تشغيل مستقلة لكل برنامج، وتخطي المقدمة والخاتمة، والتنقل بين الفصول، ومؤقت النوم، واستيراد وتصدير OPML، مع تخزين الاشتراكات والتقدّم على الهاتف."
 review:
   zh: |
     GPL-3.0 协议，8161 颗星。

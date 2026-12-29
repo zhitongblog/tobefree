@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 基于 YAML 模板驱动的极速开源漏洞扫描器，背靠数千个社区实时更新的安全检测规则
   en: Fast, YAML-template-based open-source vulnerability scanner backed by thousands of community security templates
+  ar: "ماسح ثغرات سريع ومفتوح المصدر قائم على قوالب YAML ومدعوم بآلاف القوالب الأمنية من المجتمع"
 description:
   zh: 由 ProjectDiscovery 开源的现代安全巡检引擎。支持对 HTTP、DNS、TCP、SSL、WebSocket 与云配置进行零误报模拟请求验证，帮你在上线前自查服务端配置漏洞与已知 CVE。
   en: Sends fast, targeted requests across HTTP, DNS, TCP, SSL, and headless browsers using simple YAML templates to verify real-world CVEs and server misconfigurations with near-zero false positives.
+  ar: "يرسل طلبات سريعة وموجّهة عبر HTTP وDNS وTCP وSSL والمتصفحات دون واجهة باستخدام قوالب YAML بسيطة للتحقق من ثغرات CVE الحقيقية وأخطاء إعداد الخوادم بنسبة تكاد تنعدم من الإنذارات الكاذبة."
 review:
   zh: |
     在把自建服务暴露到公网之前，用 Nuclei 对自己的域名或测试环境扫一遍，能快速发现未授权访问接口、过期证书、默认后台弱口令以及最新的 CVE 漏洞，MIT 协议完全开源免费。

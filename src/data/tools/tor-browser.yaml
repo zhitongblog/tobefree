@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 把流量三重加密、多次跳转，真正匿名地上网
   en: Triple-encrypted, multi-hop traffic for truly anonymous browsing
+  ar: "حركة بيانات بثلاث طبقات تشفير وعدة قفزات لتصفح مجهول الهوية فعلًا"
 description:
   zh: 基于 Firefox 定制的浏览器，流量经全球志愿者节点三重加密转发，隐藏真实位置和身份。默认抵御追踪与指纹识别，也能访问被封锁的网站。
   en: A Firefox-based browser that relays your traffic through volunteer-run nodes with three layers of encryption, hiding your location and identity. Blocks tracking and fingerprinting by default, and reaches censored sites.
+  ar: "متصفح مبني على Firefox يمرّر اتصالك عبر عقد يديرها متطوعون بثلاث طبقات من التشفير، مخفيًا موقعك وهويتك. يحظر التتبع وبصمة المتصفح افتراضيًا، ويتيح الوصول إلى المواقع المحجوبة."
 review:
   zh: |
     Tor Browser 是对抗监控和审查的最后一道防线。你的流量会经过至少三个随机中继节点，每一跳都被加密，没有任何单点能同时知道你是谁、你在看什么。它由非营利的 Tor Project 维护，完全开源。

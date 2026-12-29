@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 每一次 AI 改动都是一个 Git commit，随时能退回去
   en: Every AI edit lands as a Git commit you can walk back
+  ar: "كل تعديل يجريه AI يُحفَظ كإيداع Git يمكنك التراجع عنه"
 description:
   zh: 命令行里的 AI 结对编程工具，改完代码自动生成一次 Git commit，消息里写清楚改了什么。用仓库地图让模型理解整个项目结构而不只是当前文件，模型自己接，支持 Claude、GPT、Gemini 以及 Ollama 上的本地模型。
   en: An AI pair-programming tool for the command line that commits each change to Git automatically with a message describing what it did. A repository map gives the model the shape of the whole project rather than just the open file, and you attach the model yourself — Claude, GPT, Gemini or a local model through Ollama.
+  ar: "أداة برمجة ثنائية بالذكاء الاصطناعي عبر سطر الأوامر تُودِع كل تغيير في Git تلقائيًا مع رسالة تصف ما فعلته. تمنح خريطة المستودع النموذجَ صورةً كاملة للمشروع بدلًا من الملف المفتوح وحده، وتختار النموذج بنفسك — سواء Claude أو GPT أو Gemini أو نموذج محلي عبر Ollama."
 review:
   zh: |
     Apache-2.0 协议，4.9 万颗星。

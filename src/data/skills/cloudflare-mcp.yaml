@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 用自然语言操作 Cloudflare 账户与服务
   en: Operate your Cloudflare account and services in natural language
+  ar: "أدر حسابك وخدماتك على Cloudflare باللغة الطبيعية"
 description:
   zh: Cloudflare 官方开源的一组 MCP 服务器，覆盖可观测性、Workers、DNS、Radar、日志等多种服务，让模型通过 OAuth 授权管理你的 Cloudflare 账户。通过 mcp-remote 连接，需 Cloudflare 账户。
   en: Cloudflare's official open-source collection of MCP servers spanning observability, Workers, DNS, Radar, logs and more, letting the model manage your Cloudflare account via OAuth. Connect through mcp-remote; a Cloudflare account is required.
+  ar: "مجموعة خوادم MCP الرسمية مفتوحة المصدر من Cloudflare التي تغطي المراقبة وWorkers وDNS وRadar والسجلات وغيرها، لتتيح للنموذج إدارة حسابك في Cloudflare عبر OAuth. يتم الاتصال عبر mcp-remote، ويتطلب وجود حساب Cloudflare."
 review:
   zh: |
     Cloudflare MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Cloudflare 官方开源的一组 MCP 服务器，覆盖可观测性、Workers、DNS、Radar、日志等多种服务，让模型通过 OAuth 授权管理你的 Cloudflare 账户。通过 mcp-remote 连接，需 Cloudflare 账户。

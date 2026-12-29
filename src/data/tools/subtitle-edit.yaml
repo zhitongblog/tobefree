@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 做字幕、对时间轴、转格式，一个软件全包
   en: Create subtitles, fix timing, convert formats — all in one place
+  ar: "إنشاء الترجمات، وضبط التوقيت، وتحويل الصيغ — كل ذلك في مكان واحد"
 description:
   zh: 功能最全的开源字幕编辑器。支持两百多种字幕格式互转，波形和频谱视图对时间轴，批量调整时间偏移、修正常见错误、检查行长和阅读速度。可以调用本地 Whisper 模型直接把语音转成字幕。
   en: The most complete open-source subtitle editor. It converts between over two hundred subtitle formats, syncs timing against waveform and spectrogram views, and batch-adjusts offsets, fixes common errors and checks line length and reading speed. It can also call a local Whisper model to transcribe speech straight into subtitles.
+  ar: "أشمل محرّر ترجمات مفتوح المصدر. يحوّل بين أكثر من مئتي صيغة ترجمة، ويزامن التوقيت عبر عرض الموجة الصوتية والمخطط الطيفي، ويعدّل الفوارق الزمنية بالجملة، ويصلح الأخطاء الشائعة، ويتحقق من طول الأسطر وسرعة القراءة. كما يمكنه استدعاء نموذج Whisper محليًا لتفريغ الكلام مباشرةً إلى ترجمات."
 review:
   zh: |
     字幕这件事的痛点很分散：下载的字幕和视频差了两秒、

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 专业级 GIS，替掉一年几万块的商业授权
   en: Professional GIS that replaces a licence costing thousands a year
+  ar: "نظام GIS احترافي يغنيك عن ترخيص يكلّف الآلاف سنويًا"
 description:
   zh: 功能完整的开源地理信息系统。加载矢量和栅格数据、做空间分析、处理遥感影像、出版级地图排版，支持数百种数据格式和上千个插件。商用同样免费，没有授权费和加密狗。
   en: A complete open-source geographic information system. Load vector and raster data, run spatial analysis, process remote-sensing imagery and lay out publication-quality maps, with support for hundreds of formats and over a thousand plugins. Free for commercial use too — no licence fees, no dongles.
+  ar: "نظام معلومات جغرافية متكامل مفتوح المصدر. يتيح تحميل البيانات المتجهة والنقطية وإجراء التحليل المكاني ومعالجة صور الاستشعار عن بُعد وتصميم خرائط بجودة النشر، مع دعم مئات الصيغ وأكثر من ألف إضافة. مجاني أيضًا للاستخدام التجاري — بلا رسوم ترخيص ولا مفاتيح حماية."
 review:
   zh: |
     GIS 领域长期被 ArcGIS 统治，一套商业授权一年几万块，学生和小机构基本用不起。

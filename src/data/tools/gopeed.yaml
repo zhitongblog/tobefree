@@ -35,9 +35,11 @@ badges:
 tagline:
   zh: 用 Go + Flutter 编写的全平台开源高速下载器，支持 HTTP、BT 磁力与自定义解析扩展
   en: High-speed open-source download manager supporting HTTP, BitTorrent and Magnet across all platforms
+  ar: "مدير تنزيلات مفتوح المصدر عالي السرعة يدعم HTTP وBitTorrent وMagnet على جميع المنصات"
 description:
   zh: GPL-3.0 开源的全平台下载器（Go 后端 + Flutter 界面，覆盖电脑、手机与 Docker Web 端）。不依赖外部 aria2 进程，原生支持多线程 HTTP 与 BitTorrent / 磁力链接下载，并独创 JavaScript 插件机制，可通过社区扩展直接解析网盘或音视频流媒体地址。
   en: Written in Go and Flutter under GPL-3.0, Gopeed runs natively on desktop, mobile and Docker, handling HTTP multi-threading, BitTorrent/Magnet links and custom JavaScript extractor extensions.
+  ar: "مكتوب بلغة Go وFlutter تحت رخصة GPL-3.0، ويعمل Gopeed أصليًا على سطح المكتب والجوال وDocker، مع دعم التنزيل متعدد الخيوط عبر HTTP، وروابط BitTorrent/Magnet، وإضافات استخراج مخصصة بـ JavaScript."
 review:
   zh: |
     Gopeed 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的全平台下载器（Go 后端 + Flutter 界面，覆盖电脑、手机与 Docker Web 端）。不依赖外部 aria2 进程，原生支持多线程 HTTP 与 BitTorrent / 磁力链接下载，并独创 JavaScript 插件机制，可通过社区扩展直接解析网盘或音视频流媒体地址。

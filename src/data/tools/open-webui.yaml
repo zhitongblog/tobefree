@@ -16,9 +16,11 @@ badges: [self-hostable, offline, cross-platform, no-ads]
 tagline:
   zh: 自建的大模型网页界面，通常接在 Ollama 前面
   en: A self-hosted web interface for local LLMs, usually placed in front of Ollama
+  ar: "واجهة ويب مستضافة ذاتيًا لنماذج LLM المحلية، توضع عادةً أمام Ollama"
 description:
   zh: 自建的大模型网页前端，本身不跑模型，需要连到 Ollama 或其他 API。解决的是「在浏览器里用、多人共用、要账号和历史记录」这类问题，通常用 Docker 部署。授权不是标准开源协议：BSD-3 基础上加了品牌保护条款，滚动 30 天内终端用户超过 50 人的部署不得修改 Open WebUI 品牌标识。
   en: "A self-hosted web front end for local LLMs. It does not run models itself — you point it at Ollama or another API. It solves browser access, multi-user sharing, accounts and chat history, and is usually deployed with Docker. Not a standard open-source licence: BSD-3 plus a branding clause that forbids altering Open WebUI branding for deployments exceeding 50 end users in any rolling 30-day window."
+  ar: "واجهة ويب مستضافة ذاتيًا لنماذج LLM المحلية. لا تشغّل النماذج بنفسها، بل تربطها بـ Ollama أو واجهة API أخرى. تحل مشكلة الوصول عبر المتصفح ومشاركة الحسابات مع عدة مستخدمين وسجل الدردشة، وتُنشر عادةً عبر Docker. ليست برخصة مصدر مفتوح قياسية: فهي BSD-3 مع بند للعلامة التجارية يمنع تعديل هوية Open WebUI في عمليات النشر التي تتجاوز 50 مستخدمًا نهائيًا خلال أي فترة متدحرجة مدتها 30 يومًا."
 review:
   zh: |
     Open WebUI 是把本地模型变成「浏览器里能用、还能分享给别人」的那一层。它自己不跑模型，

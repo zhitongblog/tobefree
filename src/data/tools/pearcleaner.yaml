@@ -27,9 +27,11 @@ badges:
 tagline:
   zh: 开源免费的 Mac 应用彻底卸载与孤立残留文件清理工具
   en: Open-source macOS app cleaner and leftover file remover written in native Swift
+  ar: "منظّف تطبيقات macOS مفتوح المصدر ومزيل الملفات المتبقية مكتوب بلغة Swift الأصلية"
 description:
   zh: 用原生 SwiftUI 编写的开源 macOS 软件卸载工具。在 Mac 上把应用拖进废纸篓往往会在 Library 里留下一堆缓存与配置垃圾，Pearcleaner 能一键扫描并勾选关联残留文件、清理已卸载应用的孤儿文件，还支持为通用二进制（Universal）应用瘦身。
   en: A native SwiftUI open-source app uninstaller for macOS. Tracks down scattered Library caches, preferences and orphaned files left behind by deleted apps, and can strip unused architectures from Universal binaries to save disk space.
+  ar: "أداة إلغاء تثبيت تطبيقات مفتوحة المصدر لنظام macOS مبنية بـ SwiftUI الأصلي. تتعقب ذاكرات التخزين المؤقت وملفات التفضيلات والملفات اليتيمة المتناثرة في مجلد Library بعد حذف التطبيقات، كما يمكنها إزالة المعماريات غير المستخدمة من الملفات الثنائية Universal لتوفير مساحة القرص."
 review:
   zh: |
     Pearcleaner 是 开源工具 领域中一款值得长期留存的代表作。用原生 SwiftUI 编写的开源 macOS 软件卸载工具。在 Mac 上把应用拖进废纸篓往往会在 Library 里留下一堆缓存与配置垃圾，Pearcleaner 能一键扫描并勾选关联残留文件、清理已卸载应用的孤儿文件，还支持为通用二进制（Universal）应用瘦身。

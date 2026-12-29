@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 断网了也能聊，蓝牙和 Wi-Fi 直连，联网时走 Tor
   en: Keeps talking when the internet is down — Bluetooth and Wi-Fi direct, Tor when online
+  ar: "يبقى متصلًا عند انقطاع الإنترنت — عبر Bluetooth وWi-Fi مباشرةً، وعبر Tor عند الاتصال"
 description:
   zh: 面向记者和社会活动人士设计的加密通讯工具，没有中心服务器，消息在设备之间直接同步。联网时所有流量走 Tor，断网时可以通过蓝牙、Wi-Fi 或存储卡传递消息。注册不要手机号和邮箱，账号只存在本机。
   en: An encrypted messenger built for journalists and activists, with no central server — messages sync directly between devices. Online, all traffic goes over Tor; offline, messages move over Bluetooth, Wi-Fi or memory cards. No phone number or email to sign up, and the account exists only on your device.
+  ar: "تطبيق مراسلة مشفّر صُمّم للصحفيين والناشطين دون خادم مركزي — تتزامن الرسائل مباشرةً بين الأجهزة. عند الاتصال يمرّ كل مرور الشبكة عبر Tor؛ وعند الانقطاع تنتقل الرسائل عبر Bluetooth أو Wi-Fi أو بطاقات الذاكرة. لا يحتاج إلى رقم هاتف أو بريد إلكتروني للتسجيل، ولا يوجد الحساب إلا على جهازك."
 review:
   zh: |
     GPL-3.0 协议（桌面版为 AGPL-3.0），代码托管在项目自己的 GitLab 上，

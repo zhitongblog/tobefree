@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 没有中心服务器的聊天和视频通话，账号就是本机上的一对密钥
   en: Chat and video calls with no central server — your account is a key pair on your device
+  ar: "دردشة ومكالمات فيديو دون خادم مركزي — حسابك هو زوج مفاتيح على جهازك"
 description:
   zh: GNU 项目下的点对点通讯软件，文字、语音、视频通话和多人会议都在设备之间直连完成，不经过中心服务器转存。注册不要手机号也不要邮箱，账号是在本机生成的密钥，用户名可选。
   en: A peer-to-peer communication app from the GNU project. Text, voice and video calls and group conferences run directly between devices rather than being stored on a central server. Sign-up needs no phone number or email; the account is a key generated on your device, and a username is optional.
+  ar: "تطبيق تواصل ند-لند من مشروع GNU. تجري المكالمات النصية والصوتية والمرئية والمؤتمرات الجماعية مباشرة بين الأجهزة دون تخزينها على خادم مركزي. لا يتطلب التسجيل رقم هاتف أو بريدًا إلكترونيًا؛ الحساب مفتاح يُولَّد على جهازك، واسم المستخدم اختياري."
 review:
   zh: |
     GPL-3.0 协议，GNU 官方软件包，由加拿大公司 Savoir-faire Linux 主导开发。

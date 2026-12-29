@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 不用学会计，打开就能记家庭账
   en: Household bookkeeping with no accounting to learn first
+  ar: "محاسبة منزلية دون الحاجة لتعلم المحاسبة مسبقًا"
 description:
   zh: 面向家庭和个人的轻量记账软件，不需要理解复式记账。录入收支、分类、设预算，自动生成饼图、柱状图和趋势曲线。支持导入 CSV、OFX、QIF 格式的银行对账单，可以自动识别重复交易。
   en: Lightweight household bookkeeping that assumes no accounting knowledge. Record income and expenses, categorize, set budgets, and get pie charts, bar charts and trend lines automatically. It imports CSV, OFX and QIF bank statements and detects duplicate transactions.
+  ar: "برنامج خفيف للمحاسبة المنزلية لا يفترض أي معرفة محاسبية. سجّل الدخل والمصروفات، وصنّفها، وضع ميزانيات، واحصل تلقائيًا على رسوم دائرية وشريطية وخطوط اتجاه. يستورد كشوفات البنك بصيغ CSV وOFX وQIF ويكتشف المعاملات المكررة."
 review:
   zh: |
     这个分类里，GnuCash 要你学复式记账，Beancount 要你会命令行，

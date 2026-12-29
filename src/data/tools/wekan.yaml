@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: Trello 的自建版，卡片和数据都在自己手里
   en: Trello you host yourself, with the cards and data in your hands
+  ar: "بديل Trello تستضيفه بنفسك، لتبقى البطاقات والبيانات تحت سيطرتك"
 description:
   zh: 开源的看板协作工具。用列表和卡片组织工作，拖拽改变状态，支持清单、截止日期、标签、成员指派、附件、评论和活动记录。可以从 Trello 直接导入现有看板。
   en: An open-source kanban collaboration tool. Organize work as lists and cards, drag to change status, with checklists, due dates, labels, member assignment, attachments, comments and activity history. Existing boards import directly from Trello.
+  ar: "أداة تعاون مفتوحة المصدر بأسلوب كانبان. نظّم عملك في قوائم وبطاقات واسحبها لتغيير حالتها، مع قوائم تحقق وتواريخ استحقاق وتسميات وتعيين أعضاء ومرفقات وتعليقات وسجل نشاط. كما يمكنك استيراد اللوحات القائمة مباشرة من Trello."
 review:
   zh: |
     看板这套方法本身很简单——三列（待办、进行中、完成），

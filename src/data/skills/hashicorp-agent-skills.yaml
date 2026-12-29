@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: HashiCorp 官方开源的 Terraform 与基础设施即代码（IaC）Agent 技能与插件集
   en: Official MPL-2.0 Agent Skills and Claude Code plugins from HashiCorp for Terraform and infrastructure workflows
+  ar: "مهارات Agent Skills وإضافات Claude Code الرسمية من HashiCorp بترخيص MPL-2.0 لـ Terraform وسير عمل البنية التحتية"
 description:
   zh: 由 HashiCorp 官方团队维护的开源 Agent Skills 与 Claude Code 插件仓库，覆盖 Terraform 模块编写、风格规范、状态重构、Provider 开发与测试验证，帮助 AI 编程助手产出更安全、符合最新 HCL 规范的基础设施代码。
   en: Official open-source Agent Skills and Claude Code plugins maintained by HashiCorp covering Terraform module authoring, style conventions, state refactoring, provider development, and testing workflows.
+  ar: "مهارات Agent Skills وإضافات Claude Code رسمية ومفتوحة المصدر ترعاها HashiCorp، وتغطي إنشاء وحدات Terraform وقواعد التنسيق وإعادة هيكلة الحالة وتطوير الموفّرين وسير عمل الاختبار."
 review:
   zh: |-
     MPL-2.0 协议开源，对写 Terraform / OpenTofu 基础设施代码的运维和后端工程师非常实用。

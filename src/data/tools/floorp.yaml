@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 想怎么改就怎么改的 Firefox 分支
   en: A Firefox fork you can rearrange however you want
+  ar: "تفرّع من Firefox يمكنك إعادة ترتيب واجهته كما تشاء"
 description:
   zh: 基于 Firefox 的开源浏览器，主打界面自定义。标签栏可以放顶部、底部或侧边纵向，支持多行标签、分屏浏览、侧边栏面板和工作区。默认关闭遥测和赞助内容，可以直接用 Firefox 扩展。
   en: An open-source Firefox-based browser focused on interface customization. The tab bar can sit at the top, bottom or vertically at the side, with multi-row tabs, split view, sidebar panels and workspaces. Telemetry and sponsored content are off by default, and Firefox extensions work directly.
+  ar: "متصفح مفتوح المصدر مبني على Firefox يركز على تخصيص الواجهة. يمكن وضع شريط التبويبات في الأعلى أو الأسفل أو عمودياً على الجانب، مع تبويبات متعددة الصفوف وعرض منقسم ولوحات جانبية ومساحات عمل. التتبع والمحتوى المموّل معطّلان افتراضياً، وتعمل إضافات Firefox مباشرة."
 review:
   zh: |
     Firefox 的可定制性这些年一直在退化——很多老用户熟悉的界面调整选项被移除了，

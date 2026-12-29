@@ -10,20 +10,31 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [监控, grafana, prometheus, 运维, 官方]
-clients: [Claude, Claude Code, Cursor, Any MCP client]
-badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
+tags:
+  - 监控
+  - grafana
+  - prometheus
+  - 运维
+  - 官方
+clients:
+  - Claude
+  - Claude Code
+  - Cursor
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - self-hostable
 tagline:
   zh: Grafana 官方 MCP，让 AI 查看板、查指标和日志
   en: Grafana's official MCP for dashboards, metrics and logs
+  ar: خادم MCP الرسمي من Grafana للوحات المعلومات والمقاييس والسجلات
 description:
-  zh: >-
-    Grafana 官方开源（Apache-2.0）的 MCP 服务器，让 Agent 搜索看板、跑 Prometheus / Loki 查询、查看告警和事故。配合自建的 Grafana
-    使用，排查线上问题时能少切很多窗口。
-  en: >-
-    Grafana's official open-source (Apache-2.0) MCP server. Agents can search dashboards, run
-    Prometheus and Loki queries, and inspect alerts and incidents — works with a self-hosted Grafana
-    and saves a lot of tab-switching during incident triage.
+  zh: Grafana 官方开源（Apache-2.0）的 MCP 服务器，让 Agent 搜索看板、跑 Prometheus / Loki 查询、查看告警和事故。配合自建的 Grafana 使用，排查线上问题时能少切很多窗口。
+  en: Grafana's official open-source (Apache-2.0) MCP server. Agents can search dashboards, run Prometheus and Loki queries, and inspect alerts and incidents — works with a self-hosted Grafana and saves a lot of tab-switching during incident triage.
+  ar: خادم MCP الرسمي ومفتوح المصدر (Apache-2.0) من Grafana. يتيح للوكلاء البحث في لوحات المعلومات وتشغيل استعلامات Prometheus وLoki وفحص التنبيهات والحوادث، ويعمل مع نسخ Grafana المستضافة ذاتياً ليقلل من التنقل بين علامات التبويب أثناء فرز الحوادث.
 review:
   zh: |
     Grafana MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Grafana 官方开源（Apache-2.0）的 MCP 服务器，让 Agent 搜索看板、跑 Prometheus / Loki 查询、查看告警和事故。配合自建的 Grafana 使用，排查线上问题时能少切很多窗口。

@@ -10,20 +10,29 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [azure, devops, 工作项, 流水线, 官方]
-clients: [Claude Code, Cursor, VS Code, Any MCP client]
-badges: [open-source, no-ads, no-tracking]
+tags:
+  - azure
+  - devops
+  - 工作项
+  - 流水线
+  - 官方
+clients:
+  - Claude Code
+  - Cursor
+  - VS Code
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
 tagline:
   zh: 微软官方 MCP，让 AI 管工作项、PR 和流水线
   en: Microsoft's official MCP for work items, PRs and pipelines
+  ar: خادم MCP الرسمي من Microsoft لعناصر العمل وطلبات السحب وخطوط الأنابيب
 description:
-  zh: >-
-    微软官方开源（MIT）的 Azure DevOps MCP 服务器，让 Agent 查询和更新工作项、审阅 PR、查看构建与发布流水线、检索 Wiki。需要已有的 Azure DevOps
-    组织（小团队可免费使用）。
-  en: >-
-    Microsoft's official open-source (MIT) Azure DevOps MCP server. Agents can query and update work
-    items, review PRs, inspect build and release pipelines and search wikis. Requires an existing
-    Azure DevOps organization (free for small teams).
+  zh: 微软官方开源（MIT）的 Azure DevOps MCP 服务器，让 Agent 查询和更新工作项、审阅 PR、查看构建与发布流水线、检索 Wiki。需要已有的 Azure DevOps 组织（小团队可免费使用）。
+  en: Microsoft's official open-source (MIT) Azure DevOps MCP server. Agents can query and update work items, review PRs, inspect build and release pipelines and search wikis. Requires an existing Azure DevOps organization (free for small teams).
+  ar: خادم MCP الرسمي مفتوح المصدر (MIT) لـ Azure DevOps من Microsoft. يستطيع الوكلاء الاستعلام عن عناصر العمل وتحديثها، ومراجعة طلبات السحب (PRs)، وفحص خطوط البناء والإطلاق، والبحث في صفحات الويكي. يتطلب مؤسسة Azure DevOps قائمة (مجانية للفرق الصغيرة).
 review:
   zh: |
     Azure DevOps MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。微软官方开源（MIT）的 Azure DevOps MCP 服务器，让 Agent 查询和更新工作项、审阅 PR、查看构建与发布流水线、检索 Wiki。需要已有的 Azure DevOps 组织（小团队可免费使用）。

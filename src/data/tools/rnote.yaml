@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 用 Rust 编写的开源矢量手写笔记与 PDF 批注软件，专为数位板和触控笔设计
   en: An open-source vector-based drawing app for sketching, handwritten notes and PDF annotation
+  ar: "تطبيق رسم متجهي مفتوح المصدر للتخطيط والملاحظات المكتوبة بخط اليد والتعليق على ملفات PDF"
 description:
   zh: 用 Rust 与 GTK4 开发的跨平台开源矢量手写软件。支持压感触控笔、逼真的钢笔与刷子笔触、无限延展或固定页边距画布，可以直接导入老师发的 PDF 讲义在上面流畅手写推导公式，然后再导出为高清矢量 PDF。
   en: Written in Rust and GTK4, Rnote is a pressure-sensitive vector handwriting and sketching app built for stylus tablets, making it easy to annotate PDF lecture slides or sketch on infinite canvases offline.
+  ar: "مكتوب بلغة Rust وGTK4، يُعد Rnote تطبيقًا حساسًا للضغط للكتابة اليدوية والرسم المتجهي، مصمّمًا للأجهزة اللوحية المزوّدة بقلم، مما يسهّل التعليق على شرائح المحاضرات بصيغة PDF أو التخطيط على لوحات لا نهائية دون اتصال."
 review:
   zh: |
     Rnote 是 开源工具 领域中一款值得长期留存的代表作。用 Rust 与 GTK4 开发的跨平台开源矢量手写软件。支持压感触控笔、逼真的钢笔与刷子笔触、无限延展或固定页边距画布，可以直接导入老师发的 PDF 讲义在上面流畅手写推导公式，然后再导出为高清矢量 PDF。

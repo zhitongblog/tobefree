@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform]
 tagline:
   zh: 所有功能都免费的国际象棋网站，没有会员，也没有广告
   en: A chess site where every feature is free — no membership tier, no ads
+  ar: "موقع شطرنج فيه كل ميزة مجانية — دون فئة عضوية أو إعلانات"
 description:
   zh: 开源的国际象棋对弈平台，由法国的非营利协会运营，靠捐款维持。在线对弈、锦标赛、Stockfish 引擎分析、谜题、开局库、学习课程和对局研究全部免费，没有付费会员档位。网页之外有 iOS 和 Android 客户端，同样开源。
   en: An open-source chess platform run by a French non-profit association and funded by donations. Online play, tournaments, Stockfish analysis, puzzles, the opening explorer, lessons and studies are all free, with no paid membership tier. Alongside the website there are iOS and Android apps, also open source.
+  ar: "منصة شطرنج مفتوحة المصدر تديرها جمعية فرنسية غير ربحية وتُموَّل بالتبرعات. اللعب عبر الإنترنت والبطولات وتحليل Stockfish والألغاز ومستكشف الافتتاحيات والدروس والدراسات كلها مجانية دون أي عضوية مدفوعة. وإلى جانب الموقع تتوفر تطبيقات iOS وAndroid مفتوحة المصدر أيضًا."
 review:
   zh: |
     服务端 lila 是 AGPL-3.0，18,761 颗星；移动端 GPL-3.0，2,560 颗星。

@@ -10,18 +10,30 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [搜索, 隐私, searxng, 自建]
-clients: [Claude, Claude Code, Cursor, Any MCP client]
-badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
+tags:
+  - 搜索
+  - 隐私
+  - searxng
+  - 自建
+clients:
+  - Claude
+  - Claude Code
+  - Cursor
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - self-hostable
 tagline:
   zh: 接自建 SearXNG，给 AI 一个不要 API Key 的隐私搜索
   en: Private web search for AI via your own SearXNG, no API key
+  ar: بحث ويب خاص للذكاء الاصطناعي عبر SearXNG الخاص بك دون مفتاح API
 description:
   zh: 开源（MIT）的 MCP 服务器，把 SearXNG 元搜索引擎接给 AI。配合自建实例使用，不需要任何付费搜索 API Key，查询也不会按账号被追踪，还能把网页正文抓成 Markdown。
-  en: >-
-    An open-source (MIT) MCP server that plugs the SearXNG metasearch engine into your AI. Pair it
-    with a self-hosted instance and you need no paid search API key and get no per-account tracking;
-    it can also fetch pages as Markdown.
+  en: An open-source (MIT) MCP server that plugs the SearXNG metasearch engine into your AI. Pair it with a self-hosted instance and you need no paid search API key and get no per-account tracking; it can also fetch pages as Markdown.
+  ar: خادم MCP مفتوح المصدر (MIT) يربط محرك البحث الشامل SearXNG بذكائك الاصطناعي. اقرنه بنسخة مستضافة ذاتياً لتستغني عن مفاتيح البحث المدفوعة وتتجنب تتبّع الحسابات؛ كما يمكنه جلب الصفحات بصيغة Markdown.
 review:
   zh: |
     SearXNG MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。开源（MIT）的 MCP 服务器，把 SearXNG 元搜索引擎接给 AI。配合自建实例使用，不需要任何付费搜索 API Key，查询也不会按账号被追踪，还能把网页正文抓成 Markdown。

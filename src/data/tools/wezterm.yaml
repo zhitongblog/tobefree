@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "Lua 配置的跨平台终端，多路复用做得最完整"
   en: "A cross-platform terminal configured in Lua, with the most complete multiplexing"
+  ar: "طرفية متعددة المنصات تُضبط بلغة Lua، مع أشمل إمكانيات تعدد الجلسات"
 description:
   zh: "MIT 开源的跨平台终端，28,408 颗星，用 Rust 写。配置用 Lua，灵活度很高；内置多路复用，不装 tmux 也能做会话分离和远程复用。注意它的协议文件名是 LICENSE.md，GitHub 有时识别不出来，实际是标准 MIT。"
   en: "An MIT-licensed cross-platform terminal with 28,408 stars, written in Rust. Configuration is Lua, which makes it highly flexible, and multiplexing is built in so you get session detach and remote multiplexing without tmux. Note its licence file is named LICENSE.md, which GitHub sometimes fails to classify — it is standard MIT."
+  ar: "طرفية متعددة المنصات برخصة MIT مع 28,408 نجمة، مكتوبة بلغة Rust. تعتمد على Lua في الإعدادات مما يمنحها مرونة عالية، وتضم تعدد جلسات مدمجًا يتيح فصل الجلسات وإدارتها عن بُعد دون الحاجة إلى tmux. تجدر الإشارة إلى أن ملف الترخيص مسمى LICENSE.md، لذا قد يفشل GitHub أحيانًا في تصنيفه، لكنه ترخيص MIT قياسي."
 review:
   zh: |
     WezTerm 的强项是多路复用：会话分离、远程复用这些不用另装 tmux，终端自己就做了。

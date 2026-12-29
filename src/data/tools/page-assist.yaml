@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 把本地 Ollama 模型装进浏览器侧边栏，随时与当前网页对话
   en: An open-source browser sidebar and Web UI for your local Ollama and LM Studio models
+  ar: "شريط جانبي وواجهة ويب مفتوحة المصدر لمتصفحك لتشغيل نماذج Ollama وLM Studio محليًا"
 description:
   zh: MIT 开源的浏览器扩展，为本地运行的 Ollama、LM Studio 或兼容 API 提供清爽的侧边栏与全屏聊天界面。看长文、读文档时按快捷键呼出侧边栏，直接用本机显卡总结网页或联网搜索，浏览记录与正文完全不经过第三方服务器。
   en: An MIT-licensed browser extension that brings a clean sidebar and full-page Web UI to your local Ollama or LM Studio models. Chat with the current webpage, summarize articles or run local RAG without sending your browsing data to third-party servers.
+  ar: "إضافة متصفح بترخيص MIT توفّر شريطًا جانبيًا أنيقًا وواجهة ويب بصفحة كاملة لنماذج Ollama أو LM Studio المحلية. تحادث مع صفحة الويب الحالية، ولخّص المقالات، أو شغّل RAG محليًا دون إرسال بيانات تصفحك إلى خوادم خارجية."
 review:
   zh: |
     Page Assist 是 开源工具 领域中一款值得长期留存的代表作。MIT 开源的浏览器扩展，为本地运行的 Ollama、LM Studio 或兼容 API 提供清爽的侧边栏与全屏聊天界面。看长文、读文档时按快捷键呼出侧边栏，直接用本机显卡总结网页或联网搜索，浏览记录与正文完全不经过第三方服务器。

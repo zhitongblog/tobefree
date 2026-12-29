@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 一个界面，装下所有老主机模拟器
   en: One interface for every retro console emulator
+  ar: "واجهة واحدة لكل محاكيات الأجهزة الكلاسيكية"
 description:
   zh: 模拟器的统一前端。红白机、超任、世嘉、GBA、PS1、街机等各平台的模拟器以"核心"的形式装进同一个程序，共用一套界面、手柄配置、存档、即时回放和画面滤镜。覆盖 Windows、macOS、Linux、安卓、iOS 和各种掌机系统。
   en: A unified front end for emulators. Systems from the NES and SNES through Sega, Game Boy Advance, PlayStation and arcade boards load as "cores" inside one program, sharing a single interface, controller mapping, save system, rewind feature and video filters. It runs on Windows, macOS, Linux, Android, iOS and a long list of handheld systems.
+  ar: "واجهة موحّدة للمحاكيات. تُحمَّل الأنظمة من NES وSNES مرورًا بـ Sega وGame Boy Advance وPlayStation ولوحات الأركيد كـ \"نوى\" داخل برنامج واحد، تتشارك واجهة واحدة وتعيين أذرع التحكم ونظام الحفظ وميزة الإرجاع وفلاتر الفيديو. يعمل على Windows وmacOS وLinux وAndroid وiOS وقائمة طويلة من الأجهزة المحمولة."
 review:
   zh: |
     玩老游戏最烦的不是找模拟器，是**每个平台一个模拟器**：

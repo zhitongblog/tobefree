@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: Chromium 拆掉所有连接谷歌的部分
   en: Chromium with every connection back to Google removed
+  ar: "Chromium بعد إزالة كل اتصال يعود إلى Google"
 description:
   zh: 把 Chromium 里所有与 Google 服务通信的代码移除后的版本。没有账号同步、没有安全浏览上报、没有崩溃报告、没有后台更新检查、没有预连接和预取。功能上就是 Chromium 本身，只是不再和 Google 说话。
   en: A build of Chromium with every piece of code that communicates with Google services removed — no account sync, no Safe Browsing reporting, no crash reports, no background update checks, no preconnection or prefetching. Functionally it is Chromium, simply no longer talking to Google.
+  ar: "نسخة مبنية من Chromium أُزيلت منها كل قطعة شيفرة تتواصل مع خدمات Google — بلا مزامنة حساب، ولا تقارير Safe Browsing، ولا تقارير أعطال، ولا فحص تحديثات في الخلفية، ولا اتصالات مسبقة أو جلب مسبق. من حيث الوظيفة هو Chromium، لكنه ببساطة لم يعد يتحدث مع Google."
 review:
   zh: |
     Chrome 的问题不在内核——Chromium 内核是开源的，性能和兼容性都很好。

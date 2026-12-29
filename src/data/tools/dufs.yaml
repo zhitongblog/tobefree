@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 一行命令把任意本地文件夹变成支持上传、搜索、打包下载与 WebDAV 挂载的极速文件服务器
   en: A distinctive single-binary file server in Rust supporting static serving, uploads, search and WebDAV
+  ar: "خادم ملفات مميز في ملف تنفيذي واحد بلغة Rust يدعم العرض الثابت والرفع والبحث وWebDAV"
 description:
   zh: 用 Rust 编写的单文件 HTTP / WebDAV 文件共享工具。以前临时给局域网同事传文件经常用 `python -m http.server`，但它既不能上传也不能搜索；而执行一句 `dufs -A` 就能秒开一个支持拖拽上传、文件夹打包成 zip 下载、断点续传、权限控制还能直接当 WebDAV 网盘挂载的服务。
   en: A single-binary Rust file server that upgrades `python -m http.server` with drag-and-drop uploads, folder-as-zip downloads, resumable transfers, access control and full WebDAV mounting.
+  ar: "خادم ملفات في ملف تنفيذي واحد بلغة Rust يرتقي بفكرة `python -m http.server` عبر الرفع بالسحب والإفلات، وتنزيل المجلدات كملفات zip، والنقل القابل للاستئناف، والتحكم في الوصول، وربط WebDAV الكامل."
 review:
   zh: |
     Dufs 是 开源工具 领域中一款值得长期留存的代表作。用 Rust 编写的单文件 HTTP / WebDAV 文件共享工具。以前临时给局域网同事传文件经常用 `python -m http.server`，但它既不能上传也不能搜索；而执行一句 `dufs -A` 就能秒开一个支持拖拽上传、文件夹打包成 zip 下载、断点续传、权限控制还能直接当 WebDAV 网盘挂载的服务。

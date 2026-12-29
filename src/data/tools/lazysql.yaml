@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Go 编写的跨平台终端数据库管理 TUI，全键盘 Vim 键位操作多种 SQL 数据库
   en: Cross-platform terminal TUI database management tool written in Go with Vim-style navigation
+  ar: "أداة إدارة قواعد بيانات طرفية TUI متعددة المنصات مكتوبة بـ Go مع تنقل بأسلوب Vim"
 description:
   zh: 受 lazygit 启发打造的终端数据库客户端，支持 PostgreSQL、MySQL、SQLite 与 MSSQL。无需离开终端即可多标签浏览表数据、修改字段、过滤排序与执行自定义 SQL。
   en: Inspired by lazygit, Lazysql provides a fast keyboard-driven TUI for browsing tables, editing cells, inspecting schemas, and running SQL queries across PostgreSQL, MySQL, SQLite, and SQL Server.
+  ar: "مستوحى من lazygit، يوفر Lazysql واجهة TUI سريعة تعمل بلوحة المفاتيح لتصفح الجداول، وتحرير الخلايا، وفحص المخططات، وتشغيل استعلامات SQL عبر PostgreSQL وMySQL وSQLite وSQL Server."
 review:
   zh: |
     在远程 SSH 服务器上查库，或者不想为了改一行数据去启动几百 MB 的图形化数据库客户端时，Lazysql 是最顺手的终端方案。熟悉的 Vim 快捷键配合分栏视图，查表、改值、看索引一气呵成。

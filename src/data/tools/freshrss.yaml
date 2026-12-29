@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自己决定看什么，没有算法推荐
   en: You decide what you read — no algorithm involved
+  ar: "أنت تقرر ما تقرأ — دون أي خوارزمية تتدخل"
 description:
   zh: 自建的 RSS 订阅阅读器。把博客、新闻站、播客、社交账号的更新聚合到一处，按时间顺序呈现，没有推荐算法、没有信息流广告、没有"猜你喜欢"。兼容 Google Reader API，主流 RSS 手机 App 都能直接连。
   en: A self-hosted RSS reader. It aggregates updates from blogs, news sites, podcasts and social accounts into one chronological place, with no recommendation algorithm, no feed ads and no "suggested for you". It implements the Google Reader API, so mainstream mobile RSS apps connect directly.
+  ar: "قارئ RSS مستضاف ذاتياً. يجمع تحديثات المدونات والمواقع الإخبارية والبودكاست والحسابات الاجتماعية في مكان واحد بترتيب زمني، دون خوارزمية توصية أو إعلانات في الخلاصة أو اقتراحات مفروضة. ويدعم واجهة Google Reader API، فتتصل به تطبيقات RSS الشهيرة على الهاتف مباشرة."
 review:
   zh: |
     信息流应用的问题不是内容不够，是**你不再决定看什么**。

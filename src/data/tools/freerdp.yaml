@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Remmina 与 Guacamole 背后的开源 RDP 远程桌面协议实现本尊
   en: The flagship Apache-2.0 open-source implementation of the Remote Desktop Protocol (RDP)
+  ar: "التنفيذ المفتوح المصدر الرائد برخصة Apache-2.0 لبروتوكول سطح المكتب البعيد (RDP)"
 description:
   zh: Apache-2.0 开源的远程桌面协议（RDP）标准实现。Linux 与 macOS 上几乎所有好用的远程桌面客户端底层都调用了 FreeRDP，直接使用其命令行客户端 `xfreerdp` / `wlfreerdp` 可以解锁极其丝滑的动态分辨率自适应、多显示器透传、USB 重定向与无缝应用模式（RemoteApp）。
   en: An Apache-2.0 implementation of Microsoft’s RDP protocol supporting dynamic resolution resizing, multi-monitor spanning, audio/USB redirection and seamless RemoteApp windows.
+  ar: "تنفيذ برخصة Apache-2.0 لبروتوكول RDP من Microsoft، يدعم تغيير الدقة ديناميكياً وتمديد الشاشات المتعددة وتمرير الصوت وأجهزة USB ونوافذ RemoteApp السلسة."
 review:
   zh: |
     FreeRDP 是 开源工具 领域中一款值得长期留存的代表作。Apache-2.0 开源的远程桌面协议（RDP）标准实现。Linux 与 macOS 上几乎所有好用的远程桌面客户端底层都调用了 FreeRDP，直接使用其命令行客户端 `xfreerdp` / `wlfreerdp` 可以解锁极其丝滑的动态分辨率自适应、多显示器透传、USB 重定向与无缝应用模式（RemoteApp）。

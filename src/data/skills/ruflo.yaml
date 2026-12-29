@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 把 Claude Code 变成会自我进化的多智能体蜂群
   en: Turn Claude Code into a self-evolving multi-agent swarm
+  ar: "حوّل Claude Code إلى سرب وكلاء متعدد ذاتي التطور"
 description:
   zh: 领先的智能体元框架：一条 npx ruflo init 就给 Claude Code 装上"神经系统" —— 314 个 MCP 工具、60+ 种智能体、蜂群协调、自学习记忆、跨机联邦。MIT 开源，4 万+ star。
   en: The leading agent meta-harness — one `npx ruflo init` gives Claude Code a nervous system — 314 MCP tools, 60+ agent types, swarm coordination, self-learning memory and cross-machine federation. MIT-licensed, 40k+ stars.
+  ar: "أبرز إطار توجيه فائق للوكلاء: أمر واحد `npx ruflo init` يمنح Claude Code جهازاً عصبياً يضم 314 أداة MCP وأكثر من 60 نوعاً من الوكلاء وتنسيق الأسراب وذاكرة ذاتية التعلم وتوحيداً عبر الأجهزة. مرخّص بموجب MIT ويتجاوز 40 ألف نجمة."
 review:
   zh: |
     如果说单个 MCP 服务器是给 AI 加一件工具，Ruflo 则是给 AI 加一整套"组织架构"。它让智能体自组织成蜂群、

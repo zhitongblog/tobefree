@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 开源的方块沙盒，不要账号也不用买
   en: An open-source voxel sandbox — no account, no purchase
+  ar: "عالم رمل فوكسل مفتوح المصدر — بلا حساب وبلا شراء"
 description:
   zh: 开源的方块沙盒游戏引擎，原名 Minetest。可以挖掘建造、多人联机，也可以当成引擎用 Lua 写自己的游戏。有几千个社区制作的游戏模式和模组，服务器可以自己架，全程不需要账号也不需要付费。
   en: An open-source voxel sandbox game engine, formerly known as Minetest. Mine and build, play multiplayer, or treat it as an engine and write your own game in Lua. Thousands of community-made games and mods exist, servers are self-hostable, and nothing requires an account or a purchase.
+  ar: "محرك ألعاب رمل فوكسل مفتوح المصدر كان يُعرف سابقًا باسم Minetest. يمكنك التعدين والبناء واللعب الجماعي، أو التعامل معه كمحرك وكتابة لعبتك الخاصة بلغة Lua. تتوفر آلاف الألعاب والإضافات من صنع المجتمع، مع إمكانية الاستضافة الذاتية للخوادم ودون الحاجة إلى حساب أو شراء."
 review:
   zh: |
     《我的世界》很好，但它要买、要微软账号、

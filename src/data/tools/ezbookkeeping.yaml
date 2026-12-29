@@ -35,9 +35,11 @@ badges:
 tagline:
   zh: 连树莓派都能秒跑的超轻量自建记账应用，手机端界面跟原生记账 App 一样顺手
   en: Lightweight, self-hosted personal bookkeeping app with a polished mobile-first PWA and desktop UI
+  ar: "تطبيق خفيف وقابل للاستضافة الذاتية لإمساك الدفاتر الشخصية بواجهة PWA أنيقة للهاتف وسطح المكتب"
 description:
   zh: MIT 开源的轻量级自托管个人记账软件（Go 语言单文件 + SQLite）。很多开源财务系统只适合在电脑大屏上填报表，出门买杯咖啡根本没法随手记；ezBookkeeping 专门打磨了媲美商业记账 App 的手机端 PWA 界面，支持收支分类、多币种汇率、账单图片附件与 AI 票据识别。
   en: An MIT-licensed, single-binary Go bookkeeping server designed to feel like a native mobile finance app on your phone while keeping all ledger data and receipt photos on your own hardware.
+  ar: "خادم محاسبة شخصية برخصة MIT في ملف تنفيذي واحد بلغة Go، صُمّم ليمنحك تجربة تطبيق مالي أصلي على هاتفك مع إبقاء كل بيانات الدفتر وصور الإيصالات على أجهزتك الخاصة."
 review:
   zh: |
     ezBookkeeping 是 开源工具 领域中一款值得长期留存的代表作。MIT 开源的轻量级自托管个人记账软件（Go 语言单文件 + SQLite）。很多开源财务系统只适合在电脑大屏上填报表，出门买杯咖啡根本没法随手记；ezBookkeeping 专门打磨了媲美商业记账 App 的手机端 PWA 界面，支持收支分类、多币种汇率、账单图片附件与 AI 票据识别。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 用间隔重复算法，把知识刻进长期记忆的记忆卡片工具
   en: Spaced-repetition flashcards that lock knowledge into long-term memory
+  ar: "بطاقات تعليمية بالتكرار المتباعد لترسيخ المعلومات في الذاكرة طويلة المدى"
 description:
   zh: 基于间隔重复算法的记忆卡片软件，帮你把时间花在快忘的内容上。桌面版（Windows/macOS/Linux）、AnkiDroid 安卓版与 AnkiWeb 网页同步全部免费。
   en: Flashcard software built on spaced repetition, so you spend time on what you're about to forget. The desktop apps (Windows/macOS/Linux), AnkiDroid for Android, and AnkiWeb sync are all free.
+  ar: "برنامج بطاقات تعليمية يعتمد على التكرار المتباعد لتقضي وقتك في مراجعة ما توشك على نسيانه. تطبيقات سطح المكتب (Windows/macOS/Linux)، وتطبيق AnkiDroid لنظام Android، ومزامنة AnkiWeb جميعها مجانية."
 review:
   zh: |
     Anki 是 开源工具 领域中一款值得长期留存的代表作。基于间隔重复算法的记忆卡片软件，帮你把时间花在快忘的内容上。桌面版（Windows/macOS/Linux）、AnkiDroid 安卓版与 AnkiWeb 网页同步全部免费。

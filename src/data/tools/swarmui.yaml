@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "套在 ComfyUI 前面的简化界面，底下跑的还是 ComfyUI"
   en: "A simplified front end over ComfyUI — the engine underneath is still ComfyUI"
+  ar: "واجهة مبسّطة فوق ComfyUI — لكن المحرك في الخلفية لا يزال ComfyUI"
 description:
   zh: "MIT 开源的 AI 画图前端，4,459 颗星。它本身不是引擎，底层跑的是 ComfyUI，前面给你一个表单式的简单界面——既要 ComfyUI 的能力又不想面对节点图的人用它。注意仓库换过地址，现在在 mcmonkeyprojects/SwarmUI 下面，网上不少旧链接已失效。"
   en: "An MIT-licensed AI image front end with 4,459 stars. It is not an engine itself: ComfyUI runs underneath while SwarmUI provides a form-style interface on top — for people who want ComfyUI's capability without facing the node graph. Note the repository moved and now lives under mcmonkeyprojects/SwarmUI; many older links are stale."
+  ar: "واجهة لتوليد الصور بالذكاء الاصطناعي بترخيص MIT و4,459 نجمة. ليست محركًا بذاتها: إذ يعمل ComfyUI تحت الغطاء بينما توفّر SwarmUI واجهة نماذج مبسّطة لمن يريد قدرات ComfyUI دون التعامل مع مخطط العقد. يُلاحظ أن المستودع انتقل وأصبح تحت mcmonkeyprojects/SwarmUI؛ والعديد من الروابط القديمة لم تعد صالحة."
 review:
   zh: |
     SwarmUI 的定位是「ComfyUI 的能力，表单的操作」。4,459 颗星，MIT，

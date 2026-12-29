@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: KDE 出品的全能文档阅读器
   en: The universal document viewer from KDE
+  ar: "عارض المستندات الشامل من KDE"
 description:
   zh: 一个阅读器打开几乎所有文档格式：PDF、EPUB、DjVu、漫画（CBR/CBZ）、图片等，支持高亮、批注、内嵌笔记与表单填写，完全免费开源。
   en: One reader for almost every document format — PDF, EPUB, DjVu, comics (CBR/CBZ), images and more — with highlighting, annotations, inline notes and form filling, all free and open source.
+  ar: "قارئ واحد لمعظم صيغ المستندات تقريبًا — PDF وEPUB وDjVu والقصص المصورة (CBR/CBZ) والصور وغيرها — مع التظليل والتعليقات والملاحظات المضمنة وتعبئة النماذج، مجاني ومفتوح المصدر بالكامل."
 review:
   zh: |
     Okular 是 开源工具 领域中一款值得长期留存的代表作。一个阅读器打开几乎所有文档格式：PDF、EPUB、DjVu、漫画（CBR/CBZ）、图片等，支持高亮、批注、内嵌笔记与表单填写，完全免费开源。

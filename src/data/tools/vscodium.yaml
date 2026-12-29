@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 去掉微软遥测的 VS Code 干净构建版
   en: Clean, telemetry-free builds of VS Code
+  ar: "إصدارات نظيفة من VS Code خالية من القياس عن بُعد"
 description:
   zh: 用微软开源的 VS Code 源码，按 MIT 许可重新构建的干净版本，默认关闭遥测、去掉微软品牌与专有授权。使用体验与 VS Code 几乎一致，插件也照常用。
   en: Freely-licensed binaries built from VS Code's open-source code under MIT, with telemetry disabled and Microsoft branding removed by default. The experience mirrors VS Code, and extensions still work.
+  ar: "ملفات ثنائية مرخّصة بحرية ومبنية من الشيفرة المفتوحة لـ VS Code بترخيص MIT، مع تعطيل القياس عن بُعد وإزالة علامة Microsoft التجارية افتراضيًا. التجربة مطابقة لـ VS Code وتظل الإضافات تعمل."
 review:
   zh: |
     VSCodium 是 开源工具 领域中一款值得长期留存的代表作。用微软开源的 VS Code 源码，按 MIT 许可重新构建的干净版本，默认关闭遥测、去掉微软品牌与专有授权。使用体验与 VS Code 几乎一致，插件也照常用。

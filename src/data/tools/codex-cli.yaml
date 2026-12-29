@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: Rust 重写的轻量开源终端编程 Agent，内置 OS 级沙箱且支持接本地兼容模型
   en: Lightweight Rust-based open-source terminal coding agent with OS sandboxing and local OpenAI-compatible model support
+  ar: "وكيل برمجة خفيف ومفتوح المصدر للطَرَفية مكتوب بـ Rust مع عزل على مستوى النظام ودعم النماذج المحلية المتوافقة مع OpenAI"
 description:
   zh: OpenAI 开源（Apache-2.0）的终端 AI 编程代理，采用 Rust 构建，原生利用 macOS Seatbelt 与 Linux Landlock 沙箱限制命令权限。支持直连 OpenAI API，也可配置为 Ollama、LM Studio、vLLM 等任意本地兼容端点离线使用。
   en: OpenAI’s Apache-2.0 terminal coding agent rewritten in Rust, featuring OS-level command sandboxing (macOS Seatbelt / Linux Landlock) and MCP support. Works with OpenAI API keys or any local OpenAI-compatible server like Ollama, LM Studio, or vLLM.
+  ar: "وكيل البرمجة للطَرَفية من OpenAI بترخيص Apache-2.0 وقد أُعيدت كتابته بـ Rust، مع عزل للأوامر على مستوى نظام التشغيل (macOS Seatbelt / Linux Landlock) ودعم MCP. يعمل مع مفاتيح OpenAI API أو أي خادم محلي متوافق مع OpenAI مثل Ollama أو LM Studio أو vLLM."
 review:
   zh: |-
     Apache-2.0 协议开源，GitHub 13.7 万+ 星，性能与安全隔离做得很扎实。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 长得像 macOS 原生应用的 mpv
   en: mpv wearing a proper macOS coat
+  ar: "مشغل mpv بواجهة macOS أنيقة ومتقنة"
 description:
   zh: 基于 mpv 内核的 macOS 视频播放器，格式通吃但界面按 macOS 设计规范做：触控板手势、画中画、深色模式、Force Touch、原生窗口。支持在线字幕搜索、播放列表、音视频滤镜和播放速度调节。
   en: A macOS video player built on the mpv core — it plays anything, but the interface follows macOS conventions such as trackpad gestures, picture-in-picture, dark mode, Force Touch and native windows. It adds online subtitle search, playlists, audio and video filters and speed control.
+  ar: "مشغل فيديو لـ macOS مبني على نواة mpv — يشغّل كل شيء، لكن واجهته تتبع تقاليد macOS مثل إيماءات لوحة اللمس، وصورة داخل صورة، والوضع الداكن، وForce Touch، والنوافذ الأصلية. ويضيف بحثًا عن الترجمات عبر الإنترنت، وقوائم التشغيل، وفلاتر الصوت والفيديو، والتحكم في السرعة."
 review:
   zh: |
     GPL-3.0 协议，4.64 万颗星。

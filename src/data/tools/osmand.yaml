@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 户外导航的重装备，等高线、轨迹、图层全都有
   en: The heavy-duty outdoor navigator — contours, tracks and layers included
+  ar: "تطبيق الملاحة الخارجي القوي — مع خطوط الكنتور والمسارات والطبقات"
 description:
   zh: 基于 OpenStreetMap 的离线地图，功能面向户外和长途：等高线与地形阴影、GPX 轨迹录制与导入、自定义地图图层、海图与滑雪道等专项渲染、详细的路线参数调整。免费版可以下载 7 份地图，超出需要买 Maps+。
   en: An OpenStreetMap-based offline map aimed at outdoor and long-distance use — contour lines and hillshading, GPX track recording and import, custom map layers, specialist renderings for nautical and ski maps, and fine-grained routing parameters. The free version allows seven map downloads; more requires the paid Maps+.
+  ar: "تطبيق خرائط دون اتصال مبني على OpenStreetMap وموجّه للرحلات الخارجية والمسافات الطويلة، يضم خطوط الكنتور وتظليل التضاريس، وتسجيل واستيراد مسارات GPX، وطبقات خرائط مخصّصة، وأنماط عرض متخصّصة للخرائط البحرية وخرائط التزلّج، وإعدادات توجيه دقيقة. تتيح النسخة المجانية تنزيل سبع خرائط، أما المزيد فيتطلّب اشتراك Maps+ المدفوع."
 review:
   zh: |
     GPL-3.0 协议。免费版限制下载 7 份地图。

@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: Cloudflare 官方开源的多阶段代码安全审计技能，输出可验证、低误报的结构化漏洞报告
   en: Cloudflare's official multi-phase security audit skill with verifiable, machine-readable findings
+  ar: "مهارة Cloudflare الرسمية للتدقيق الأمني متعدد المراحل مع نتائج قابلة للتحقق والقراءة آليًا"
 description:
   zh: 指导 AI 编程助手像专业安全工程师一样对代码库执行威胁建模、攻击面枚举、数据流追踪与概念验证（PoC）复核，过滤幻觉误报，输出带修复建议的标准安全报告。
   en: Guides coding agents through structured threat modeling, attack-surface mapping, taint tracking, and self-verification phases to uncover real vulnerabilities while filtering out false positives.
+  ar: "ترشد وكلاء البرمجة عبر مراحل منظمة من نمذجة التهديدات، ورسم سطح الهجوم، وتتبع التلوث، والتحقق الذاتي لاكتشاف الثغرات الحقيقية وتصفية النتائج الإيجابية الكاذبة."
 review:
   zh: |
     直接让大模型「检查代码有没有安全漏洞」，往往会得到一堆泛泛而谈的废话或假阳性误报。Cloudflare 官方开源的这款安全审计技能，把资深安全团队的标准作业程序（SOP）固化成了多阶段工作流。

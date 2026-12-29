@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "做字幕用的 Whisper：词级时间戳 + 说话人分离"
   en: "Whisper for subtitles — word-level timestamps and speaker diarization"
+  ar: "Whisper للترجمة النصية — طوابع زمنية على مستوى الكلمة وتمييز المتحدثين"
 description:
   zh: "在 Whisper 之上加了词级时间戳和说话人分离，字幕能卡到每个词，多人对话能标出谁说的哪句。做访谈转写、会议纪要和视频字幕时，这是同类里唯一开箱具备这两项能力的。"
   en: "Adds word-level timestamps and speaker diarization on top of Whisper, so subtitles align per word and multi-speaker audio is labelled by who said what. For interview transcripts, meeting notes and video subtitles it is the only one here with both out of the box."
+  ar: "يضيف طوابع زمنية على مستوى الكلمة وتمييزًا للمتحدثين فوق نموذج Whisper، فتتطابق الترجمة النصية مع كل كلمة، وتُوسم المقاطع الصوتية متعددة المتحدثين بهوية قائل كل عبارة. وهو الخيار الوحيد هنا الذي يوفر الميزتين جاهزتين مباشرة لتفريغ المقابلات ومحاضر الاجتماعات وترجمة الفيديو."
 review:
   zh: |
     如果你的活是做字幕或者转写多人对话，whisperX 基本没有替代品。23,575 颗星，BSD-2-Clause，

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, self-hostable]
 tagline:
   zh: 全屋去广告，还顺手把 DNS 加密了
   en: Network-wide ad blocking, with encrypted DNS thrown in
+  ar: "حجب إعلانات على مستوى الشبكة بالكامل، مع DNS مشفّر مدمج"
 description:
   zh: 自建的 DNS 层广告与追踪拦截服务。和 Pi-hole 同类，但内置支持加密 DNS（DoH、DoT、DoQ）既作为客户端也作为服务端，自带图形化配置界面，单个可执行文件即可运行，不需要额外的 Web 服务器。
   en: A self-hosted DNS-level ad and tracker blocker in the same category as Pi-hole, but with encrypted DNS (DoH, DoT, DoQ) built in both as client and server, a graphical setup interface included, and a single executable that runs without a separate web server.
+  ar: "أداة استضافة ذاتية لحجب الإعلانات والمتعقّبات على مستوى DNS من الفئة نفسها لـ Pi-hole، لكنها تتضمن DNS مشفّرًا (DoH وDoT وDoQ) مدمجًا كعميل وخادم معًا، وواجهة إعداد رسومية، وملفًا تنفيذيًا واحدًا يعمل دون الحاجة إلى خادم ويب منفصل."
 review:
   zh: |
     它和 Pi-hole 做的是同一件事——**站在 DNS 这一层，

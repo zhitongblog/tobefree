@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 比 Grafana 轻十倍的开源服务器与 Docker 容器资源监控面板
   en: Lightweight server resource monitoring hub with historical data, Docker stats and alerts
+  ar: "مركز خفيف لمراقبة موارد الخوادم مع بيانات تاريخية وإحصائيات Docker وتنبيهات"
 description:
   zh: 基于 PocketBase 构建的超轻量级自建服务器监控中心。如果你觉得 Prometheus + Grafana 太重，而 Uptime Kuma 只能看在线率看不了 CPU、内存、磁盘温度和各个 Docker 容器的资源历史曲线，Beszel 只需几兆内存就能完美解决，还自带阈值告警。
   en: Built on PocketBase, Beszel fills the gap between Uptime Kuma and heavy Prometheus/Grafana stacks. Tracks historical CPU, RAM, disk I/O, GPU temperatures and per-container Docker stats across all your servers with minimal RAM.
+  ar: "مبني على PocketBase، يسدّ Beszel الفجوة بين Uptime Kuma وحزم Prometheus/Grafana الثقيلة. يتتبّع تاريخ CPU وRAM وإدخال/إخراج القرص ودرجات حرارة GPU وإحصائيات كل حاوية Docker عبر جميع خوادمك بأقل استهلاك للذاكرة."
 review:
   zh: |
     Beszel 是 开源工具 领域中一款值得长期留存的代表作。基于 PocketBase 构建的超轻量级自建服务器监控中心。如果你觉得 Prometheus + Grafana 太重，而 Uptime Kuma 只能看在线率看不了 CPU、内存、磁盘温度和各个 Docker 容器的资源历史曲线，Beszel 只需几兆内存就能完美解决，还自带阈值告警。

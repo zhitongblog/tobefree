@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, self-hostable]
 tagline:
   zh: 让 AI 安全地读写本地文件
   en: Let AI securely read and write local files
+  ar: "اسمح للذكاء الاصطناعي بقراءة الملفات المحلية والكتابة فيها بأمان"
 description:
   zh: 官方参考实现的 MCP 服务器，向模型提供受控的本地文件读写、搜索、移动和目录操作能力，可配置允许访问的目录范围。
   en: An official reference MCP server exposing controlled local file read/write, search, move and directory tools to the model, with configurable allowed-directory access.
+  ar: "خادم MCP مرجعي رسمي يوفر للنموذج أدوات مضبوطة لقراءة الملفات المحلية وكتابتها والبحث فيها ونقلها وإدارة المجلدات، مع إمكانية تحديد المجلدات المسموح بالوصول إليها."
 review:
   zh: |
     Filesystem 几乎是每个 Agent 工作流的地基。它把「读文件、写文件、列目录、搜索内容」这些最基础的能力用标准协议暴露出来，并通过白名单目录把访问范围牢牢锁死——模型只能碰你明确授权的路径，不会误伤系统其他部分。

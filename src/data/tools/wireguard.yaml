@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 现代加密隧道协议，配置只有十几行
   en: A modern encrypted tunnel protocol configured in a dozen lines
+  ar: "بروتوكول نفق مشفر حديث يُضبط في نحو اثني عشر سطرًا"
 description:
   zh: 轻量的现代 VPN 协议与实现。代码量只有 OpenVPN 的零头，已并入 Linux 内核，加密算法固定不可协商（避免降级攻击）。用来把两台机器或几台设备接进同一个加密内网，配置文件通常只有十几行。
   en: A lightweight modern VPN protocol and implementation. Its codebase is a fraction of OpenVPN's, it is merged into the Linux kernel, and its cryptography is fixed rather than negotiable, which avoids downgrade attacks. It joins machines or devices into one encrypted private network with configuration files that usually run about a dozen lines.
+  ar: "بروتوكول وتطبيق VPN حديث وخفيف الوزن. شيفرته البرمجية لا تتجاوز جزءًا صغيرًا من حجم OpenVPN، وهو مدمج داخل نواة Linux، وتشفيره ثابت غير قابل للتفاوض مما يمنع هجمات خفض المستوى. يربط الأجهزة معًا في شبكة خاصة مشفرة واحدة بملفات إعداد لا تتعدى عادةً بضعة عشر سطرًا."
 review:
   zh: |
     传统 VPN 软件（OpenVPN、IPsec）的问题是复杂：

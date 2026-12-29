@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 开源、离线优先、端到端加密的笔记与待办工具
   en: Open-source, offline-first note-taking with end-to-end encrypted sync
+  ar: "تدوين ملاحظات مفتوح المصدر يعمل دون اتصال أولًا مع مزامنة مشفرة من طرف إلى طرف"
 description:
   zh: 一款隐私优先的开源笔记与待办应用，笔记用 Markdown 书写、保存在本机，可选端到端加密同步到 Nextcloud、Dropbox、OneDrive 等你自己的云。
   en: A privacy-first, open-source notes and to-do app. Notes are written in Markdown, kept on your device, and can be synced end-to-end encrypted to your own Nextcloud, Dropbox or OneDrive.
+  ar: "تطبيق ملاحظات ومهام مفتوح المصدر يركز على الخصوصية. تُكتب الملاحظات بـ Markdown وتُحفظ على جهازك، ويمكن مزامنتها بتشفير من طرف إلى طرف مع Nextcloud أو Dropbox أو OneDrive."
 review:
   zh: |
     Joplin 把"笔记"和"同步"这两件事都做成了完全免费、完全属于你的样子。笔记用 Markdown 写，存在本机的数据库里，随时能整批导出成 Markdown 文件，

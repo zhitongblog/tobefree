@@ -10,20 +10,29 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [代理, openapi, open-webui, 集成]
-clients: [Open WebUI, Any OpenAPI client]
-badges: [open-source, no-ads, no-tracking, no-signup, offline, self-hostable]
+tags:
+  - 代理
+  - openapi
+  - open-webui
+  - 集成
+clients:
+  - Open WebUI
+  - Any OpenAPI client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - offline
+  - self-hostable
 tagline:
   zh: 把任意 MCP 服务器包装成标准 OpenAPI 接口
   en: Expose any MCP server as a standard OpenAPI service
+  ar: اعرض أي خادم MCP كخدمة OpenAPI قياسية
 description:
-  zh: >-
-    Open WebUI 团队开源（MIT）的 MCP 转 OpenAPI 代理。一条命令就能把本地 MCP 服务器变成带文档的 HTTP 接口，让 Open WebUI 和各种只认
-    OpenAPI 的工具、脚本也能用上 MCP 生态。
-  en: >-
-    An open-source (MIT) MCP-to-OpenAPI proxy from the Open WebUI team. One command turns a local
-    MCP server into a documented HTTP API, so Open WebUI and any OpenAPI-only tool or script can tap
-    the MCP ecosystem.
+  zh: Open WebUI 团队开源（MIT）的 MCP 转 OpenAPI 代理。一条命令就能把本地 MCP 服务器变成带文档的 HTTP 接口，让 Open WebUI 和各种只认 OpenAPI 的工具、脚本也能用上 MCP 生态。
+  en: An open-source (MIT) MCP-to-OpenAPI proxy from the Open WebUI team. One command turns a local MCP server into a documented HTTP API, so Open WebUI and any OpenAPI-only tool or script can tap the MCP ecosystem.
+  ar: وكيل تحويل من MCP إلى OpenAPI مفتوح المصدر (MIT) من فريق Open WebUI. أمر واحد يحوّل خادم MCP محلياً إلى واجهة HTTP موثقة، ليتمكن Open WebUI وأي أداة أو نص برمجي يدعم OpenAPI فقط من الاستفادة من منظومة MCP.
 review:
   zh: |
     mcpo 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Open WebUI 团队开源（MIT）的 MCP 转 OpenAPI 代理。一条命令就能把本地 MCP 服务器变成带文档的 HTTP 接口，让 Open WebUI 和各种只认 OpenAPI 的工具、脚本也能用上 MCP 生态。

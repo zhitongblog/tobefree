@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 一站式电子书管理与格式转换
   en: All-in-one e-book management and conversion
+  ar: "إدارة وتحويل الكتب الإلكترونية في مكان واحد"
 description:
   zh: 集图书库管理、格式转换、元数据编辑、内置阅读器与设备同步于一体，支持 EPUB、MOBI、PDF 等几乎所有主流格式，可把电子书推送到 Kindle 等阅读设备。
   en: Combines library management, format conversion, metadata editing, a built-in reader and device sync, supporting EPUB, MOBI, PDF and nearly every major format — including sending books to Kindle and other e-readers.
+  ar: "يجمع بين إدارة المكتبة، وتحويل الصيغ، وتحرير البيانات الوصفية، وقارئ مدمج، ومزامنة الأجهزة، مع دعم EPUB وMOBI وPDF ومعظم الصيغ الرئيسية — بما في ذلك إرسال الكتب إلى Kindle وأجهزة القراءة الإلكترونية الأخرى."
 review:
   zh: |
     Calibre 是 开源工具 领域中一款值得长期留存的代表作。集图书库管理、格式转换、元数据编辑、内置阅读器与设备同步于一体，支持 EPUB、MOBI、PDF 等几乎所有主流格式，可把电子书推送到 Kindle 等阅读设备。

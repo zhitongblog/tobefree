@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 电脑上读 EPUB，无障碍支持做得最认真的一个
   en: Reading EPUB on a desktop, with the most serious accessibility work in the field
+  ar: "قراءة كتب EPUB على سطح المكتب مع أكثر جهود إمكانية الوصول جديةً في هذا المجال"
 description:
   zh: 桌面端电子书阅读器，支持 EPUB、PDF、DAISY 和有声书格式。由非营利组织 EDRLab 开发，在无障碍阅读上投入很大：完整的屏幕阅读器支持、朗读功能、字体和行距自定义、阅读障碍友好字体。不需要账号，书籍存在本地。
   en: "A desktop ebook reader supporting EPUB, PDF, DAISY and audiobook formats. Developed by the non-profit EDRLab, it invests heavily in accessible reading: full screen reader support, text-to-speech, customizable fonts and line spacing, and dyslexia-friendly typefaces. No account required, and books stay on your machine."
+  ar: "قارئ كتب إلكترونية لسطح المكتب يدعم صيغ EPUB وPDF وDAISY والكتب الصوتية. تطوّره مؤسسة EDRLab غير الربحية، ويستثمر بقوة في القراءة الميسّرة: دعم كامل لقارئات الشاشة، وتحويل النص إلى كلام، وخطوط وتباعد أسطر قابلين للتخصيص، وخطوط مناسبة لعسر القراءة. بلا حساب، وتبقى كتبك على جهازك."
 review:
   zh: |
     电脑上读 EPUB 一直有点尴尬。Calibre 是很好的书库管理工具，

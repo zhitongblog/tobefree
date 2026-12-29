@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: GitHub 5万+ 星的开源自主 AI 软件工程师平台（原 OpenDevin），自带安全容器沙箱与浏览器
   en: Open-source autonomous AI software engineering agent platform (formerly OpenDevin) with sandboxed shell and browser execution
+  ar: "منصة وكلاء هندسة برمجيات بالذكاء الاصطناعي مستقلة ومفتوحة المصدر (OpenDevin سابقًا) مع تنفيذ معزول في الطرفية والمتصفح"
 description:
   zh: 在隔离的本地 Docker 容器沙箱中赋予大模型编写代码、执行 Shell 终端命令、运行测试套件与操作网页浏览器的完整能力，支持接入任意本地 Ollama 模型或自有 API Key。
   en: Runs autonomous coding agents inside isolated Docker sandboxes with full terminal, editor, and browser access—compatible with local Ollama models or any bring-your-own LLM API key under the MIT license.
+  ar: "تشغّل وكلاء برمجة مستقلين داخل بيئات Docker معزولة بصلاحيات كاملة للطرفية والمحرر والمتصفح — ومتوافقة مع نماذج Ollama المحلية أو أي مفتاح API خارجي لنماذج LLM تحت رخصة MIT."
 review:
   zh: |
     作为闭源高价软件 Devin 的头号开源替代品，OpenHands（原名 OpenDevin）最大的优势是**默认在安全的 Docker 沙箱里干活**：你可以放心地把修 Bug、写单测、配环境的脏活交给它自动循环尝试，不怕它误删宿主机文件，MIT 协议完全免费。

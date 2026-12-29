@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-signup, cross-platform]
 tagline:
   zh: 用 Rust 重写的编辑器，快到能感觉出来
   en: An editor rewritten in Rust, fast enough that you notice
+  ar: "محرر شيفرات أعيدت كتابته بلغة Rust، سريع إلى حد تلاحظه فورًا"
 description:
   zh: 由 Atom 原班团队开发的开源代码编辑器，用 Rust 写成，GPU 渲染界面。启动、打开大文件、搜索和跳转都明显快于 Electron 系编辑器。内置 LSP 语言支持、Vim 模式、终端、Git 集成和多人实时协作。
   en: An open-source code editor from the original Atom team, written in Rust with a GPU-rendered interface. Startup, opening large files, searching and navigation are all noticeably faster than Electron-based editors. It ships with LSP language support, Vim mode, a terminal, Git integration and real-time collaboration.
+  ar: "محرر شيفرات مفتوح المصدر من فريق Atom الأصلي، مكتوب بلغة Rust مع واجهة مصيّرة عبر GPU. يتفوق بشكل ملحوظ على المحررات المبنية على Electron في سرعة الإقلاع وفتح الملفات الضخمة والبحث والتنقل. يأتي بدعم LSP للغات ووضع Vim وطرفية وتكامل مع Git وتعاون فوري."
 review:
   zh: |
     VS Code 好用，但它是 Electron 应用，本质上是个浏览器。项目一大、插件一多，

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 一个工具顶掉 pip、poetry、pyenv、virtualenv
   en: One tool replacing pip, poetry, pyenv and virtualenv
+  ar: "أداة واحدة تحل محل pip وpoetry وpyenv وvirtualenv"
 description:
   zh: 用 Rust 写的 Python 包与项目管理器，把 pip、pip-tools、pipx、poetry、pyenv、twine、virtualenv 这一堆工具的活合并成一个命令。装依赖比 pip 快 10 到 100 倍，也负责下载和切换 Python 版本本身。作者是做 Ruff 的 Astral 团队。
   en: A Python package and project manager written in Rust that folds the jobs of pip, pip-tools, pipx, poetry, pyenv, twine and virtualenv into a single command. Dependency installs run 10 to 100 times faster than pip, and it manages downloading and switching Python versions too. Built by Astral, the team behind Ruff.
+  ar: "مدير حزم ومشاريع Python مكتوب بلغة Rust يجمع مهام pip وpip-tools وpipx وpoetry وpyenv وtwine وvirtualenv في أمر واحد. يعمل تثبيت التبعيات أسرع من pip بـ 10 إلى 100 مرة، ويدير تنزيل إصدارات Python والتبديل بينها أيضًا. من تطوير Astral، الفريق نفسه خلف Ruff."
 review:
   zh: |
     Apache-2.0 与 MIT 双协议，8.96 万颗星。

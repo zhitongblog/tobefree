@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 由非营利组织打造、默认保护隐私的开源浏览器
   en: An open-source browser built by a nonprofit that protects privacy by default
+  ar: "متصفح مفتوح المصدر تبنيه مؤسسة غير ربحية ويحمي الخصوصية افتراضياً"
 description:
   zh: Mozilla 出品的开源浏览器，默认拦截数千种追踪器，隐私窗口关闭即清空记录。同步数据端到端加密，不出售用户信息，是主流浏览器里少有的以用户为先的选择。
   en: Mozilla's open-source browser blocks thousands of trackers by default, and Private Windows wipe everything on close. Synced data is end-to-end encrypted, your information is never sold — a rare user-first choice among mainstream browsers.
+  ar: "يحظر متصفح Mozilla مفتوح المصدر آلاف أدوات التتبع افتراضياً، وتمسح النوافذ الخاصة كل شيء عند إغلاقها. البيانات المتزامنة مشفرة من طرف إلى طرف، ومعلوماتك لا تُباع أبداً — خيار نادر يضع المستخدم أولاً بين المتصفحات الرئيسية."
 review:
   zh: |
     Firefox 是 开源工具 领域中一款值得长期留存的代表作。Mozilla 出品的开源浏览器，默认拦截数千种追踪器，隐私窗口关闭即清空记录。同步数据端到端加密，不出售用户信息，是主流浏览器里少有的以用户为先的选择。

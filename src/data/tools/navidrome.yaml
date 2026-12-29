@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 把自己的音乐库变成随身流媒体，不上传给任何人
   en: Turn your own music library into streaming, uploaded to nobody
+  ar: "حوّل مكتبتك الموسيقية إلى خدمة بث خاصة دون رفعها إلى أي جهة"
 description:
   zh: 自建的音乐流媒体服务端。把硬盘上的音乐库索引后，通过网页界面或手机 App 随时随地收听，支持多用户、播放列表、收藏、智能推荐和转码（弱网时自动降码率）。兼容 Subsonic 协议，可用的第三方客户端很多。
   en: A self-hosted music streaming server. It indexes the music library on your disk and serves it to a web interface or mobile apps from anywhere, with multiple users, playlists, favorites, smart suggestions and on-the-fly transcoding for weak connections. It speaks the Subsonic protocol, so a wide range of third-party clients work.
+  ar: "خادم بث موسيقي مستضاف ذاتيًا. يفهرس مكتبة الموسيقى على قرصك ويقدمها عبر واجهة ويب أو تطبيقات الهاتف من أي مكان، مع تعدد المستخدمين وقوائم التشغيل والمفضلة والاقتراحات الذكية والتحويل الفوري للترميز للشبكات الضعيفة. يتوافق مع بروتوكول Subsonic، ما يتيح استخدام مجموعة واسعة من التطبيقات الخارجية."
 review:
   zh: |
     有一大批人处在这个尴尬位置：家里硬盘上有几千首收藏了十几年的音乐，

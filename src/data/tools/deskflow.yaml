@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 一套键盘鼠标，控制桌上的几台电脑
   en: One keyboard and mouse across every computer on your desk
+  ar: "لوحة مفاتيح وفأرة واحدة لكل جهاز حاسوب على مكتبك"
 description:
   zh: 键盘鼠标共享工具，相当于不传画面的软件 KVM。鼠标移出一台电脑的屏幕边缘就进入另一台，剪贴板跟着走。支持 Windows、macOS、Linux（含 Wayland），连接默认 TLS 加密。它是 Synergy 的上游开源项目。
   en: A keyboard and mouse sharing tool — a software KVM without the video. Move the pointer off one screen's edge and it lands on the next computer, with the clipboard following. It runs on Windows, macOS and Linux including Wayland, with TLS encryption on by default. It is the open-source upstream of Synergy.
+  ar: "أداة لمشاركة لوحة المفاتيح والفأرة — أشبه بـ KVM برمجي من دون فيديو. حرّك المؤشر خارج حافة إحدى الشاشات فينتقل إلى الحاسوب التالي مع الحافظة أيضاً. يعمل على Windows وmacOS وLinux بما في ذلك Wayland، مع تفعيل تشفير TLS افتراضياً. وهو المصدر المفتوح الذي بُني عليه Synergy."
 review:
   zh: |
     GPL-2.0 协议，29,090 颗星。

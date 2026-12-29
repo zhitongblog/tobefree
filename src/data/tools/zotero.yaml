@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费的文献与参考管理工具
   en: A free reference and research manager
+  ar: "مدير مراجع وأبحاث مجاني"
 description:
   zh: 帮你收集、整理、标注和引用研究资料，支持 9000+ 种引用格式，可直接在 Word、LibreOffice 与 Google Docs 中插入参考文献。应用本身免费开源，仅云端存储扩容为付费项。
   en: Collects, organizes, annotates and cites your research sources with 9,000+ citation styles, inserting references directly in Word, LibreOffice and Google Docs. The app itself is free and open source; only extra cloud storage is paid.
+  ar: "يجمع مصادر بحثك وينظمها ويعلق عليها ويستشهد بها بأكثر من 9,000 نمط استشهاد، مع إدراج المراجع مباشرة في Word وLibreOffice وGoogle Docs. التطبيق نفسه مجاني ومفتوح المصدر، ولا يُدفع إلا مقابل مساحة التخزين السحابي الإضافية."
 review:
   zh: |
     Zotero 是 开源工具 领域中一款值得长期留存的代表作。帮你收集、整理、标注和引用研究资料，支持 9000+ 种引用格式，可直接在 Word、LibreOffice 与 Google Docs 中插入参考文献。应用本身免费开源，仅云端存储扩容为付费项。

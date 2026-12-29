@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 文档格式之间的万能转换器
   en: The universal translator between document formats
+  ar: "المترجم الشامل بين صيغ المستندات"
 description:
   zh: 文档格式转换工具，支持数十种输入和输出格式之间的互转：Markdown、Word、HTML、LaTeX、EPUB、PDF、reStructuredText、Org-mode、Jupyter 笔记本等。可以套用模板、自动生成目录、处理参考文献和引用。Windows 安装包约 39 MB。
   en: A document conversion tool that translates between dozens of input and output formats — Markdown, Word, HTML, LaTeX, EPUB, PDF, reStructuredText, Org-mode, Jupyter notebooks and more. It applies templates, generates tables of contents automatically, and handles bibliographies and citations. The Windows installer is about 39 MB.
+  ar: "أداة لتحويل المستندات بين عشرات صيغ الإدخال والإخراج — بما في ذلك Markdown وWord وHTML وLaTeX وEPUB وPDF وreStructuredText وOrg-mode ودفاتر Jupyter وغيرها. تدعم تطبيق القوالب، وتوليد جداول المحتويات تلقائيًا، وإدارة المراجع والاقتباسات. يبلغ حجم مثبّت Windows نحو 39 MB."
 review:
   zh: |
     "把这份 Markdown 转成 Word 交给领导""把这堆 Word 转成网页发布"

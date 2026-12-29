@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: MIT 开源的情感可控本地神经网络 TTS，支持多语言与零样本音色复刻
   en: MIT-licensed expressive local neural TTS with emotion exaggeration control and zero-shot voice cloning
+  ar: "نموذج TTS عصبي محلي معبّر بترخيص MIT مع تحكم في إبراز المشاعر واستنساخ الصوت بدون تدريب مسبق"
 description:
   zh: 由 Resemble AI 开源的高自然度本地语音合成模型与推理工具，支持通过几秒参考音频实现零样本音色克隆，并独创情绪强弱调节滑块，断网在本机即可生成接近商业级水准的配音。
   en: Production-grade open-source neural TTS from Resemble AI featuring zero-shot voice cloning from a short reference clip, multilingual support, and an emotion exaggeration control — running locally with no per-character fees.
+  ar: "نموذج تحويل نص إلى كلام (TTS) عصبي مفتوح المصدر بمستوى إنتاجي من Resemble AI، يتميز باستنساخ الصوت الفوري (zero-shot) من مقطع مرجعي قصير، ودعم متعدد اللغات، وتحكم في إبراز المشاعر — يعمل محليًا دون رسوم لكل حرف."
 review:
   zh: |-
     纯 MIT 协议开源，GitHub 2.8 万+ 星，是近年来自然度最接近商业闭源方案（如 ElevenLabs）的开源本地 TTS 之一。

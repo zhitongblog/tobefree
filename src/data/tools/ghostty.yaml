@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "Zig 写的原生终端，2025 年发布后势头最猛"
   en: "A native terminal written in Zig — the fastest-rising of the group since its 2025 release"
+  ar: "طرفية أصلية مكتوبة بلغة Zig — الأسرع صعوداً في فئتها منذ إطلاقها عام 2025"
 description:
   zh: "MIT 开源终端，59,787 颗星，由 HashiCorp 创始人 Mitchell Hashimoto 用 Zig 开发，2025 年正式发布。主打原生平台体验和速度，不做花哨功能，把 AI 之类的事留给外部工具。上线不到两年冲到近六万星。"
   en: "An MIT-licensed terminal with 59,787 stars, written in Zig by HashiCorp founder Mitchell Hashimoto and released in 2025. It prioritizes native platform feel and speed, avoids feature bloat, and leaves things like AI to external tools. Nearly 60k stars in under two years."
+  ar: "طرفية برخصة MIT حصدت 59,787 نجمة، كتبها Mitchell Hashimoto مؤسس HashiCorp بلغة Zig وأُطلقت في عام 2025. تعطي الأولوية للإحساس الأصلي على النظام والسرعة، وتتجنب تضخم المزايا، وتترك أموراً مثل الذكاء الاصطناعي للأدوات الخارجية. قرابة 60 ألف نجمة في أقل من عامين."
 review:
   zh: |
     Ghostty 是这几年终端里势头最猛的一个。2025 年才正式发布，现在 59,787 颗星，MIT 协议，

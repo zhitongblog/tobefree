@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 账本是一个纯文本文件，能用 Git 管，二十年后也打得开
   en: Your ledger is a plain text file — Git-friendly and still readable in twenty years
+  ar: "دفتر حساباتك ملف نصي بسيط — متوافق مع Git ويبقى مقروءًا بعد عشرين عامًا"
 description:
   zh: 纯文本复式记账工具，账本就是一个人能直接读写的文本文件，hledger 负责校验和出报表。自带命令行、终端界面（hledger-ui）和网页界面（hledger-web）三种用法，能出资产负债表、损益表和现金流量表，CSV 导入靠规则文件自动分类。兼容 Ledger 的文件格式。
   en: A plain text double-entry accounting tool — the ledger is a human-readable text file, and hledger checks it and produces reports. It comes with a command line, a terminal UI (hledger-ui) and a web UI (hledger-web), produces balance sheets, income statements and cash flow reports, and imports CSV with rule files that categorize transactions. The file format is compatible with Ledger.
+  ar: "أداة محاسبة بالقيد المزدوج تعتمد على النص البسيط — الدفتر ملف نصي قابل للقراءة البشرية، ويتحقق منه hledger ويولّد التقارير. يأتي مع سطر أوامر، وواجهة طرفية (hledger-ui)، وواجهة ويب (hledger-web)، ويولّد الميزانيات العمومية وبيانات الدخل وتقارير التدفق النقدي، ويستورد CSV مع ملفات قواعد لتصنيف المعاملات. صيغة الملف متوافقة مع Ledger."
 review:
   zh: |
     GPL-3.0-or-later 协议，4,700 颗星，Simon Michael 从 2007 年开始维护。

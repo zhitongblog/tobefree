@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费开源的桌面出版与排版软件
   en: Free, open-source desktop publishing and layout software
+  ar: "برنامج نشر مكتبي وتصميم صفحات مجاني ومفتوح المصدر"
 description:
   zh: 专业级桌面出版工具，支持 CMYK、专色、ICC 色彩管理和高质量 PDF 输出，适合排版报刊、画册、海报与书籍。装完即用，永不订阅。
   en: A professional desktop publishing tool with CMYK, spot colors, ICC color management and high-quality PDF output — ideal for newsletters, brochures, posters and books. Install once, never subscribe.
+  ar: "أداة نشر مكتبي احترافية تدعم CMYK والألوان الخاصة وإدارة ألوان ICC وإخراج PDF عالي الجودة — مثالية للنشرات الإخبارية والكتيبات والملصقات والكتب. ثبّته مرة واحدة ولا تشترك أبدًا."
 review:
   zh: |
     Scribus 是 设计、图像与音视频创作 领域中一款值得长期留存的代表作。专业级桌面出版工具，支持 CMYK、专色、ICC 色彩管理和高质量 PDF 输出，适合排版报刊、画册、海报与书籍。装完即用，永不订阅。

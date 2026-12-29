@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 用写代码的方式建模，改参数比拖鼠标准
   en: Model by writing code — changing a parameter beats dragging a mouse
+  ar: "صمّم ثلاثيًا بكتابة الشيفرة — تغيير متغيّر واحد أسرع من سحب الفأرة"
 description:
   zh: 用脚本描述三维模型的建模软件。你写的不是鼠标操作，而是几何描述代码：立方体减去圆柱、沿路径阵列、按变量计算尺寸。模型可以版本管理、可以被生成、可以只改一个变量批量出一整套。
   en: A 3D modeler driven by a script rather than a mouse. You write geometry as code — subtract a cylinder from a cube, array along a path, derive dimensions from variables. Models can be version-controlled, generated programmatically, and re-parameterized wholesale by changing one variable.
+  ar: "أداة نمذجة ثلاثية الأبعاد تُقاد بالسكربت بدلًا من الفأرة. تكتب الهندسة على هيئة شيفرة — اطرح أسطوانة من مكعب، أو صفّ العناصر على مسار، أو اشتقّ الأبعاد من متغيرات. يمكن إدارة النماذج بنظام تحكم بالإصدارات، وتوليدها برمجيًا، وإعادة ضبط أبعادها بالكامل بتغيير متغير واحد."
 review:
   zh: |
     OpenSCAD 的定位很特别：它不是给你拖拽建模的，而是让你**写代码描述模型**。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 给 Linux 服务器开一个远程图形桌面的老牌 VNC
   en: The long-standing VNC for putting a remote desktop on a Linux server
+  ar: "تطبيق VNC العريق لتوفير سطح مكتب بعيد على خادم Linux"
 description:
   zh: 高性能的 VNC 实现，包含查看器和服务端。Linux 上既能用 Xvnc 开出独立的虚拟桌面会话，也能用 x0vncserver 共享当前屏幕；查看器有 Windows、macOS 和 Linux 版本，支持 TLS 加密。
   en: A high-performance VNC implementation with both viewer and server. On Linux, Xvnc starts independent virtual desktop sessions and x0vncserver shares the current screen; the viewer runs on Windows, macOS and Linux, with TLS encryption support.
+  ar: "تطبيق VNC عالي الأداء يضم العارض والخادم معًا. على Linux يشغّل Xvnc جلسات سطح مكتب افتراضية مستقلة، بينما يشارك x0vncserver الشاشة الحالية؛ ويعمل العارض على Windows وmacOS وLinux مع دعم التشفير عبر TLS."
 review:
   zh: |
     GPL-2.0-or-later 协议，7,504 颗星。2009 年从 TightVNC 分出来，专注 Unix 和 Linux 这一侧。

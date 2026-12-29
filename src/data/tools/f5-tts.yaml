@@ -34,9 +34,11 @@ badges:
 tagline:
   zh: 基于 Flow Matching 的开源本地语音合成，中英文混读自然且自带网页界面
   en: MIT-licensed Flow Matching local TTS with natural Chinese/English zero-shot voice synthesis and a built-in Gradio UI
+  ar: "محرك TTS محلي بتقنية Flow Matching برخصة MIT لتوليد الصوت الصيني/الإنجليزي دون تدريب مسبق مع واجهة Gradio مدمجة"
 description:
   zh: 采用非自回归 Diffusion Transformer + Flow Matching 架构的开源本地 TTS 系统。只需提供 5～15 秒干声素材就能克隆自然流畅的中英文语音，自带一键启动的本地 Gradio 网页端与命令行工具。
   en: An open-source Flow Matching TTS engine that clones voices from a 5–15 second reference clip with smooth Chinese and English prosody. Ships with both a CLI and a built-in local Gradio web interface for podcast and multi-speaker workflows.
+  ar: "محرك تحويل نص إلى كلام مفتوح المصدر بتقنية Flow Matching يستنسخ الأصوات من مقطع مرجعي مدته 5 إلى 15 ثانية بنبرة سلسة في الصينية والإنجليزية. يأتي مع أداة CLI وواجهة ويب محلية مدمجة عبر Gradio لسير عمل البودكاست وتعدد المتحدثين."
 review:
   zh: |-
     MIT 协议开源，GitHub 1.5 万+ 星，在中文和英文混合朗读场景里口碑极佳。

@@ -27,9 +27,11 @@ badges:
 tagline:
   zh: GNOME 桌面官方出品的 WebKit 内核纯净浏览器，自带智能防追踪与广告过滤
   en: The official WebKit-based web browser for GNOME with built-in tracker blocking and ad filtering
+  ar: "متصفح الويب الرسمي المبني على WebKit لبيئة GNOME مع حظر مدمج للتتبع وتصفية الإعلانات"
 description:
   zh: GNOME 桌面环境的官方 GPL-3.0 浏览器。不跟风套壳 Chromium，而是采用与苹果 Safari 同源的 WebKitGTK 引擎，默认开启智能防追踪（ITP）与内置广告拦截器，界面与 Linux 原生桌面浑然一体。
   en: Powered by WebKitGTK under GPL-3.0, GNOME Web offers an independent browser engine alternative on Linux with built-in Intelligent Tracking Prevention and content blocking.
+  ar: "يعتمد GNOME Web على WebKitGTK برخصة GPL-3.0، ويقدّم بديلاً مستقلاً لمحركات التصفح على Linux مع حماية ذكية مدمجة لمنع التتبع وحظر المحتوى."
 review:
   zh: |
     GNOME Web (Epiphany) 是 开源工具 领域中一款值得长期留存的代表作。GNOME 桌面环境的官方 GPL-3.0 浏览器。不跟风套壳 Chromium，而是采用与苹果 Safari 同源的 WebKitGTK 引擎，默认开启智能防追踪（ITP）与内置广告拦截器，界面与 Linux 原生桌面浑然一体。

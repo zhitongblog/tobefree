@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 让 AI 读写你的 Airtable 数据表
   en: Let AI read and write your Airtable bases
+  ar: "اسمح للذكاء الاصطناعي بقراءة قواعد بيانات Airtable والكتابة فيها"
 description:
   zh: 开源的 MCP 服务器，让模型检查 Airtable 表结构、读取和写入记录，把 Airtable 当轻量数据库交给 Agent 操作。需要 Airtable 个人访问令牌。
   en: An open-source MCP server that lets the model inspect Airtable schemas and read and write records, handing your Airtable bases to agents as a lightweight database. Requires an Airtable personal access token.
+  ar: "خادم MCP مفتوح المصدر يمكّن النموذج من فحص مخططات Airtable وقراءة السجلات وكتابتها، فيحول قواعد بيانات Airtable إلى قاعدة بيانات خفيفة الوزن للوكلاء. يتطلب رمز وصول شخصيًا لـ Airtable."
 review:
   zh: |
     Airtable MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。开源的 MCP 服务器，让模型检查 Airtable 表结构、读取和写入记录，把 Airtable 当轻量数据库交给 Agent 操作。需要 Airtable 个人访问令牌。

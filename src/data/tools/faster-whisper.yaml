@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "基于 CTranslate2 的 Whisper 实现，同模型更快更省显存"
   en: "A CTranslate2 Whisper implementation — same models, faster, less VRAM"
+  ar: "تنفيذ Whisper على CTranslate2 — النماذج نفسها، أسرع وبذاكرة VRAM أقل"
 description:
   zh: "用 CTranslate2 重新实现的 Whisper 推理，跑同样的模型速度更快、显存占用更低，长期是很多项目的默认后端。Python 库形态，没有图形界面。注意维护已停滞：最后一次提交是 2025 年 11 月。"
   en: "A Whisper inference stack rebuilt on CTranslate2: same models, faster, lower VRAM, and long the default backend for many projects. A Python library with no GUI. Note that maintenance has stalled, with the last commit in November 2025."
+  ar: "منظومة استدلال لنماذج Whisper أُعيد بناؤها على CTranslate2: النماذج نفسها بسرعة أكبر واستهلاك أقل لذاكرة VRAM، وظلت طويلاً الواجهة الخلفية الافتراضية لكثير من المشاريع. مكتبة Python بلا واجهة رسومية. تجدر الإشارة إلى توقف صيانتها، إذ يعود آخر تعديل برمجي إلى نوفمبر 2025."
 review:
   zh: |
     faster-whisper 快是真的快，同样的模型比原版实现省时间也省显存，很多上层项目默认接的就是它。

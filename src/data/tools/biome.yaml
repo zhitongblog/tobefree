@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 用 Rust 写的一体化前端格式化与代码检查工具，单个二进制替代 Prettier + ESLint
   en: Blazing-fast Rust all-in-one formatter and linter replacing Prettier + ESLint for JS, TS, CSS, and JSON
+  ar: "منسّق ومدقق شيفرة شامل فائق السرعة بـ Rust يحل محل Prettier وESLint لـ JS وTS وCSS وJSON"
 description:
   zh: 面向 JavaScript、TypeScript、JSX、JSON、CSS 和 GraphQL 的开源一体化代码工具链。用一个零依赖的 Rust 可执行文件同时搞定格式化和数百条 Lint 规则，运行速度比传统方案快 10～35 倍，配置仅需一份 `biome.json`。
   en: An open-source unified toolchain for JavaScript, TypeScript, JSX, JSON, CSS, and GraphQL. One fast Rust binary handles both formatting and hundreds of lint rules — 10–35x faster than Prettier + ESLint with a single `biome.json` config.
+  ar: "سلسلة أدوات موحّدة ومفتوحة المصدر لـ JavaScript وTypeScript وJSX وJSON وCSS وGraphQL. ملف تنفيذي واحد سريع مكتوب بـ Rust يتولّى التنسيق ومئات قواعد التدقيق — أسرع بـ 10 إلى 35 مرة من Prettier + ESLint بملف إعداد واحد `biome.json`."
 review:
   zh: |-
     MIT / Apache-2.0 双协议开源，GitHub 2.6 万+ 星，是前端项目摆脱「装十几个 ESLint + Prettier 冲突插件」泥潭的绝佳方案。

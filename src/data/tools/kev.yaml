@@ -34,9 +34,11 @@ badges:
 tagline:
   zh: Jared Palmer 开源的本地 Jev 决策模型平替，百毫秒内返回强类型判断
   en: Open-source local Jev decision model family by Jared Palmer for sub-100ms typed decisions
+  ar: "عائلة نماذج قرار Jev محلية مفتوحة المصدر من Jared Palmer لقرارات نمطية بأقل من 100ms"
 description:
   zh: 基于 Qwen 架构训练的开源「System 1（系统一）」类型化决策模型家族。不做冗长的逐 Token 聊天生成，只接收程序状态与结构化问题（单选、多选、打分、布尔判断），在本机极低延迟下返回校准概率与类型安全结果，完全兼容 TypeSafe AI 的 Jev 接口契约。
   en: An open-source family of System 1 typed decision models built on Qwen bases. Instead of generating chat tokens, Kev takes program state and structured questions (select, multi-select, score, boolean) and returns calibrated probabilities locally in tens of milliseconds, matching the TypeSafe Jev API contract.
+  ar: "عائلة مفتوحة المصدر من نماذج القرار النمطية System 1 المبنية على أسس Qwen. بدلًا من توليد رموز دردشة، يأخذ Kev حالة البرنامج وأسئلة منظمة (اختيار، اختيار متعدد، تقييم، قيمة منطقية) ويعيد احتمالات معايرة محليًا خلال عشرات الملي ثانية بما يطابق عقد API الخاص بـ TypeSafe Jev."
 review:
   zh: |-
     TypeSafe AI 的 Jev 把「不写废话、只做结构化毫秒级决策」的 System 1 架构带火了，但官方模型闭源且只能走云端 API。Jared Palmer 开源的 Kev 就是社区最硬核的本地平替。

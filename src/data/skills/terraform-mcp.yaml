@@ -10,20 +10,31 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [terraform, iac, 运维, 云, 官方]
-clients: [Claude, Claude Code, Cursor, VS Code, Any MCP client]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - terraform
+  - iac
+  - 运维
+  - 云
+  - 官方
+clients:
+  - Claude
+  - Claude Code
+  - Cursor
+  - VS Code
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: HashiCorp 官方 MCP，写 Terraform 时查最新 Provider 文档
   en: HashiCorp's official MCP with live Terraform Registry docs
+  ar: خادم MCP الرسمي من HashiCorp مع وثائق Terraform Registry المباشرة
 description:
-  zh: >-
-    HashiCorp 官方开源（MPL-2.0）的 MCP 服务器，让 AI 实时查询 Terraform Registry 里的 Provider、模块和资源文档，写 IaC
-    时不再凭记忆瞎编参数。查公共 Registry 无需注册，接 HCP Terraform 时才需要令牌。
-  en: >-
-    HashiCorp's official open-source (MPL-2.0) MCP server that lets AI query providers, modules and
-    resource docs in the Terraform Registry in real time, so it stops inventing arguments. Public
-    Registry lookups need no account; HCP Terraform features need a token.
+  zh: HashiCorp 官方开源（MPL-2.0）的 MCP 服务器，让 AI 实时查询 Terraform Registry 里的 Provider、模块和资源文档，写 IaC 时不再凭记忆瞎编参数。查公共 Registry 无需注册，接 HCP Terraform 时才需要令牌。
+  en: HashiCorp's official open-source (MPL-2.0) MCP server that lets AI query providers, modules and resource docs in the Terraform Registry in real time, so it stops inventing arguments. Public Registry lookups need no account; HCP Terraform features need a token.
+  ar: خادم MCP الرسمي ومفتوح المصدر (MPL-2.0) من HashiCorp، يتيح للذكاء الاصطناعي الاستعلام عن الموفّرين والوحدات ووثائق الموارد في Terraform Registry لحظياً ليتوقف عن اختلاق المعاملات. لا تتطلب استعلامات السجل العام حساباً، بينما تتطلب ميزات HCP Terraform رمزاً.
 review:
   zh: |
     Terraform MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。HashiCorp 官方开源（MPL-2.0）的 MCP 服务器，让 AI 实时查询 Terraform Registry 里的 Provider、模块和资源文档，写 IaC 时不再凭记忆瞎编参数。查公共 Registry 无需注册，接 HCP Terraform 时才需要令牌。

@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 安静无打扰的开源桌面番茄钟，自带内置任务清单与休息强制提醒
   en: A sleek, distraction-free open-source Pomodoro timer for desktop with built-in task lists
+  ar: "مؤقّت Pomodoro مفتوح المصدر وأنيق وخالٍ من المشتّتات لسطح المكتب مع قوائم مهام مدمجة"
 description:
   zh: MIT 开源的跨平台番茄工作法计时器。现在连个简单的倒计时软件都流行弹广告或收订阅费，Pomatez 完全离线、零账号、零弹窗推销，支持自定义专注/短休/长休时长、内置当前任务待办列表与全局快捷键。
   en: An MIT-licensed desktop Pomodoro timer that stays completely offline with zero account prompts or subscription nags. Includes customizable work/break intervals, a built-in task list and global shortcuts.
+  ar: "مؤقّت Pomodoro لسطح المكتب بترخيص MIT يعمل دون اتصال بالكامل دون طلبات إنشاء حساب أو إزعاجات اشتراك. يتضمن فترات عمل واستراحة قابلة للتخصيص، وقائمة مهام مدمجة، واختصارات عامة."
 review:
   zh: |
     Pomatez 是 效率与知识管理 领域中一款值得长期留存的代表作。MIT 开源的跨平台番茄工作法计时器。现在连个简单的倒计时软件都流行弹广告或收订阅费，Pomatez 完全离线、零账号、零弹窗推销，支持自定义专注/短休/长休时长、内置当前任务待办列表与全局快捷键。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 模糊的小图放大，细节是补出来的不是拉出来的
   en: Enlarge a small blurry image — detail reconstructed, not stretched
+  ar: "كبّر صورة صغيرة ضبابية — يُعاد بناء التفاصيل بدلًا من مطّها"
 description:
   zh: 用 AI 超分辨率模型放大图片的桌面工具。不是简单插值拉伸，而是由模型推断并补充细节，适合修复老照片、放大低分辨率素材、处理网上下载的小图。完全离线运行，支持批量处理，不加水印。Windows 安装包约 249 MB。
   en: A desktop tool that enlarges images with AI super-resolution models. Rather than interpolating pixels, the model infers and reconstructs detail — useful for restoring old photos, enlarging low-resolution assets and rescuing small images from the web. It runs fully offline, handles batches, and adds no watermark. The Windows installer is about 249 MB.
+  ar: "أداة لسطح المكتب تكبّر الصور باستخدام نماذج الذكاء الاصطناعي للدقة الفائقة. بدلًا من استيفاء البكسلات، يستنتج النموذج التفاصيل ويعيد بناءها — مفيدة لترميم الصور القديمة، وتكبير الأصول منخفضة الدقة، وإنقاذ الصور الصغيرة من الويب. تعمل بالكامل دون إنترنت، وتعالج الدفعات، ولا تضيف أي علامة مائية. يبلغ حجم مثبّت Windows نحو 249 ميجابايت."
 review:
   zh: |
     在线图片放大服务的套路很统一：免费额度几张、放大到 2 倍要注册、

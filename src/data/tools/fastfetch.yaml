@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 用纯 C 语言重写的极速系统信息展示工具，Neofetch 停更后的标准继承者
   en: A maintained, feature-rich and blazingly fast system information tool written in C
+  ar: "أداة معلومات نظام نشطة الصيانة وغنية بالمزايا وفائقة السرعة مكتوبة بلغة C"
 description:
   zh: 在老牌工具 Neofetch 归档停更后成为社区标准的系统软硬件信息概览工具。由纯 C 语言编写，把原本需要几百毫秒的 Shell 脚本检测压缩到十几毫秒内完成，一眼列出操作系统、内核、显示器分辨率、CPU/GPU、内存与本地 IP。
   en: The community-standard successor to Neofetch, written primarily in C for instantaneous execution. Prints OS, kernel, uptime, display resolution, CPU, GPU, memory, disk and local IP alongside ASCII distro logos in milliseconds.
+  ar: "الخليفة المعتمد مجتمعياً لـ Neofetch، ومكتوب أساساً بلغة C لتنفيذ لحظي. يعرض النظام والنواة ومدة التشغيل ودقة الشاشة والمعالج وبطاقة الرسوميات والذاكرة والقرص وعنوان IP المحلي مع شعارات ASCII للتوزيعات في أجزاء من الثانية."
 review:
   zh: |
     Fastfetch 是 开源工具 领域中一款值得长期留存的代表作。在老牌工具 Neofetch 归档停更后成为社区标准的系统软硬件信息概览工具。由纯 C 语言编写，把原本需要几百毫秒的 Shell 脚本检测压缩到十几毫秒内完成，一眼列出操作系统、内核、显示器分辨率、CPU/GPU、内存与本地 IP。

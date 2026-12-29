@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 做过商业动画长片的专业二维动画软件，开源免费
   en: Professional 2D animation software used on feature films, free and open
+  ar: "برنامج احترافي للرسوم المتحركة ثنائية الأبعاد استُخدم في أفلام سينمائية، مجاني ومفتوح المصدر"
 description:
   zh: 专业二维动画制作软件。支持手绘逐帧、扫描纸稿上色、骨骼变形、特效合成和多层摄影表（xsheet）。由意大利 Digital Video 开发，日本 Dwango 在 2016 年将其开源，此前的商业版本曾用于多部动画长片制作。
   en: Professional 2D animation software supporting frame-by-frame drawing, scanning and coloring paper artwork, skeletal deformation, effects compositing and a multi-layer exposure sheet. Developed by Italy's Digital Video and open-sourced by Japan's Dwango in 2016, its commercial predecessor was used in the production of several animated feature films.
+  ar: "برنامج احترافي للرسوم المتحركة ثنائية الأبعاد يدعم الرسم إطارًا بإطار، ومسح الأعمال الورقية وتلوينها، وتشويه الهياكل العظمية، وتركيب المؤثرات، وورقة التعريض متعددة الطبقات. طوّرته شركة Digital Video الإيطالية وفتحت شركة Dwango اليابانية مصدره عام 2016، وقد استُخدمت نسخته التجارية السابقة في إنتاج عدة أفلام رسوم متحركة سينمائية."
 review:
   zh: |
     这个软件的来历值得先说：它的前身 Toonz 是意大利 Digital Video 开发的商业动画软件，

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 把七个游戏平台的库合成一个
   en: Seven game launchers, one library
+  ar: "سبعة مشغّلات ألعاب في مكتبة واحدة"
 description:
   zh: 开源的游戏库管理器。把 Steam、Epic、GOG、育碧、EA、战网、Xbox 以及模拟器和本地安装的游戏统一到一个界面里，自动抓取封面、简介和游玩时长。带手柄操作的全屏模式，可以当客厅主机界面用。Windows 安装包约 140 MB。
   en: An open-source game library manager. It unifies Steam, Epic, GOG, Ubisoft, EA, Battle.net and Xbox alongside emulators and locally installed games into one interface, pulling in cover art, descriptions and playtime automatically. A controller-driven fullscreen mode turns a PC into a living-room console. The Windows installer is about 140 MB.
+  ar: "مدير مكتبات ألعاب مفتوح المصدر يوحّد Steam وEpic وGOG وUbisoft وEA وBattle.net وXbox إلى جانب المحاكيات والألعاب المثبتة محليًا في واجهة واحدة، ويجلب الأغلفة والأوصاف وساعات اللعب تلقائيًا. يحوّل وضع ملء الشاشة المخصّص ليد التحكم حاسوبك إلى منصة ألعاب لغرفة المعيشة. يبلغ حجم مثبّت Windows نحو 140 MB."
 review:
   zh: |
     现在买游戏的代价之一是电脑上装了七个启动器，每个都开机自启、每个都要更新、

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 让九十年代的冒险游戏在今天的系统上跑起来
   en: Keeps 1990s adventure games running on today's systems
+  ar: "يُبقي ألعاب المغامرات من التسعينيات قيد التشغيل على أنظمة اليوم"
 description:
   zh: 把上百款经典冒险解谜游戏的引擎重新实现了一遍，让原本只能在 DOS 或早期 Windows 上运行的游戏，直接跑在现代的 Windows、macOS、Linux、手机和掌机上。你提供游戏的原始数据文件，它负责让它们跑起来。
   en: A reimplementation of the engines behind hundreds of classic adventure games, so titles that only ever ran on DOS or early Windows now run on modern Windows, macOS, Linux, phones and handhelds. You supply the original game data files; it supplies the engine.
+  ar: "إعادة تنفيذ للمحرّكات التي تقف خلف مئات ألعاب المغامرات الكلاسيكية، بحيث تعمل العناوين التي لم تكن تعمل إلا على DOS أو Windows المبكر الآن على Windows وmacOS وLinux والهواتف والأجهزة المحمولة الحديثة. أنت توفّر ملفات بيانات اللعبة الأصلية، وهو يوفّر المحرّك."
 review:
   zh: |
     ScummVM 做的事和模拟器不太一样。模拟器是模拟一台硬件，

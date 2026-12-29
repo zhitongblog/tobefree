@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 开源相机存储卡多盘同步备份工具，默认逐文件 SHA-256 校验
   en: Open-source multi-drive camera-card backup tool with SHA-256 verification
+  ar: "أداة مفتوحة المصدر لنسخ بطاقات الكاميرا احتياطيًا إلى عدة أقراص مع تحقق SHA-256"
 description:
   zh: MIT 协议开源的 macOS 与 iOS/iPadOS 备份工具，可将相机存储卡或文件夹同时复制到多个硬盘，默认读取每个副本进行 SHA-256 校验，并支持生成 ASC MHL 清单、传输队列与校验报告。完全离线运行，无广告、无追踪、无需注册。
   en: MIT-licensed backup app for macOS, iPhone and iPad that copies camera cards or folders to multiple drives simultaneously, verifies every copy with SHA-256 by default, creates ASC MHL inventories, queues transfers and exports reports. Works offline with no ads, tracking or account.
+  ar: "تطبيق نسخ احتياطي بترخيص MIT لأنظمة macOS وiPhone وiPad ينسخ بطاقات الكاميرا أو المجلدات إلى عدة أقراص في آنٍ واحد، ويتحقق من كل نسخة باستخدام SHA-256 افتراضيًا، وينشئ قوائم ASC MHL، ويدير طوابير النقل، ويصدّر التقارير. يعمل دون اتصال وبلا إعلانات أو تتبّع أو حساب."
 review:
   zh: |-
     摄影与视频拍摄现场最怕的就是导卡丢片。市面上专业的 DIT 校验拷贝软件大多价格昂贵，而 BitMatch 用 MIT 协议完全免费开源。

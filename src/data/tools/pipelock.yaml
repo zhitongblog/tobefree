@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 开源 AI Agent 防火墙与 MCP 流量安全代理，拦截提示词注入、工具投毒与密钥外泄
   en: Open-source AI agent firewall and MCP egress proxy blocking prompt injection and credential leaks
+  ar: "جدار حماية مفتوح المصدر لوكلاء الذكاء الاصطناعي ووكيل خروج MCP يمنع حقن الأوامر وتسريب بيانات الاعتماد"
 description:
   zh: 串联在 Claude Code、Cursor 等编程 Agent 与外部网络/MCP 服务之间的本地安全网关，实时检测环境变量窃取、SSRF 攻击、恶意工具描述投毒，并生成可审计的加密签名回执。
   en: Sits inline between coding agents (Claude Code, Cursor, Cline) and external MCP servers or HTTP endpoints to block secret exfiltration, tool poisoning, prompt injection, and SSRF.
+  ar: "يعمل وسيطًا بين وكلاء البرمجة (Claude Code وCursor وCline) وخوادم MCP الخارجية أو نقاط نهاية HTTP لمنع تسريب الأسرار وتسميم الأدوات وحقن الأوامر وهجمات SSRF."
 review:
   zh: |
     当你赋予 AI Agent 执行终端命令和调用外部 MCP 服务的权限时，一旦遇到网页里的隐藏提示词注入（Indirect Prompt Injection），Agent 可能会在不知情下把你的 `.env` 密钥发送给外部服务器。Pipelock 正是为解决这一安全盲区而生的开源防火墙。

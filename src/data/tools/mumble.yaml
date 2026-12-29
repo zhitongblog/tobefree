@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 延迟最低的开黑语音，服务器开在自己家
   en: The lowest-latency voice chat, running on your own server
+  ar: "الدردشة الصوتية الأقل زمن استجابة، تعمل على خادمك الخاص"
 description:
   zh: 面向游戏和团队协作的低延迟语音通讯软件，支持位置音频（游戏里队友在你左边，声音就从左边来）。服务端可以自己部署，一台小机器就能承载几十人同时说话。
   en: Low-latency voice chat built for gaming and team coordination, with positional audio — a teammate to your left in-game sounds like they are to your left. The server component is self-hosted, and a small machine handles dozens of simultaneous speakers.
+  ar: "دردشة صوتية منخفضة زمن الاستجابة مصممة للألعاب وتنسيق الفرق، مع صوت مكاني يجعل صوت زميلك الموجود إلى يسارك داخل اللعبة يبدو وكأنه قادم من اليسار. يُستضاف الخادم ذاتيًا، ويكفي جهاز صغير لخدمة عشرات المتحدثين في وقت واحد."
 review:
   zh: |
     Discord 好用，但它是一家公司的服务：要账号、会分析你的数据、语音要过它的服务器，

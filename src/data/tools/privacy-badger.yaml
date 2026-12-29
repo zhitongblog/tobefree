@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 不靠名单，自己观察谁在跨站跟踪你
   en: No blocklists — it watches which trackers follow you across sites
+  ar: "بلا قوائم حجب — يراقب المتعقّبات التي تلاحقك عبر المواقع"
 description:
   zh: 电子前哨基金会（EFF）出品的反追踪浏览器扩展。它不使用预设的拦截名单，而是在你浏览的过程中自己观察：哪个第三方域名在多个不相关的网站上重复出现并读取标识，就自动开始拦截它。支持 Chrome、Firefox、Edge 和 Opera。
   en: "An anti-tracking browser extension from the Electronic Frontier Foundation. Instead of using a predefined blocklist, it observes as you browse: any third-party domain that appears across multiple unrelated sites while reading identifiers gets blocked automatically. Available for Chrome, Firefox, Edge and Opera."
+  ar: "إضافة متصفح لمكافحة التتبّع من مؤسسة Electronic Frontier Foundation. بدلًا من الاعتماد على قائمة حجب مسبقة، تراقب أثناء تصفحك: فأي نطاق طرف ثالث يظهر عبر عدة مواقع غير مرتبطة وهو يقرأ المعرّفات يُحجب تلقائيًا. متوفرة لـ Chrome وFirefox وEdge وOpera."
 review:
   zh: |
     uBlock Origin 的工作方式是靠名单——社区维护一份巨大的广告和追踪器域名列表，

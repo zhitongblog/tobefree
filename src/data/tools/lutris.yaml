@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 在 Linux 上把 Windows 游戏跑起来，配置脚本社区帮你写好了
   en: Runs Windows games on Linux, with the configuration scripts already written
+  ar: "يشغّل ألعاب Windows على Linux مع نصوص إعداد جاهزة مسبقًا"
 description:
   zh: Linux 上的游戏管理器与启动器。统一管理 Steam、GOG、Epic、模拟器和 Wine 运行的 Windows 游戏，社区维护的安装脚本会自动配好对应游戏需要的 Wine 版本、依赖库和启动参数，不用自己摸索。
   en: A game manager and launcher for Linux. It brings Steam, GOG, Epic, emulators and Wine-run Windows games under one library, and community-maintained install scripts set up the right Wine build, dependencies and launch options for each game so you do not have to work it out.
+  ar: "مدير ومُشغّل ألعاب لنظام Linux. يجمع ألعاب Steam وGOG وEpic والمحاكيات وألعاب Windows التي تعمل عبر Wine في مكتبة واحدة، وتتولى نصوص التثبيت التي يديرها المجتمع إعداد نسخة Wine المناسبة والاعتماديات وخيارات التشغيل لكل لعبة دون عناء."
 review:
   zh: |
     GPL-3.0 协议，1.02 万颗星。

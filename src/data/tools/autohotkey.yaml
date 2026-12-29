@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 把任何重复操作绑到一个快捷键上
   en: Bind any repetitive task to a single hotkey
+  ar: "اربط أي مهمة متكررة باختصار لوحة مفاتيح واحد"
 description:
   zh: Windows 上的自动化脚本语言。可以重映射键盘和鼠标、定义全局快捷键、自动填表、批量操作窗口、把一串繁琐步骤压缩成一次按键。脚本能编译成独立 exe 分发。安装包约 3 MB。
   en: An automation scripting language for Windows. Remap keys and mouse buttons, define global hotkeys, fill forms automatically, manipulate windows in bulk, and compress a tedious sequence of steps into one keystroke. Scripts can be compiled into standalone executables. The installer is about 3 MB.
+  ar: "لغة برمجة نصية للأتمتة على Windows. أعد تعيين الأزرار ومفاتيح الفأرة، وعرّف اختصارات عامة، واملأ النماذج تلقائيًا، وتحكّم في النوافذ دفعة واحدة، واختصر سلسلة مملة من الخطوات في ضغطة زر واحدة. يمكن ترجمة البرامج النصية إلى ملفات تنفيذية مستقلة. يبلغ حجم المثبّت نحو 3 MB."
 review:
   zh: |
     每天要点同样的五个按钮、每次都要把某段话复制粘贴到三个地方、

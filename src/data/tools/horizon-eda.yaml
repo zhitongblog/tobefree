@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 从零现代设计的开源电子电路原理图与 PCB 布局软件，内置严谨的元器件库与 3D 预览
   en: Modern free and open-source Electronic Design Automation package for schematic capture and PCB layout
+  ar: "حزمة أتمتة تصميم إلكتروني (EDA) حديثة وحرة ومفتوحة المصدر لرسم المخططات وتصميم لوحات PCB"
 description:
   zh: GPL-3.0 开源的现代电子设计自动化（EDA）套件。吸收了商业软件在元器件封装管理上的精髓（明确区分实体器件、逻辑符号与焊盘封装），集成 KiCad 的交互式推挤布线器、实时设计规则检查（DRC）以及极速的 OpenGL 3D 电路板预览。
   en: A modern GPL-3.0 EDA package featuring unified library management from symbol to 3D package, an interactive push-and-shove router, live DRC checks and hardware-accelerated 3D board previews.
+  ar: "حزمة EDA حديثة برخصة GPL-3.0 تتميز بإدارة مكتبات موحدة من الرمز إلى الحزمة ثلاثية الأبعاد، وموجّه تفاعلي بنمط الدفع والإزاحة، وفحوصات DRC مباشرة، ومعاينات ثلاثية الأبعاد للوحات مسرّعة عتاديًا."
 review:
   zh: |
     Horizon EDA 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的现代电子设计自动化（EDA）套件。吸收了商业软件在元器件封装管理上的精髓（明确区分实体器件、逻辑符号与焊盘封装），集成 KiCad 的交互式推挤布线器、实时设计规则检查（DRC）以及极速的 OpenGL 3D 电路板预览。

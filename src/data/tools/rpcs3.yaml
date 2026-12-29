@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: PS3 游戏搬到电脑上跑，还能调高分辨率、解锁帧率
   en: PS3 games on a PC, at higher resolutions and unlocked frame rates
+  ar: "ألعاب PS3 على الحاسوب بدقات أعلى ومعدلات إطارات مفتوحة"
 description:
   zh: 开源的 PlayStation 3 模拟器和调试器，C++ 编写，支持 Windows、Linux、macOS 和 FreeBSD。可以把原本多为 720P 的 PS3 游戏以更高内部分辨率渲染，支持帧率解锁补丁和即时存档。固件从索尼官网下载，游戏需要从自己的光盘或主机转储。
   en: An open-source PlayStation 3 emulator and debugger written in C++, running on Windows, Linux, macOS and FreeBSD. PS3 games, mostly 720p originally, can be rendered at higher internal resolutions, with frame-rate unlock patches and save states. The firmware comes from Sony's own site, and games must be dumped from your own discs or console.
+  ar: "محاكي ومصحّح أخطاء PlayStation 3 مفتوح المصدر مكتوب بلغة C++، يعمل على Windows وLinux وmacOS وFreeBSD. يمكن تصيير ألعاب PS3 — ومعظمها بدقة 720p أصلًا — بدقات داخلية أعلى مع رقع فتح معدل الإطارات وحفظ الحالة. يُجلب البرنامج الثابت من موقع Sony الرسمي، ويجب استخراج الألعاب من أقراصك أو جهازك الخاص."
 review:
   zh: |
     GPL-2.0-only 协议，截至 2026 年 9 月 19,853 颗星，提交数超过两万次。

@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 把 Claude Code 变成一整支软件团队
   en: Turn Claude Code into a whole software team
+  ar: "حوّل Claude Code إلى فريق برمجيات متكامل"
 description:
   zh: Garry Tan 开源的 Claude Code 技能框架，用 23 个斜杠命令覆盖规划、设计、工程评审、QA、安全与发布，把单人开发组织成有结构交接的"虚拟团队"。GitHub 上 10 万+ star。
   en: Garry Tan's open-source Claude Code skills framework — 23 slash-command skills covering planning, design, engineering review, QA, security and release, turning a solo developer into a structured "virtual team". 100k+ GitHub stars.
+  ar: "إطار مهارات مفتوح المصدر لـ Claude Code من Garry Tan يضم 23 مهارة بأوامر سلاش تغطي التخطيط والتصميم والمراجعة الهندسية وضمان الجودة والأمن والإصدار، ليحوّل المطور الفردي إلى «فريق افتراضي» منظم. يتجاوز 100 ألف نجمة على GitHub."
 review:
   zh: |
     gstack 是眼下最火的 Claude Code 技能框架之一。它不是又一堆散装 prompt，而是把"一家创业公司真正要做的事"

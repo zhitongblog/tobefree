@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 给 Agent 一个为 AI 而生的语义网页搜索
   en: Give agents a semantic web search built for AI
+  ar: "امنح الوكلاء بحث ويب دلاليًا مصممًا خصيصًا للذكاء الاصطناعي"
 description:
   zh: Exa 官方的 MCP 服务器，基于神经语义搜索引擎，为 Agent 提供网页搜索、内容抓取、公司与人物调研，以及深度研究工作流，结果面向 LLM 优化。需要免费 API Key。
   en: Exa's official MCP server backed by a neural, semantic search engine, giving agents web search, content crawling, company and people research, and deep-research workflows, with results optimized for LLMs. Requires a free API key.
+  ar: "خادم MCP الرسمي من Exa المدعوم بمحرك بحث عصبي دلالي، يزود الوكلاء بالبحث على الويب، والزحف إلى المحتوى، والبحث عن الشركات والأشخاص، وسير عمل البحث العميق بنتائج محسّنة لنماذج LLM. يتطلب مفتاح API مجانيًا."
 review:
   zh: |
     Exa 不是传统的关键词搜索，而是为 AI 打造的神经语义搜索引擎——你用自然语言描述想找什么，它就能理解意图、返回真正相关的结果，而不是一堆 SEO 垃圾。对于需要做资料调研、追踪最新信息的 Agent，这种「按意思搜」的能力往往比关键词匹配靠谱得多。

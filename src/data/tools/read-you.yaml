@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 颜值极高的 Material You 风格 Android 开源 RSS 阅读器，支持离线全文与 FreshRSS 同步
   en: Clean Material You open-source Android RSS reader with offline full-text parsing and FreshRSS/Fever sync
+  ar: "قارئ خلاصات RSS أنيق ومفتوح المصدر لأندرويد بتصميم Material You مع قراءة النص الكامل دون اتصال ومزامنة FreshRSS/Fever"
 description:
   zh: 遵循 Material You 设计语言的开源 Android RSS 阅读器。不强制依赖云账号即可直接导入 OPML 本地订阅，支持一键抓取文章全文离线阅读、自定义字体排版，也兼容 FreshRSS、Miniflux、Fever、Google Reader API 同步。
   en: An open-source Android RSS reader crafted in Material You style. Works completely standalone with local OPML import and offline full-text extraction, or connects to self-hosted FreshRSS, Miniflux, Fever, and Google Reader API servers.
+  ar: "قارئ RSS مفتوح المصدر لأندرويد مصمّم بأسلوب Material You. يعمل بشكل مستقل تمامًا مع استيراد OPML محلي واستخلاص النص الكامل دون اتصال، أو يتصل بخوادم FreshRSS وMiniflux وFever وGoogle Reader API المستضافة ذاتيًا."
 review:
   zh: |-
     GPL-3.0 协议开源，GitHub 7700+ 星，在 F-Droid 上就能直接安装的 Android 开源阅读器颜值担当。

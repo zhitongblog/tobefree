@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 完整的办公套件，兼容 Office 文档，永久免费
   en: A complete office suite, Office-compatible, free forever
+  ar: "حزمة مكتبية كاملة متوافقة مع Office ومجانية إلى الأبد"
 description:
   zh: 文字、表格、演示、绘图、公式、数据库六大组件齐全，能打开和保存 Word / Excel / PowerPoint 格式。
   en: Writer, Calc, Impress, Draw, Math and Base — a full six-app suite that opens and saves Word / Excel / PowerPoint files.
+  ar: "Writer وCalc وImpress وDraw وMath وBase — حزمة كاملة من ستة تطبيقات تفتح وتحفظ ملفات Word / Excel / PowerPoint."
 review:
   zh: |
     对绝大多数人来说，办公软件的需求就是"打开、编辑、保存一份文档"，而这件事本不该每年付费。LibreOffice

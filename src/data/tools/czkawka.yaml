@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 找出重复文件、相似照片和一堆没用的垃圾
   en: Finds duplicate files, near-identical photos and assorted junk
+  ar: "يكتشف الملفات المكررة والصور شبه المتطابقة ومختلف الملفات غير المرغوب فيها"
 description:
   zh: 用 Rust 写的重复文件与垃圾文件清理工具。除了按内容找完全相同的文件，还能找**视觉相似**的图片、听感相似的音乐、相似的视频，以及空文件夹、空文件、临时文件、体积异常的大文件和损坏的文件。
   en: A duplicate and junk file finder written in Rust. Beyond byte-identical duplicates it finds **visually similar** images, acoustically similar music and similar videos, plus empty folders, empty files, temporary files, unusually large files and broken files.
+  ar: "أداة مكتوبة بلغة Rust للعثور على الملفات المكررة وغير المرغوب فيها. وإلى جانب التكرارات المتطابقة بايت ببايت، تكتشف الصور **المتشابهة بصرياً** والمقاطع الصوتية المتشابهة سمعياً ومقاطع الفيديو المتشابهة، فضلاً عن المجلدات الفارغة والملفات الفارغة والمؤقتة والكبيرة بشكل غير معتاد والتالفة."
 review:
   zh: |
     硬盘里的重复文件是慢慢长出来的：同一批照片从手机导了两次、

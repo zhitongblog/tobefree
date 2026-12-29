@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 装在主力电脑上，把画面串给 Moonlight
   en: Runs on your gaming PC and streams to Moonlight
+  ar: "يعمل على حاسوب الألعاب الخاص بك ويبثّ إلى Moonlight"
 description:
   zh: 游戏串流的主机端服务，与 Moonlight 客户端配对使用。把电脑的画面和声音编码后串流出去，接收手柄和鼠标键盘的输入。支持 NVIDIA、AMD 和 Intel 显卡的硬件编码，取代了英伟达已停用的 GameStream。
   en: The host-side service for game streaming, paired with the Moonlight client. It encodes your computer's video and audio, streams them out and accepts controller, mouse and keyboard input in return. Hardware encoding works on NVIDIA, AMD and Intel graphics, replacing NVIDIA's discontinued GameStream.
+  ar: "خدمة الخادم المضيفة لبث الألعاب، تعمل بالتكامل مع عميل Moonlight. ترمّز الفيديو والصوت من حاسوبك وتبثهما، وتستقبل في المقابل أوامر يد التحكم والفأرة ولوحة المفاتيح. يعمل الترميز العتادي على بطاقات NVIDIA وAMD وIntel، ليكون بديلًا عن خدمة GameStream المتوقفة من NVIDIA."
 review:
   zh: |
     这一条是 Moonlight 的另一半。Moonlight 是客户端——

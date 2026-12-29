@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 用网页点几下配好反向代理和证书，不碰 Nginx 配置文件
   en: Reverse proxies and certificates set up by clicking, without touching an Nginx config
+  ar: "إعداد الوكلاء العكسيين والشهادات بنقرات بسيطة دون لمس ملفات إعداد Nginx"
 description:
   zh: 给 Nginx 套了一层网页管理界面。在浏览器里填域名和后端地址就能建反向代理，一键申请 Let's Encrypt 证书并自动续期，还能加访问控制列表、HTTP 基本认证和自定义 Nginx 片段。用 Docker 部署，一个 compose 文件起来。
   en: A web interface on top of Nginx. Create a reverse proxy by typing a domain and a backend address in the browser, request a Let's Encrypt certificate with one click and have it renew automatically, and add access control lists, HTTP basic auth or custom Nginx snippets. It deploys as Docker with a single compose file.
+  ar: "واجهة ويب فوق Nginx. أنشئ وكيلًا عكسيًا بإدخال اسم النطاق وعنوان الخادم الخلفي في المتصفح، واطلب شهادة Let's Encrypt بنقرة واحدة مع تجديد تلقائي، وأضف قوائم التحكم بالوصول أو مصادقة HTTP الأساسية أو مقاطع Nginx مخصصة. يُنشر عبر Docker بملف compose واحد."
 review:
   zh: |
     MIT 协议，3.42 万颗星。

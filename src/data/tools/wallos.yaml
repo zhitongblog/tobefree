@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 把所有自动续费列在一张表上，扣款前提醒你
   en: Every auto-renewal on one list, with a reminder before each charge
+  ar: "كل تجديد تلقائي في قائمة واحدة، مع تذكير قبل كل عملية سحب"
 description:
   zh: 自建的订阅管理工具。录入各种会员、云服务、软件订阅的价格和周期，它算出每月总支出、列出下次扣款日，按分类、付款方式和家庭成员统计，到期前通过邮件、Telegram、Discord、Gotify、Pushover 或 Webhook 提醒。一条 Docker 命令就能跑起来，界面有简体和繁体中文。
   en: A self-hosted subscription tracker. Enter the price and cycle of every membership, cloud service and software plan, and it works out your monthly total, lists upcoming charge dates, breaks spending down by category, payment method and household member, and sends reminders before renewals by email, Telegram, Discord, Gotify, Pushover or webhook. One Docker command gets it running, and the interface includes Simplified and Traditional Chinese.
+  ar: "متتبّع اشتراكات مستضاف ذاتيًا. أدخل سعر كل عضوية وخدمة سحابية وخطة برمجية ودورتها الزمنية، فيحسب إجماليك الشهري، ويعرض تواريخ السحب القادمة، ويصنّف الإنفاق حسب الفئة وطريقة الدفع وأفراد الأسرة، ويرسل تذكيرات قبل التجديد عبر البريد الإلكتروني أو Telegram أو Discord أو Gotify أو Pushover أو webhook. أمر Docker واحد يشغّله، وتدعم الواجهة اللغتين الصينية المبسّطة والتقليدية."
 review:
   zh: |
     GPL-3.0 协议，8,574 颗星。最新的 v5.8.1 发布于 2026 年 9 月 18 日。

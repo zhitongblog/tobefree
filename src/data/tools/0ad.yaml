@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 开源的古代即时战略，玩法接近《帝国时代》
   en: An open-source ancient-warfare RTS in the spirit of Age of Empires
+  ar: "لعبة استراتيجية في الوقت الفعلي مفتوحة المصدر عن حروب العصور القديمة بروح Age of Empires"
 description:
   zh: Wildfire Games 志愿者团队做的免费即时战略游戏，背景是古代文明之间的战争。采集资源、建城、造兵、升级时代，玩法和《帝国时代》同一路。有 15 个可玩文明、单人对战 AI、局域网和在线大厅。代码 GPL，美术素材 CC-BY-SA。
   en: A free real-time strategy game from the volunteer team at Wildfire Games, set among the wars of ancient civilizations. Gather resources, build a city, train an army and advance through phases, in the same vein as Age of Empires. It has 15 playable civilizations, AI opponents, LAN play and an online lobby. Code is GPL, art is CC-BY-SA.
+  ar: "لعبة استراتيجية مجانية في الوقت الفعلي من فريق المتطوعين في Wildfire Games، تدور أحداثها في حروب الحضارات القديمة. اجمع الموارد، وابنِ مدينة، ودرّب جيشًا، وتقدّم عبر المراحل بأسلوب يشبه Age of Empires. تضم 15 حضارة قابلة للعب، وخصومًا بالذكاء الاصطناعي، ولعبًا عبر الشبكة المحلية LAN، وغرفة لعب عبر الإنترنت. الشيفرة بترخيص GPL، والرسوميات بترخيص CC-BY-SA."
 review:
   zh: |
     代码 GPL-2.0-or-later，美术、音效和文档 CC-BY-SA 3.0。

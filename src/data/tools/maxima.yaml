@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 脱胎于麻省理工学院 MACSYMA 的开源符号计算系统，免费做微积分推导与方程求解
   en: Open-source computer algebra system descended from MIT’s MACSYMA for symbolic math and calculus
+  ar: "نظام جبر حاسوبي مفتوح المصدر منحدِر من MACSYMA من MIT للرياضيات الرمزية والتفاضل والتكامل"
 description:
   zh: 源自 MIT 传奇计算机代数系统 MACSYMA 的 GPL 开源数学软件（通常自带图形界面 wxMaxima）。不同于只算浮点数的计算器，Maxima 擅长符号代数：求不定积分、泰勒展开、解微分方程、矩阵特征值推导与三维函数绘图，是 Mathematica 与 Maple 的轻量离线平替。
   en: A GPL-2.0 Computer Algebra System (bundled with the wxMaxima GUI) capable of symbolic differentiation, integration, Taylor series, Laplace transforms, ordinary differential equations and 2D/3D plotting offline.
+  ar: "نظام جبر حاسوبي برخصة GPL-2.0 (مرفق بواجهة wxMaxima الرسومية) قادر على تنفيذ التفاضل والتكامل الرمزي ومتسلسلات تايلور وتحويلات لابلاس والمعادلات التفاضلية العادية والرسم ثنائي وثلاثي الأبعاد دون اتصال بالإنترنت."
 review:
   zh: |
     Maxima 是 开源工具 领域中一款值得长期留存的代表作。源自 MIT 传奇计算机代数系统 MACSYMA 的 GPL 开源数学软件（通常自带图形界面 wxMaxima）。不同于只算浮点数的计算器，Maxima 擅长符号代数：求不定积分、泰勒展开、解微分方程、矩阵特征值推导与三维函数绘图，是 Mathematica 与 Maple 的轻量离线平替。

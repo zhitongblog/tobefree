@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Rust 编写的极速多频道模糊搜索 TUI，把 Neovim Telescope 体验带到任意终端
   en: Blazing-fast, extensible fuzzy finder TUI written in Rust with customizable TOML channels
+  ar: "أداة بحث تقريبي (Fuzzy Finder) فائقة السرعة وقابلة للتوسعة بواجهة طرفية TUI مكتوبة بلغة Rust مع قنوات TOML مخصصة"
 description:
   zh: 底层采用 Helix 编辑器的 Nucleo 异步匹配引擎，内置文件、文本内容、Git 分支/日志、环境变量、Docker 容器等「频道（Channels）」，并支持用几行 TOML 自定义专属搜索面板。
   en: Powered by the Nucleo异步 matching engine from Helix, Television lets you fuzzy-search files, git logs, env vars, Docker containers, and custom TOML-defined channels with rich syntax-highlighted previews.
+  ar: "يعتمد على محرك المطابقة غير المتزامن Nucleo من Helix، ويتيح لك Television البحث التقريبي عن الملفات وسجلات git ومتغيرات البيئة وحاويات Docker وقنوات TOML المخصصة مع معاينات غنية بتلوين الشيفرة."
 review:
   zh: |
     如果你喜欢 Neovim 里 Telescope 插件那种「左边模糊筛选、右边实时代码高亮预览」的丝滑感，Television (tv) 直接把它变成了一个独立通用的终端工具。

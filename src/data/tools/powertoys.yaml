@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-signup, offline]
 tagline:
   zh: 微软官方出品的 Windows 高手工具箱
   en: Microsoft's official power-user toolbox for Windows
+  ar: "مجموعة الأدوات الرسمية من Microsoft للمستخدمين المحترفين على Windows"
 description:
   zh: 一整套系统增强小工具集合，包含 FancyZones 窗口管理、批量重命名、颜色选择器、命令面板等 25+ 实用功能。微软亲自开源，完全免费。
   en: A whole suite of system utilities in one app — FancyZones window management, PowerRename, Color Picker, Command Palette and 25+ more. Open sourced by Microsoft itself, completely free.
+  ar: "باقة متكاملة من أدوات النظام في تطبيق واحد — إدارة النوافذ FancyZones وPowerRename ومنتقي الألوان ولوحة الأوامر وأكثر من 25 أداة أخرى. مفتوحة المصدر من Microsoft نفسها ومجانية بالكامل."
 review:
   zh: |
     PowerToys 是 Windows 用户体验的官方补丁。微软把那些系统里"本该有却没有"的功能——网格化窗口布局、批量正则改名、屏幕取色、快捷启动器——打包成一个开源应用，且更新极其活跃。

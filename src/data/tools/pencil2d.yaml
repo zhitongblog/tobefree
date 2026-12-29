@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 最容易上手的手绘动画软件，打开就能画
   en: The easiest hand-drawn animation tool — open it and draw
+  ar: "أسهل أداة للرسوم المتحركة المرسومة يدويًا — افتحها وابدأ الرسم"
 description:
   zh: 轻量的二维手绘动画软件。界面极简，时间轴加洋葱皮，位图和矢量图层可以混用，画完直接导出 GIF、MP4 或图片序列。适合逐帧手绘动画入门和小型创作。
   en: Lightweight 2D hand-drawn animation software. A minimal interface with a timeline and onion skinning, mixing bitmap and vector layers, exporting directly to GIF, MP4 or image sequences. Well suited to learning frame-by-frame animation and to small projects.
+  ar: "برنامج خفيف للرسوم المتحركة ثنائية الأبعاد المرسومة يدويًا. واجهة بسيطة تضم خطًا زمنيًا وتقنية قشرة البصل (onion skinning)، مع دمج الطبقات النقطية والمتجهة، والتصدير مباشرةً إلى GIF أو MP4 أو تسلسلات صور. مناسب جدًا لتعلّم التحريك إطارًا بإطار وللمشاريع الصغيرة."
 review:
   zh: |
     想让一个小人动起来，多数动画软件的第一道坎不是画技，是软件本身——

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 在整个代码库里搜一个字符串，几十毫秒出结果
   en: Search a whole codebase for a string in tens of milliseconds
+  ar: "ابحث عن نص في قاعدة شيفرة كاملة خلال عشرات المللي ثانية"
 description:
   zh: 用 Rust 写的递归文本搜索工具，默认跳过 .gitignore 里的路径、二进制文件和隐藏目录，所以在真实项目里比 grep -r 快一到两个数量级。支持 Unicode、多行匹配、按文件类型过滤，是 VS Code 全局搜索的底层实现。
   en: A recursive text search tool written in Rust that skips paths listed in .gitignore, binary files and hidden directories by default, which makes it one to two orders of magnitude faster than grep -r on a real project. It supports Unicode, multiline matching and filtering by file type, and is what powers VS Code's global search underneath.
+  ar: "أداة بحث نصي متكرر مكتوبة بلغة Rust تتخطى افتراضيًا المسارات المدرجة في .gitignore والملفات الثنائية والمجلدات المخفية، ما يجعلها أسرع بمرتبة أو مرتبتين من grep -r في المشاريع الحقيقية. تدعم Unicode والمطابقة متعددة الأسطر والتصفية حسب نوع الملف، وهي المحرّك الذي يشغّل البحث الشامل في VS Code."
 review:
   zh: |
     Unlicense 与 MIT 双协议，6.8 万颗星。

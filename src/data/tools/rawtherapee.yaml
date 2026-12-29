@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费开源的强大 RAW 照片冲洗程序
   en: A powerful, free and open-source RAW photo developer
+  ar: "مطوّر صور RAW قوي ومجاني ومفتوح المصدر"
 description:
   zh: 跨平台的 RAW 冲洗工具，采用 32 位浮点无损处理引擎，提供先进的去马赛克与精细的色彩、细节调整。装完即用，永不订阅。
   en: A cross-platform RAW developer built on a 32-bit floating-point non-destructive engine, with advanced demosaicing and fine color and detail control. Install once, never subscribe.
+  ar: "مطوّر صور RAW متعدد المنصات مبني على محرّك غير هدّام بدقة 32 بت فاصلة عائمة، مع خوارزميات متقدمة لإعادة بناء الألوان (demosaicing) وتحكم دقيق في اللون والتفاصيل. ثبّته مرة واحدة ولا تشترك أبدًا."
 review:
   zh: |
     RawTherapee 是 设计、图像与音视频创作 领域中一款值得长期留存的代表作。跨平台的 RAW 冲洗工具，采用 32 位浮点无损处理引擎，提供先进的去马赛克与精细的色彩、细节调整。装完即用，永不订阅。

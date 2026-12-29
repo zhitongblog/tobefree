@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 写两行配置，HTTPS 证书自己申请自己续期
   en: Two lines of config, and HTTPS certificates obtain and renew themselves
+  ar: "سطران من الإعداد، وتُصدَر شهادات HTTPS وتُجدَّد تلقائيًا"
 description:
   zh: 用 Go 写的 Web 服务器与反向代理，默认自动向 Let's Encrypt 申请并续期 TLS 证书，不需要配 certbot 或写定时任务。配置文件语法极简，一个域名加一个后端地址就能跑起来，支持 HTTP/3、静态站点托管和插件扩展。
   en: A web server and reverse proxy written in Go that obtains and renews TLS certificates from Let's Encrypt automatically, with no certbot setup or cron job. The configuration syntax is minimal — a domain and a backend address is a working site — and it supports HTTP/3, static hosting and plugins.
+  ar: "خادم ويب ووكيل عكسي مكتوب بـ Go يحصل على شهادات TLS من Let's Encrypt ويجدّدها تلقائيًا دون إعداد certbot أو مهام cron. صيغة الإعداد في حدّها الأدنى — نطاق وعنوان خادم خلفي يكفيان لتشغيل موقع — ويدعم HTTP/3 واستضافة الملفات الثابتة والإضافات."
 review:
   zh: |
     Apache-2.0 协议，7.58 万颗星。

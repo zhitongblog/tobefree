@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 开源自建 AI API 网关，统一兼容 OpenAI 与 Anthropic 协议并支持 Key 池容灾
   en: MIT self-hosted AI API gateway with unified OpenAI & Anthropic endpoints and key pooling
+  ar: "بوابة AI API ذاتية الاستضافة بترخيص MIT بنقاط نهاية موحّدة لـ OpenAI وAnthropic وتجميع المفاتيح"
 description:
   zh: 基于 Go（Kratos）与 React 构建的 MIT 开源自建 AI API 网关与 Token 中继服务，提供 OpenAI 与 Anthropic 兼容接口及跨协议转换，支持多 Key 池、429 故障转移、按 Key 计量、RPM/TPM 限流和一键 Docker 部署。
   en: An MIT-licensed self-hosted AI API gateway and token relay built with Go (Kratos) and React. Provides unified OpenAI and Anthropic-compatible endpoints, cross-protocol translation, key pooling, 429 failover, per-key metering, RPM/TPM rate limits and one-command Docker deployment.
+  ar: "بوابة AI API وموزّع توكنات ذاتي الاستضافة بترخيص MIT، مبنية بـ Go (Kratos) وReact. توفّر نقاط نهاية موحّدة متوافقة مع OpenAI وAnthropic، وترجمة بين البروتوكولات، وتجميعًا للمفاتيح، وتجاوزًا تلقائيًا لأخطاء 429، وحسابًا للاستخدام لكل مفتاح، وحدود معدل RPM/TPM، ونشرًا بأمر Docker واحد."
 review:
   zh: |-
     如果你同时使用 Claude Code、Cursor 和各种大模型 SDK，手头又有多家厂商或中转 API Key，ai-panel 提供了一个轻量可控的自建统一入口。

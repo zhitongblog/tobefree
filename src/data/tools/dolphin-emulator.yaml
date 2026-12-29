@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: GameCube 和 Wii 游戏，用 1080P 甚至 4K 跑
   en: GameCube and Wii games at 1080p, or 4K if you like
+  ar: "ألعاب GameCube وWii بدقة 1080p، أو 4K إن أردت"
 description:
   zh: GameCube 与 Wii 主机模拟器，也是同类里技术最成熟的项目之一。支持把当年 480P 的游戏以 1080P 乃至 4K 内部分辨率渲染，兼容手柄、Wii 遥控器和体感设备，可即时存档、加金手指、替换材质。
   en: A GameCube and Wii emulator, and one of the most technically mature projects of its kind. Games originally rendered at 480p can be drawn at 1080p or even 4K internally, with support for gamepads, Wii Remotes and motion peripherals, plus save states, cheats and texture replacement.
+  ar: "محاكي لمنصتي GameCube وWii، وأحد أكثر المشاريع نضجاً من الناحية التقنية في فئته. يمكن تشغيل الألعاب المصممة أصلاً بدقة 480p داخلياً بدقة 1080p أو حتى 4K، مع دعم أيادي التحكم وأجهزة Wii Remote وملحقات الحركة، بالإضافة إلى حفظ الحالات والشفرات واستبدال الخامات."
 review:
   zh: |
     Dolphin 是模拟器领域被研究得最透的项目之一，开发了近二十年，

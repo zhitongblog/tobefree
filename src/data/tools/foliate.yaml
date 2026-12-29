@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: Linux 桌面端颜值最高、排版最优雅的现代 GTK4 电子书阅读器
   en: A simple and modern GTK4 eBook viewer for Linux Desktop supporting EPUB, Mobipocket and Kindle
+  ar: "قارئ كتب إلكترونية بسيط وحديث مبني بـ GTK4 لسطح مكتب Linux يدعم EPUB وMobipocket وKindle"
 description:
   zh: 专为 Linux 桌面打造的 GPL-3.0 开源电子书阅读器。如果觉得 Calibre 自带的阅读器界面太复古，Foliate 提供了极具书卷气的双栏/滚动排版、内置词典与维基百科划词查询、高亮批注导出 Markdown 以及 OPDS 书库连接。
   en: A beautifully designed GTK4 eBook reader for Linux supporting EPUB, Mobipocket, Kindle, FB2 and CBZ. Features distraction-free typography, pop-up dictionary lookup, annotation export and OPDS catalog browsing.
+  ar: "قارئ كتب إلكترونية أنيق مبني بـ GTK4 لنظام Linux يدعم EPUB وMobipocket وKindle وFB2 وCBZ. يتميز بتنسيق نصي خالٍ من المشتتات، وقاموس منبثق، وتصدير للملاحظات، وتصفح فهارس OPDS."
 review:
   zh: |
     Foliate 是 开源工具 领域中一款值得长期留存的代表作。专为 Linux 桌面打造的 GPL-3.0 开源电子书阅读器。如果觉得 Calibre 自带的阅读器界面太复古，Foliate 提供了极具书卷气的双栏/滚动排版、内置词典与维基百科划词查询、高亮批注导出 Markdown 以及 OPDS 书库连接。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 自己搭的有声书服务器，进度在设备之间接得上
   en: Your own audiobook server, with progress that follows you between devices
+  ar: "خادمك الخاص للكتب الصوتية مع تقدّم استماع يتبعك بين الأجهزة"
 description:
   zh: 自建的有声书与播客服务器。扫描本地音频文件生成书库，自动抓取封面和元数据，多用户各自独立进度，安卓与 iOS 有官方 App，支持离线下载、睡眠定时和倍速播放，也能直接订阅播客 RSS。
   en: A self-hosted audiobook and podcast server. It scans local audio files into a library, fetches covers and metadata, keeps per-user progress for multiple accounts, and has official Android and iOS apps with offline downloads, a sleep timer and speed control. It can also subscribe to podcast RSS feeds directly.
+  ar: "خادم كتب صوتية وبودكاست ذاتي الاستضافة. يفهرس الملفات الصوتية المحلية في مكتبة، ويجلب الأغلفة والبيانات الوصفية، ويحتفظ بتقدّم الاستماع لكل مستخدم عبر عدة حسابات، كما يوفر تطبيقات رسمية لـ Android وiOS تدعم التنزيل للاستماع دون اتصال ومؤقت النوم والتحكم في السرعة. يمكنه أيضًا الاشتراك مباشرةً في خلاصات RSS للبودكاست."
 review:
   zh: |
     GPL-3.0 协议，1.44 万颗星。

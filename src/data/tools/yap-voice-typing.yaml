@@ -27,9 +27,11 @@ badges:
 tagline:
   zh: 在浏览器内本地跑 Whisper 的免费语音输入扩展，99 种语言离线转写
   en: Free browser extension that runs Whisper locally in-browser for offline voice typing across 99 languages
+  ar: "إضافة متصفح مجانية تشغّل Whisper محليًا داخل المتصفح للإملاء الصوتي دون اتصال بـ 99 لغة"
 description:
   zh: 支持 Chrome 与 Firefox 的轻量语音输入扩展。在任意网页输入框按下 Alt+Shift+Y 即可开口说话，内置 Whisper 模型直接在浏览器本机完成识别，录音不上传云端，不限时长、无需登录。
   en: A Chrome and Firefox extension for dictating into any web text field with Alt+Shift+Y. OpenAI’s Whisper model runs locally inside the browser so audio never leaves your machine, with 99-language support and no usage limits or sign-in.
+  ar: "إضافة لـ Chrome وFirefox للإملاء داخل أي حقل نصي على الويب عبر Alt+Shift+Y. يعمل نموذج OpenAI Whisper محليًا داخل المتصفح فلا تغادر مقاطعك الصوتية جهازك أبدًا، مع دعم 99 لغة ودون حدود للاستخدام أو تسجيل دخول."
 review:
   zh: |-
     闭源免费扩展（Freeware），同时提供 Chrome 和 Firefox 版本。

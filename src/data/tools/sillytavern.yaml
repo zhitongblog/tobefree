@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 可玩性与参数控制力拉满的开源大模型高级前端
   en: Power-user LLM frontend with deep prompt engineering, world info and multi-backend support
+  ar: "واجهة متقدمة لنماذج LLM للمستخدمين المحترفين مع هندسة أوامر عميقة ودعم World Info وخلفيات متعددة"
 description:
   zh: 面向进阶用户的开源大模型前端界面，支持连接 Ollama、KoboldCpp、llama.cpp 及各类云端 API。提供极其精细的上下文模板、正则后处理、世界书（World Info 动态触发词库）、群聊协作与 TTS 语音合成，所有对话数据纯本地存储。
   en: An open-source LLM frontend built for power users. Connects to Ollama, KoboldCpp, llama.cpp and cloud APIs while offering granular context templates, World Info keyword lorebooks, group chats, regex post-processing and local data storage.
+  ar: "واجهة LLM مفتوحة المصدر مصمّمة للمستخدمين المتقدمين. تتصل بـ Ollama وKoboldCpp وllama.cpp وواجهات API السحابية، وتوفر قوالب سياق دقيقة، وكتب معلومات العالم (World Info) المعتمدة على الكلمات المفتاحية، والدردشات الجماعية، والمعالجة اللاحقة عبر Regex، وتخزين البيانات محليًا."
 review:
   zh: |
     SillyTavern 是 开源工具 领域中一款值得长期留存的代表作。面向进阶用户的开源大模型前端界面，支持连接 Ollama、KoboldCpp、llama.cpp 及各类云端 API。提供极其精细的上下文模板、正则后处理、世界书（World Info 动态触发词库）、群聊协作与 TTS 语音合成，所有对话数据纯本地存储。

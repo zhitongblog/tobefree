@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 现代开源桌面 SQL 工作台与数据库客户端，内置 SQL Notebook 与 MCP 服务
   en: Modern open-source desktop SQL workspace for 15+ databases with SQL Notebooks and built-in MCP
+  ar: "مساحة عمل SQL حديثة ومفتوحة المصدر لسطح المكتب لأكثر من 15 قاعدة بيانات مع دفاتر SQL وMCP مدمج"
 description:
   zh: 原生及插件支持 PostgreSQL、MySQL、SQLite、DuckDB、ClickHouse、Redis 等 15+ 数据库。集交互式表格管理、SQL 笔记本（查询+Markdown+图表）与本地 MCP 服务于一体。
   en: Supports PostgreSQL, MySQL, SQLite, DuckDB, ClickHouse, Redis, and 15+ databases. Combines fast table management, SQL Notebooks (queries, Markdown, and charts), and a local MCP server for AI coding agents.
+  ar: "يدعم PostgreSQL وMySQL وSQLite وDuckDB وClickHouse وRedis وأكثر من 15 قاعدة بيانات. يجمع بين إدارة سريعة للجداول، ودفاتر SQL (استعلامات، وMarkdown، ورسوم بيانية)، وخادم MCP محلي لوكلاء البرمجة بالذكاء الاصطناعي."
 review:
   zh: |
     想要一个像 TablePlus 一样轻快、又不限制连接数和窗口数的免费数据库客户端？Tabularis 给出了极佳的开源答案。它原生支持主流关系型数据库，并通过插件轻松扩展至 DuckDB、ClickHouse 等现代分析型引擎。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 手机和电脑互传文件，不走网、不装群、不压缩
   en: Move files between phone and PC without the cloud, a chat group or recompression
+  ar: "انقل الملفات بين الهاتف والكمبيوتر دون سحابة أو مجموعات دردشة أو إعادة ضغط"
 description:
   zh: 跨平台的局域网文件传输工具，同一个 Wi-Fi 下自动发现设备，点选文件直接发送。不需要账号、不需要联网、不上传到任何服务器，文件原样传输不压缩。Windows、macOS、Linux、iOS、Android 全平台可用。
   en: Cross-platform local file transfer. Devices on the same Wi-Fi find each other automatically; pick files and send. No account, no internet connection, nothing uploaded to any server, and files arrive uncompressed and unmodified. Available on Windows, macOS, Linux, iOS and Android.
+  ar: "أداة لنقل الملفات محليًا عبر المنصات المختلفة. تكتشف الأجهزة المتصلة بشبكة Wi-Fi نفسها تلقائيًا؛ ما عليك سوى اختيار الملفات وإرسالها. لا حاجة لحساب أو اتصال بالإنترنت، ولا يُرفع أي شيء إلى أي خادم، وتصل الملفات دون ضغط أو تعديل. متوفرة على Windows وmacOS وLinux وiOS وAndroid."
 review:
   zh: |
     "把手机里的照片传到电脑上"这件小事，被各家做得莫名其妙地麻烦：发到微信文件传输助手会被压缩，

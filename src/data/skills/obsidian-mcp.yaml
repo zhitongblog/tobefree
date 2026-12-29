@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, self-hostable]
 tagline:
   zh: 让 AI 读写你的 Obsidian 知识库
   en: Let AI read and write your Obsidian vault
+  ar: "دع الذكاء الاصطناعي يقرأ خزنة Obsidian الخاصة بك ويكتب فيها"
 description:
   zh: 开源的 MCP 服务器，通过 Obsidian 的 Local REST API 社区插件访问本地知识库，让 Agent 检索、阅读、创建和编辑笔记。数据全程留在本机，需要该插件生成的 API Key。
   en: An open-source MCP server that reaches your local vault through Obsidian's Local REST API community plugin, letting agents search, read, create and edit notes. Everything stays on your machine; it needs the API key the plugin generates.
+  ar: "خادم MCP مفتوح المصدر يصل إلى خزنتك المحلية عبر إضافة المجتمع Local REST API في Obsidian، ليتيح للوكلاء البحث عن الملاحظات وقراءتها وإنشاءها وتعديلها. يبقى كل شيء على جهازك، ويتطلب مفتاح API الذي تولّده الإضافة."
 review:
   zh: |
     Obsidian MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。开源的 MCP 服务器，通过 Obsidian 的 Local REST API 社区插件访问本地知识库，让 Agent 检索、阅读、创建和编辑笔记。数据全程留在本机，需要该插件生成的 API Key。

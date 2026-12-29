@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 看清自己的网络里到底有哪些设备、开了哪些端口
   en: See what is actually on your network and which ports are open
+  ar: "اعرف ما الموجود فعلًا على شبكتك وأي المنافذ مفتوحة"
 description:
   zh: 网络发现与端口扫描工具。扫描指定网段找出在线设备、探测开放端口、识别服务和版本、推测操作系统。常用于家庭和企业网络的资产盘点、防火墙规则验证和连通性排查。附带图形界面 Zenmap。
   en: A network discovery and port scanning tool. Scan a range to find live hosts, probe open ports, identify services and versions, and infer operating systems. It is commonly used for inventorying home and corporate networks, verifying firewall rules and diagnosing connectivity. A graphical front end, Zenmap, is included.
+  ar: "أداة لاكتشاف الشبكات وفحص المنافذ. تتيح مسح نطاق الشبكة للعثور على الأجهزة النشطة، وفحص المنافذ المفتوحة، وتحديد الخدمات وإصداراتها، واستنتاج أنظمة التشغيل. تُستخدم بكثرة لجرد الشبكات المنزلية وشبكات الشركات والتحقق من قواعد جدار الحماية وتشخيص الاتصال، وتأتي مع الواجهة الرسومية Zenmap."
 review:
   zh: |
     大多数人对自己家里的网络其实一无所知：路由器上连着几台设备？

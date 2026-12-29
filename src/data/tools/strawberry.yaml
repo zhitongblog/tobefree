@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 给还在收藏音乐文件的人做的播放器
   en: A music player for people who still own their music files
+  ar: "مشغّل موسيقى لمن لا يزالون يملكون ملفاتهم الموسيقية"
 description:
   zh: 面向本地音乐收藏的开源播放器。管理大型音乐库、支持各种无损格式（FLAC、APE、WavPack、DSF 等）、编辑标签、抓取封面和歌词、创建智能播放列表，也能播放 CD 和网络电台。不需要账号，不联网也能用。
   en: An open-source player built around a local music collection. It manages large libraries, plays lossless formats including FLAC, APE, WavPack and DSF, edits tags, fetches cover art and lyrics, builds smart playlists, and handles CDs and internet radio. No account, and fully usable offline.
+  ar: "مشغّل مفتوح المصدر مبني حول مكتبة الموسيقى المحلية. يدير المكتبات الكبيرة، ويشغّل الصيغ غير المفقودة مثل FLAC وAPE وWavPack وDSF، ويعدّل الوسوم، ويجلب الأغلفة والكلمات، وينشئ قوائم تشغيل ذكية، ويتعامل مع الأقراص المدمجة وراديو الإنترنت. بلا حساب، ويعمل بالكامل دون إنترنت."
 review:
   zh: |
     流媒体订阅解决了大部分人的听歌需求，但有一批人不适用：

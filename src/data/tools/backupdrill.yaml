@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 开源 Supabase 备份与恢复演练命令行工具，直传自有 S3/R2/B2 存储桶
   en: Open-source CLI to back up Supabase to your own S3/R2/B2 bucket and run restore drills
+  ar: "أداة CLI مفتوحة المصدر لنسخ Supabase احتياطيًا إلى حاوية S3/R2/B2 الخاصة بك وتشغيل اختبارات الاستعادة"
 description:
   zh: MIT 开源命令行工具，可将 Supabase Postgres 数据库、Auth 用户及 Storage 文件备份到你自己的 S3、Cloudflare R2 或 Backblaze B2 存储桶，并附带 SHA-256 校验清单。支持 `backupdrill drill` 将最新备份恢复到临时 Postgres 容器中验证可用性。
   en: MIT-licensed CLI that backs up Supabase Postgres databases, Auth users and Storage files straight to your own S3, R2 or B2 bucket with SHA-256 manifest checksums. Run `backupdrill drill` to restore the latest snapshot into a throwaway Postgres container and verify tables and row counts.
+  ar: "أداة CLI بترخيص MIT تنسخ قواعد بيانات Supabase Postgres ومستخدمي Auth وملفات Storage مباشرةً إلى حاوية S3 أو R2 أو B2 الخاصة بك مع مجاميع تحقق SHA-256. نفّذ الأمر `backupdrill drill` لاستعادة أحدث لقطة داخل حاوية Postgres مؤقتة والتحقق من الجداول وعدد الصفوف."
 review:
   zh: |-
     很多备份只做“导出一份 SQL”，真到出事才发现恢复不了。backupdrill 的亮点在于把备份与恢复演练做进同一个轻量 CLI。

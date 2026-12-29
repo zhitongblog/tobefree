@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 本机离线跑的开源 AI 消除路人、去水印与局部重绘修图工具（原 Lama Cleaner）
   en: Local open-source AI image inpainting, object removal, and outpainting tool (formerly Lama Cleaner)
+  ar: "أداة AI محلية مفتوحة المصدر لترميم الصور وإزالة العناصر وتوسيع الحواف (سابقًا Lama Cleaner)"
 description:
   zh: 无需把私人照片上传给在线去水印网站，也不用买 Photoshop 订阅。IOPaint 在本机启动简洁的网页修图界面，内置 LaMa、Stable Diffusion、Flux Fill 等开源模型，涂抹即可无痕消除杂物、文字水印或扩展画面边缘。
   en: Remove unwanted objects, blemishes, text, or watermarks and outpaint edges entirely on your own computer — no cloud uploads and no Photoshop subscription. Runs LaMa, Stable Diffusion, and other open inpainting models through a clean local web UI.
+  ar: "أزل العناصر غير المرغوب فيها أو العيوب أو النصوص أو العلامات المائية ووسّع حواف الصور بالكامل على حاسوبك — دون رفع سحابي أو اشتراك Photoshop. تشغّل LaMa وStable Diffusion ونماذج ترميم مفتوحة أخرى عبر واجهة ويب محلية نظيفة."
 review:
   zh: |-
     Apache-2.0 协议开源，GitHub 2.3 万+ 星，前身是大名鼎鼎的 Lama Cleaner。

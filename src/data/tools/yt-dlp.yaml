@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 视频下载这件事的事实标准，一个命令搞定
   en: The de-facto standard for downloading video, in one command
+  ar: "المعيار الفعلي لتحميل الفيديو بأمر واحد"
 description:
   zh: 命令行视频下载器，支持上千个网站，可以选清晰度、只提取音频、连字幕和封面一起下、按模板命名文件。单文件可执行，不用安装，配合 ffmpeg 可合并最高画质的音视频流。
   en: A command-line video downloader supporting well over a thousand sites. Pick a resolution, extract audio only, pull subtitles and thumbnails alongside, or name files from a template. It ships as a single executable and pairs with ffmpeg to merge the highest-quality audio and video streams.
+  ar: "أداة سطر أوامر لتحميل الفيديو تدعم أكثر بكثير من ألف موقع. اختر الدقة، أو استخرج الصوت فقط، أو اسحب الترجمة والصور المصغرة معه، أو سمِّ الملفات باستخدام قالب. تُطرح كملف تنفيذي واحد وتعمل مع ffmpeg لدمج أعلى جودة ممكنة للصوت والفيديو."
 review:
   zh: |
     184,400 颗星，Unlicense（等于放弃版权，随便用）。几乎所有你见过的「在线视频下载」网站、

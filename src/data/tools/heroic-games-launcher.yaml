@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 在 Linux 和 Mac 上玩 Epic 和 GOG 的游戏
   en: Play your Epic and GOG library on Linux and macOS
+  ar: "شغّل مكتبة ألعابك من Epic وGOG على Linux وmacOS"
 description:
   zh: 开源的游戏启动器，用于管理和运行 Epic Games、GOG 和亚马逊 Prime Gaming 的游戏库。在 Linux 和 macOS 上通过 Wine / Proton 运行 Windows 游戏，自动处理兼容层配置，也有 Windows 原生版本。
   en: An open-source game launcher for managing and running libraries from Epic Games, GOG and Amazon Prime Gaming. On Linux and macOS it runs Windows games through Wine and Proton with the compatibility layer configured for you, and a native Windows build exists as well.
+  ar: "مشغّل ألعاب مفتوح المصدر لإدارة وتشغيل مكتبات Epic Games وGOG وAmazon Prime Gaming. على Linux وmacOS يشغّل ألعاب Windows عبر Wine وProton مع طبقة توافق مهيأة لك، وتتوفر أيضًا نسخة أصلية لـ Windows."
 review:
   zh: |
     Epic Games 一直没有官方 Linux 客户端，GOG 也没有。

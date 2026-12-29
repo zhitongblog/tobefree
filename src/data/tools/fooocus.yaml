@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "装完就能用、不用调参的 AI 画图工具，已停更"
   en: "Install-and-go AI image generation with no parameter tuning — development has stopped"
+  ar: "توليد صور بالذكاء الاصطناعي فور التثبيت دون ضبط معاملات — توقف تطويره"
 description:
   zh: "GPL-3.0 开源的本地 AI 画图工具，52,257 颗星，主打「装完就能用、不用调参」，是这个领域上手门槛最低的一个。但开发已经停止：最新版本 v2.5.5 停在 2024 年 8 月 12 日，之后仅有 CI 依赖的自动升级提交。"
   en: "A GPL-3.0 local AI image tool with 52,257 stars, built around installing and generating without tuning parameters — the lowest barrier to entry in the space. Development has stopped, though: the last release, v2.5.5, dates from 12 August 2024, with only automated CI dependency bumps since."
+  ar: "أداة محلية لتوليد الصور بالذكاء الاصطناعي برخصة GPL-3.0 مع 52,257 نجمة، صُمّمت للتثبيت والتوليد المباشر دون ضبط المعاملات — الأسهل دخولاً في هذا المجال. لكن تطويرها قد توقف: يعود آخر إصدار v2.5.5 إلى 12 أغسطس 2024، ولم يشهد المشروع منذ ذلك الحين سوى تحديثات آلية للتبعيات عبر CI."
 review:
   zh: |
     Fooocus 解决的是「我只想出图，不想学参数」这个问题，52,257 颗星，GPL-3.0，

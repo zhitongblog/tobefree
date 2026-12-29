@@ -17,9 +17,11 @@ badges: [no-ads, offline, no-signup, cross-platform]
 tagline:
   zh: 把函数和几何画出来，动一动就懂了
   en: Draw the function, drag a point, and the idea clicks
+  ar: "ارسم الدالة وحرّك نقطة، وستتضح الفكرة فوراً"
 description:
   zh: 集几何、代数、微积分、统计和 3D 于一体的动态数学软件。输入函数就出图，拖动图上的点，方程会跟着实时变化。桌面版可完全离线使用，学生和教师免费。
   en: Dynamic mathematics software combining geometry, algebra, calculus, statistics and 3D. Type a function and it is plotted; drag a point on the graph and the equation updates live. The desktop version works fully offline and is free for students and teachers.
+  ar: "برنامج رياضيات ديناميكي يجمع بين الهندسة والجبر والتفاضل والتكامل والإحصاء والأبعاد الثلاثية. اكتب الدالة فيرسمها لك، وحرّك نقطة على الرسم البياني فتتحدث المعادلة مباشرة. تعمل نسخة سطح المكتب دون إنترنت بالكامل وهي مجانية للطلاب والمعلمين."
 review:
   zh: |
     数学里很多东西讲一百遍不如动一下。参数 a 变大时抛物线怎么变、

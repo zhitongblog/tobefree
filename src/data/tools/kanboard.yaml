@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 极简到只需一个 SQLite 文件就能跑起来的开源看板任务管理系统
   en: Minimalist open-source Kanban project management software backed by a single SQLite file
+  ar: "برنامج إدارة مشاريع Kanban بسيط ومفتوح المصدر يعتمد على ملف SQLite واحد"
 description:
   zh: MIT 开源的极简主义看板软件。拒绝花哨臃肿的视觉特效，专注「限制在制品数量（WIP）」的核心看板方法论；资源占用极小，默认只需 PHP + 单文件 SQLite 数据库即可运行，几秒钟就能在任意小主机上搭好。
   en: An MIT-licensed Kanban board that eschews visual bloat in favor of fast keyboard navigation, Work-In-Progress (WIP) limits, automated triggers and a tiny SQLite footprint.
+  ar: "لوحة Kanban برخصة MIT تتجنب الانتفاخ البصري لصالح تنقل سريع بلوحة المفاتيح، وحدود العمل قيد التنفيذ (WIP)، ومحفزات مؤتمتة، وبصمة SQLite صغيرة للغاية."
 review:
   zh: |
     Kanboard 是 效率与知识管理 领域中一款值得长期留存的代表作。MIT 开源的极简主义看板软件。拒绝花哨臃肿的视觉特效，专注「限制在制品数量（WIP）」的核心看板方法论；资源占用极小，默认只需 PHP + 单文件 SQLite 数据库即可运行，几秒钟就能在任意小主机上搭好。

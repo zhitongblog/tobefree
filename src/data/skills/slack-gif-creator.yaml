@@ -10,17 +10,29 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [gif, 表情, slack, 动图, 官方]
-clients: [Claude, Claude Code, Claude Desktop]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - gif
+  - 表情
+  - slack
+  - 动图
+  - 官方
+clients:
+  - Claude
+  - Claude Code
+  - Claude Desktop
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: 做符合 Slack 尺寸限制的动图表情
   en: Make animated GIFs sized for Slack
+  ar: اصنع صور GIF متحركة بأحجام مناسبة لـ Slack
 description:
   zh: Anthropic 官方开源（Apache-2.0）技能，让 Claude 用 Python 生成动画 GIF，并自动控制尺寸、帧数和文件大小，满足 Slack 表情与消息的限制。
-  en: >-
-    An official open-source (Apache-2.0) skill that has Claude generate animated GIFs in Python
-    while keeping dimensions, frame count and file size within Slack's emoji and message limits.
+  en: An official open-source (Apache-2.0) skill that has Claude generate animated GIFs in Python while keeping dimensions, frame count and file size within Slack's emoji and message limits.
+  ar: مهارة رسمية مفتوحة المصدر (Apache-2.0) تجعل Claude يولّد صور GIF متحركة بلغة Python مع الحفاظ على الأبعاد وعدد الإطارات وحجم الملف ضمن حدود الرموز التعبيرية والرسائل في Slack.
 review:
   zh: |
     Slack GIF Creator 是面向现代 AI 辅助编程与工作流的开源 AI Agent 技能包（Agent Skill）。Anthropic 官方开源（Apache-2.0）技能，让 Claude 用 Python 生成动画 GIF，并自动控制尺寸、帧数和文件大小，满足 Slack 表情与消息的限制。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 在 PDF 上手写批注，像在纸上一样
   en: Handwrite on a PDF the way you would on paper
+  ar: "اكتب بخط يدك على ملفات PDF كما تفعل على الورق"
 description:
   zh: 手写笔记和 PDF 标注软件。用数位板、触控屏或手写笔直接在 PDF 上画线、批注、圈重点，也可以当成无限延伸的手写笔记本用。支持压感、多种笔型、形状识别、插入图片和音频，标注结果可以导出成带批注的 PDF。
   en: A handwriting and PDF annotation application. Use a graphics tablet, touchscreen or stylus to draw, annotate and highlight directly on a PDF, or treat it as an infinitely extending handwritten notebook. It supports pressure sensitivity, multiple pen types, shape recognition, image and audio insertion, and exports annotated PDFs.
+  ar: "تطبيق للكتابة اليدوية وإضافة الحواشي على ملفات PDF. استخدم لوح رسم أو شاشة لمس أو قلمًا رقميًا للرسم والتعليق والتظليل مباشرة على PDF، أو استعمله كدفتر ملاحظات يدوي لا نهائي. يدعم حساسية الضغط، وأنواع أقلام متعددة، والتعرف على الأشكال، وإدراج الصور والصوتيات، وتصدير ملفات PDF المزودة بالملاحظات."
 review:
   zh: |
     看论文要在页边写想法、批改学生作业要圈画、合同上要签个字、

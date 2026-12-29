@@ -16,9 +16,11 @@ badges: [open-source, offline, no-ads, no-signup]
 tagline:
   zh: "微软官方终端，Windows 上的默认答案"
   en: "Microsoft's official terminal — the default answer on Windows"
+  ar: "طرفية Microsoft الرسمية — الخيار الافتراضي على Windows"
 description:
   zh: "微软官方开源终端，104,622 颗星，是这一批里星数最高的。标签页、分屏、GPU 渲染、配置文件都齐全，Windows 10/11 自带或从商店安装。只支持 Windows。"
   en: "Microsoft's official open-source terminal and the most-starred of this group at 104,622 stars. Tabs, panes, GPU rendering and profile configuration are all there; it ships with Windows 10/11 or installs from the Store. Windows only."
+  ar: "الطرفية الرسمية مفتوحة المصدر من Microsoft، والأكثر نجومًا في هذه المجموعة بـ 104,622 نجمة. تضم التبويبات والأجزاء المنقسمة والتصيير عبر GPU وإعدادات الملفات الشخصية؛ وتأتي مضمنة مع Windows 10/11 أو تُثبّت من المتجر. متاحة لـ Windows فقط."
 review:
   zh: |
     Windows 上不想折腾就用它。104,622 颗星，MIT，微软自己维护，系统自带或商店一键装。

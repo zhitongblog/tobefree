@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: Datawhale 开源的中文 Jev 实战指南，含 12+ 教程与 18 篇行业级配方
   en: Datawhale’s hands-on Chinese Jev cookbook with 12+ interactive notebooks and 18 real-world recipes
+  ar: "دليل Jev العملي باللغة الصينية من Datawhale مع أكثر من 12 دفتر عمل تفاعلي و18 وصفة واقعية"
 description:
   zh: 国内开源组织 Datawhale 编写的 Jev 系统性中文入门与进阶仓库。通过十余个可运行的 Jupyter Notebook 拆解三大问题原语（布尔、选择、打分），并附带垃圾信息拦截、代码漏洞扫描、智能家居意图路由、工单分级等 18 个可直接复用的实战模板。
   en: A comprehensive Chinese tutorial and recipe collection by Datawhale featuring interactive Jupyter Notebooks and 18 ready-to-run templates for spam detection, vulnerability scanning, smart-home routing and ticket triage.
+  ar: "مجموعة شاملة من الشروحات والوصفات الصينية من Datawhale تضم دفاتر Jupyter Notebooks تفاعلية و18 قالباً جاهزاً للتشغيل لكشف الرسائل المزعجة وفحص الثغرات وتوجيه المنزل الذكي وفرز التذاكر."
 review:
   zh: |
     Datawhale Jev Cookbook 是面向现代 AI 辅助编程与工作流的开源 AI Agent 技能包（Agent Skill）。国内开源组织 Datawhale 编写的 Jev 系统性中文入门与进阶仓库。通过十余个可运行的 Jupyter Notebook 拆解三大问题原语（布尔、选择、打分），并附带垃圾信息拦截、代码漏洞扫描、智能家居意图路由、工单分级等 18 个可直接复用的实战模板。

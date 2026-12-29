@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 装完就有 LSP 和语法高亮的模态编辑器，不用配一晚上
   en: A modal editor with LSP and syntax highlighting out of the box — no night of configuration
+  ar: "محرر نصي بأوضاع متعددة مع LSP وتلوين شيفرة جاهز فور التثبيت — دون ليلة كاملة من الإعداد"
 description:
   zh: 用 Rust 写的终端模态编辑器，语言服务器、tree-sitter 语法高亮、多光标选择全部内置，装完直接能用，不需要装插件和写配置文件。操作模型借鉴 Kakoune，先选后动，跟 Vim 的动词加对象顺序相反。
   en: A modal terminal editor written in Rust with language server support, tree-sitter syntax highlighting and multiple selections built in — usable the moment it is installed, with no plugins to add and no config file to write. Its editing model follows Kakoune's selection-first approach, the reverse of Vim's verb-then-object order.
+  ar: "محرر طرفية بأوضاع متعددة مكتوب بلغة Rust مع دعم خادم اللغة، وتلوين الشيفرة عبر tree-sitter، والتحديد المتعدد مدمجًا — جاهز للاستخدام فور تثبيته دون إضافات أو ملفات إعداد. يتبع نموذج التحرير الخاص بـ Kakoune القائم على التحديد أولًا، عكس ترتيب الفعل ثم الكائن في Vim."
 review:
   zh: |
     MPL-2.0，46.1k 颗星。

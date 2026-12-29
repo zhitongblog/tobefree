@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 命令行里的 JSON 手术刀，零依赖实现切片、过滤、映射与重构
   en: Lightweight and flexible command-line JSON processor — like sed and awk for JSON data
+  ar: "معالج JSON خفيف ومرن لسطر الأوامر — مثل sed وawk لبيانات JSON"
 description:
   zh: 用可移植 C 语言编写的零运行时依赖命令行 JSON 处理器。无论是把接口返回的一坨压缩 JSON 高亮美化，还是用一行表达式从几百兆日志里抽取出特定字段并重组结构，jq 都是全球开发者脚本里的标准基建。
   en: Written in portable C with zero runtime dependencies, jq lets you slice, filter, map and transform structured JSON data with the same ease that sed, awk and grep give you for plain text.
+  ar: "مكتوب بلغة C المحمولة دون أي اعتمادات وقت تشغيل، ويتيح لك jq تقطيع وتصفية وتحويل بيانات JSON المنظمة بنفس السهولة التي تمنحك إياها sed وawk وgrep للنص البسيط."
 review:
   zh: |
     jq 是 开源工具 领域中一款值得长期留存的代表作。用可移植 C 语言编写的零运行时依赖命令行 JSON 处理器。无论是把接口返回的一坨压缩 JSON 高亮美化，还是用一行表达式从几百兆日志里抽取出特定字段并重组结构，jq 都是全球开发者脚本里的标准基建。

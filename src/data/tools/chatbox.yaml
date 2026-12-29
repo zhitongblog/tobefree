@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-signup, cross-platform]
 tagline:
   zh: 一个窗口切换所有大模型，对话存在本地
   en: One window for every model, with conversations stored locally
+  ar: "نافذة واحدة لكل النماذج، مع حفظ المحادثات محليًا"
 description:
   zh: 桌面端大模型对话客户端。可以在同一个界面里切换不同厂商的模型和本地 Ollama 模型，对话记录保存在本机。支持提示词模板管理、多会话、图片输入、Markdown 和代码高亮。
   en: A desktop client for chatting with large language models. Switch between different providers and local Ollama models in one interface, with conversation history stored on your own machine. It supports prompt template management, multiple sessions, image input, Markdown and code highlighting.
+  ar: "عميل سطح مكتب للدردشة مع نماذج اللغة الكبيرة. بدّل بين مزوّدين مختلفين ونماذج Ollama المحلية في واجهة واحدة، مع حفظ سجل المحادثات على جهازك الخاص. يدعم إدارة قوالب الأوامر، والجلسات المتعددة، وإدخال الصور، وMarkdown، وإبراز الشيفرة."
 review:
   zh: |
     如果你手上有几个模型服务的 API key，或者本地跑着 Ollama，

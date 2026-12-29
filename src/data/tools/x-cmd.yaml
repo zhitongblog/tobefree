@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 超轻量 POSIX Shell 工具箱与 AI 命令行伴侣，免 root 一键按需引导上千款 CLI 工具
   en: Lightweight POSIX shell toolkit and AI CLI companion that bootstraps 1,000+ command-line tools on demand
+  ar: "مجموعة أدوات POSIX shell خفيفة الوزن ورفيق CLI للذكاء الاصطناعي يتيح تشغيل أكثر من 1,000 أداة سطر أوامر عند الطلب"
 description:
   zh: 仅需极小体积即可在任意 Linux/macOS/WSL 环境中运行，内置数百个纯 Shell 增强模块与云服务/大模型交互命令，无需系统管理员权限即可按需下载并沙箱化运行超过 1,000 款开源 CLI。
   en: A tiny POSIX shell runtime that brings hundreds of built-in TUI enhancements, LLM/API helpers, and rootless on-demand bootstrapping for over 1,000 open-source CLI utilities.
+  ar: "بيئة تشغيل POSIX shell صغيرة الحجم توفر مئات تحسينات TUI المدمجة، ومساعدات LLM/API، وإمكانية جلب وتشغيل أكثر من 1,000 أداة CLI مفتوحة المصدر عند الطلب ودون صلاحيات جذر."
 review:
   zh: |
     当你登录一台没有 root 权限的远程服务器或精简容器，想要用 jq、fzf、ripgrep 却装不了时，x-cmd 就像随身携带的百宝箱。它底层基于纯 POSIX Shell 和 awk 构建，启动极快、不污染系统环境。

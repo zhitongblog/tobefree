@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费开源的 RAW 摄影后期与数字暗房
   en: A free, open-source RAW workflow and virtual darkroom
+  ar: "بيئة عمل مجانية ومفتوحة المصدر لملفات RAW وغرفة تحميض افتراضية"
 description:
   zh: 面向摄影师的 RAW 冲洗与管理工具，全流程无损编辑，原图永不被修改。装完即用，永不订阅。
   en: A RAW developer and photo manager for photographers, with fully non-destructive editing that never touches your originals. Install once, never subscribe.
+  ar: "برنامج لمعالجة ملفات RAW وإدارة الصور للمصورين، مع تعديل غير متلف بالكامل لا يمس ملفاتك الأصلية أبداً. ثبّته مرة واحدة ولا تدفع أي اشتراك."
 review:
   zh: |
     darktable 是 设计、图像与音视频创作 领域中一款值得长期留存的代表作。面向摄影师的 RAW 冲洗与管理工具，全流程无损编辑，原图永不被修改。装完即用，永不订阅。

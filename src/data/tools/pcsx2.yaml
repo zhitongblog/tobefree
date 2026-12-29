@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: PS2 游戏跑在电脑上，分辨率随便拉
   en: PlayStation 2 games on a PC, at whatever resolution you like
+  ar: "ألعاب PlayStation 2 على الحاسوب بأي دقة عرض تريدها"
 description:
   zh: PlayStation 2 模拟器，开发了二十多年。可以把当年 480i 的游戏用高分辨率重新渲染，支持宽屏修正、纹理过滤、即时存档、金手指和手柄。兼容性覆盖 PS2 绝大部分游戏库。
   en: A PlayStation 2 emulator developed over more than two decades. It re-renders games originally output at 480i to high resolutions, with widescreen patches, texture filtering, save states, cheats and controller support. Compatibility covers the overwhelming majority of the PS2 library.
+  ar: "محاكي PlayStation 2 قيد التطوير منذ أكثر من عقدين. يعيد تصيير الألعاب المصمّمة أصلًا بدقة 480i إلى دقات عالية، مع رقع الشاشة العريضة، وتصفية الخامات، وحفظ الحالة، والشفرات، ودعم أذرع التحكم. يشمل التوافق الغالبية العظمى من مكتبة ألعاب PS2."
 review:
   zh: |
     PS2 是历史上销量最高的游戏主机，游戏库极其庞大，

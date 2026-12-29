@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 任何一行一条的东西，都能模糊搜出来
   en: Fuzzy-find anything that comes one item per line
+  ar: "ابحث تقريبياً في أي قائمة تعرض عنصراً واحداً في كل سطر"
 description:
   zh: 通用的命令行模糊搜索器。任何按行输出的内容——文件列表、命令历史、Git 分支、进程、ssh 主机——都能管道给它，输入几个字母实时筛选并选中。装完之后 Ctrl-R 的历史搜索和 Ctrl-T 的文件查找会被换成它。
   en: A general-purpose command-line fuzzy finder. Anything that prints one item per line — file lists, shell history, Git branches, processes, ssh hosts — can be piped into it and narrowed live by typing a few letters. After installation it replaces Ctrl-R history search and Ctrl-T file lookup.
+  ar: "أداة بحث تقريبي عامة لسطر الأوامر. أي مخرج يعرض عنصراً في كل سطر — قوائم الملفات، وسجل الصدفة، وفروع Git، والعمليات، ومضيفات ssh — يمكن تمريره إليها وتصفيته فورياً بكتابة بضعة أحرف. وبعد التثبيت تحل محل البحث في السجل عبر Ctrl-R والبحث عن الملفات عبر Ctrl-T."
 review:
   zh: |
     MIT 协议，8.3 万颗星。

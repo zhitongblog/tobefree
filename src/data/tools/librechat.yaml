@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 自己搭一个 ChatGPT，全家或全团队共用
   en: Host your own ChatGPT for a household or a whole team
+  ar: "استضف ChatGPT الخاص بك لأسرة أو لفريق كامل"
 description:
   zh: 自建的多模型对话平台，界面接近 ChatGPT。支持接入多家云端模型和本地 Ollama，可以创建多个用户账号供团队共用，带对话搜索、自定义助手、文件上传问答和 MCP 工具调用。
   en: A self-hosted multi-model chat platform with an interface close to ChatGPT's. It connects to several cloud providers and to local Ollama, supports multiple user accounts for team use, and includes conversation search, custom assistants, document Q&A and MCP tool calling.
+  ar: "منصة دردشة متعددة النماذج مستضافة ذاتيًا بواجهة قريبة من ChatGPT. تتصل بعدة مزودي سحابة وبـ Ollama المحلي، وتدعم حسابات متعددة لاستخدام الفريق، وتشمل البحث في المحادثات والمساعدين المخصصين والأسئلة والأجوبة على المستندات واستدعاء أدوات MCP."
 review:
   zh: |
     Chatbox 解决的是"我一个人要一个好用的客户端"，

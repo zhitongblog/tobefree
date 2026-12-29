@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 看清 App 和网页到底发了什么请求
   en: See exactly what requests an app or page is really making
+  ar: "اعرف بدقة الطلبات التي يرسلها أي تطبيق أو صفحة ويب فعلًا"
 description:
   zh: 开源的 HTTP/HTTPS 抓包与调试代理。拦截、查看、修改和重放请求与响应，支持 HTTP/2、WebSocket 和 gRPC。提供终端界面、网页界面和命令行三种用法，还能用 Python 脚本对流量做任意自动化处理。
   en: An open-source HTTP/HTTPS interception proxy for debugging. Intercept, inspect, modify and replay requests and responses, with HTTP/2, WebSocket and gRPC support. It offers a terminal UI, a web UI and a command-line mode, and Python scripts can automate arbitrary processing of the traffic.
+  ar: "وكيل اعتراض HTTP/HTTPS مفتوح المصدر لأغراض التنقيح. يتيح اعتراض الطلبات والاستجابات وفحصها وتعديلها وإعادة إرسالها مع دعم HTTP/2 وWebSocket وgRPC. يوفر واجهة طرفية وواجهة ويب ووضع سطر أوامر، ويمكن لسكربتات Python أتمتة أي معالجة لحركة البيانات."
 review:
   zh: |
     调接口时最常见的困境是"看不见"：手机 App 报错但不知道它请求了什么、

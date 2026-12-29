@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 学术界最经典的本地离线 LaTeX 论文集成编写环境，告别云端编译排队与断网焦虑
   en: The classic, full-featured open-source integrated writing environment for LaTeX documents
+  ar: "بيئة الكتابة المتكاملة الكلاسيكية والمفتوحة المصدر وكاملة المزايا لمستندات LaTeX"
 description:
   zh: GPL-3.0 开源的本地 LaTeX 集成编辑环境（IDE）。内置超过 1000 个数学符号面板、公式鼠标悬停即时预览、表格向导、BibTeX 文献自动补全以及代码与右侧 PDF 正反向同步跳转，不限编译时长、断网照写论文。
   en: A comprehensive GPL-3.0 LaTeX IDE offering 1000+ math symbol palettes, inline formula hover previews, table wizards, BibTeX completion and instant SyncTeX source-to-PDF jumping completely offline.
+  ar: "بيئة تطوير LaTeX شاملة بترخيص GPL-3.0 توفّر أكثر من 1000 رمز رياضي، ومعاينة فورية للمعادلات عند تمرير المؤشر، ومعالجات للجداول، وإكمال BibTeX، وقفزًا فوريًا SyncTeX بين المصدر وPDF دون إنترنت بالكامل."
 review:
   zh: |
     TeXstudio 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的本地 LaTeX 集成编辑环境（IDE）。内置超过 1000 个数学符号面板、公式鼠标悬停即时预览、表格向导、BibTeX 文献自动补全以及代码与右侧 PDF 正反向同步跳转，不限编译时长、断网照写论文。

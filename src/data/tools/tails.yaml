@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 从 U 盘启动的系统，关机后什么都不剩
   en: An operating system on a USB stick that forgets everything at shutdown
+  ar: "نظام تشغيل على ذاكرة USB ينسى كل شيء عند إيقاف التشغيل"
 description:
   zh: 基于 Debian 的便携操作系统，从 U 盘启动，全部网络流量强制经过 Tor。默认只在内存里运行，关机后不留任何痕迹——不写入电脑硬盘，也不保留本次会话的记录。由 Tor Project 开发，2024 年双方正式合并。
   en: A portable Debian-based operating system that boots from a USB stick and forces all network traffic through Tor. By default it runs entirely in RAM and leaves no trace at shutdown — nothing is written to the computer's disk and no record of the session survives. It is developed by the Tor Project, which merged with the Tails project in 2024.
+  ar: "نظام تشغيل محمول مبني على Debian يقلع من ذاكرة USB ويجبر كل حركة الشبكة على المرور عبر Tor. يعمل افتراضيًا بالكامل في ذاكرة RAM ولا يترك أي أثر عند الإغلاق — لا يُكتب شيء على قرص الحاسوب ولا يبقى سجل للجلسة. يطوّره Tor Project الذي اندمج مع مشروع Tails عام 2024."
 review:
   zh: |
     Tails 解决的是一个别的工具都解决不了的问题：**你不信任你正在用的这台电脑**。

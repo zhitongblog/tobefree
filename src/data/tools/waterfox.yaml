@@ -17,9 +17,11 @@ badges: [open-source, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 跟着 Firefox ESR 走，遥测在编译时就锁死
   en: Follows Firefox ESR, with telemetry locked off at build time
+  ar: "مبني على Firefox ESR مع تعطيل القياس عن بُعد وقفله وقت البناء"
 description:
   zh: 基于 Firefox ESR 的独立浏览器，由英国公司 BrowserWorks 开发。遥测在编译阶段关闭并锁定，没有赞助磁贴和 Pocket，桌面版内置广告拦截、树状标签和状态栏。靠搜索合作分成维持运营，默认搜索引擎在美国、英国和多数欧洲国家是 Qwant，其余地区是 DuckDuckGo。
   en: An independent browser built on Firefox ESR, developed by the UK company BrowserWorks. Telemetry is disabled and locked at build time, there are no sponsored tiles or Pocket, and the desktop version has a built-in ad blocker, tree tabs and a status bar. It is funded by search partnerships, with Qwant as the default search engine in the US, the UK and most of Europe, and DuckDuckGo elsewhere.
+  ar: "متصفح مستقل مبني على Firefox ESR تطوره الشركة البريطانية BrowserWorks. تُعطَّل بيانات القياس عن بُعد وتُقفل وقت البناء، ولا توجد مربعات ممولة أو Pocket، كما يضم إصدار سطح المكتب مانع إعلانات مدمجًا وتبويبات شجرية وشريط حالة. يُموَّل عبر شراكات البحث، مع اعتماد Qwant محرك بحث افتراضيًا في الولايات المتحدة والمملكة المتحدة ومعظم أوروبا، وDuckDuckGo في بقية المناطق."
 review:
   zh: |
     MPL-2.0 协议，截至 2026 年 9 月 6,311 颗星，当前版本 6.7.4（9 月 22 日发布）。

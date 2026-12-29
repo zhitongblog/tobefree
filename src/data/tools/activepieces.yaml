@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 采用宽松 MIT 协议开源的 AI 工作流自动化平台，高颜值、易上手的 Zapier 免费自建平替
   en: MIT-licensed open-source AI workflow automation platform and self-hostable Zapier alternative
+  ar: "منصة أتمتة سير عمل بالذكاء الاصطناعي مفتوحة المصدر بترخيص MIT وبديل قابل للاستضافة الذاتية لـ Zapier"
 description:
   zh: 提供类似 Zapier 的直观步骤式可视化编排界面与 280+ 开源连接器（Pieces），所有扩展均基于 TypeScript 编写，原生支持接入本地/云端大模型构建自动化 AI Agent 流水线。
   en: Combines a clean, non-technical step builder like Zapier with 280+ TypeScript connectors, native AI agent nodes, and human-in-the-loop approvals—all self-hostable via Docker under the MIT license.
+  ar: "يجمع بين منشئ خطوات نظيف وغير تقني مثل Zapier وأكثر من 280 موصلًا مكتوبًا بـ TypeScript، وعقد وكلاء AI أصلية، وموافقات يشارك فيها الإنسان (human-in-the-loop) — وكل ذلك قابل للاستضافة الذاتية عبر Docker بموجب ترخيص MIT."
 review:
   zh: |
     在开源自动化领域，n8n 虽然强大但采用非标准商业限制协议（Sustainable Use License），而 Activepieces 核心与全部连接器均采用真正的 **MIT 开源协议**。

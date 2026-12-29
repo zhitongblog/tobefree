@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, offline, self-hostable]
 tagline:
   zh: 把各种文档和网页转成干净的 Markdown
   en: Convert documents and pages into clean Markdown
+  ar: "حوّل المستندات والصفحات إلى Markdown نظيف"
 description:
   zh: 微软官方 markitdown 的 MCP 服务器，通过一个 convert_to_markdown 工具，把 PDF、Word、PPT、Excel、图片、HTML 以及网页 URL 转换成适合 LLM 阅读的干净 Markdown。本地运行、无需 API Key。
   en: The MCP server for Microsoft's markitdown, exposing a single convert_to_markdown tool that turns PDF, Word, PowerPoint, Excel, images, HTML and web URLs into clean, LLM-ready Markdown. Runs locally with no API key.
+  ar: "خادم MCP لأداة markitdown من Microsoft، يوفّر أداة واحدة convert_to_markdown تحوّل PDF وWord وPowerPoint وExcel والصور وHTML وروابط الويب إلى Markdown نظيف جاهز لنماذج اللغة. يعمل محلياً دون مفتاح API."
 review:
   zh: |
     MarkItDown MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。微软官方 markitdown 的 MCP 服务器，通过一个 convert_to_markdown 工具，把 PDF、Word、PPT、Excel、图片、HTML 以及网页 URL 转换成适合 LLM 阅读的干净 Markdown。本地运行、无需 API Key。

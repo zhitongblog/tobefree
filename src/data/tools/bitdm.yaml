@@ -35,9 +35,11 @@ badges:
 tagline:
   zh: 无需手机号、邮箱或账号的端到端加密聊天工具，支持蓝牙离线直连
   en: End-to-end encrypted messenger with no phone number, email or account, plus Bluetooth offline mode
+  ar: "تطبيق مراسلة مشفّر من طرف إلى طرف بلا رقم هاتف أو بريد إلكتروني أو حساب، مع وضع Bluetooth دون اتصال"
 description:
   zh: AGPL-3.0 协议开源的端到端加密即时通讯工具，以公钥作为地址，交换地址或二维码即可对话；底层使用 Signal 加密库，支持手机间蓝牙无网直连、Tor 与自建服务端。提供 Windows、Linux、Android 客户端及免安装网页版。
   en: AGPL-3.0 open-source end-to-end encrypted messenger where your public key is your address. Built on Signal's crypto library with nearby Bluetooth offline messaging, Tor support and self-hostable server, available on Windows, Linux, Android and the web.
+  ar: "تطبيق مراسلة مشفّر من طرف إلى طرف مفتوح المصدر بترخيص AGPL-3.0 يكون فيه مفتاحك العام هو عنوانك. مبني على مكتبة التشفير الخاصة بـ Signal، مع مراسلة قريبة دون اتصال عبر Bluetooth، ودعم Tor، وخادم قابل للاستضافة الذاتية، ومتاح على Windows وLinux وAndroid والويب."
 review:
   zh: |-
     无需手机号、邮箱、用户名或任何账号注册，打开即可生成公钥地址，双方扫码或交换地址就能开始端到端加密对话。

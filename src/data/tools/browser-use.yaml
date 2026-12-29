@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 让 AI Agent 像真人一样顺畅操作网页的开源浏览器自动化框架
   en: The open-source standard for making websites accessible and actionable for AI agents
+  ar: "المعيار مفتوح المصدر لجعل مواقع الويب متاحة وقابلة للتنفيذ من قِبل وكلاء AI"
 description:
   zh: 将复杂网页解析为大模型可理解的交互元素与视觉标记，支持接入 Ollama 本地模型或任意主流 LLM，在本机自动完成表单填写、跨站比价、数据抓取与端到端测试。
   en: Extracts interactive page elements for LLMs so local Ollama models or cloud agents can autonomously navigate websites, fill forms, extract structured data, and run end-to-end tests.
+  ar: "يستخرج عناصر الصفحة التفاعلية لنماذج LLM حتى تتمكن نماذج Ollama المحلية أو الوكلاء السحابيون من تصفح المواقع وملء النماذج واستخراج البيانات المهيكلة وتشغيل اختبارات شاملة تلقائيًا."
 review:
   zh: |
     Browser-Use 是目前 GitHub 上最具代表性的开源 AI 浏览器自动化底座。它通过智能提取网页可交互节点并结合可选视觉上下文，让大模型不再迷失在几万行的混乱 HTML 中。

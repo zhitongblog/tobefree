@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 图像界的 FFmpeg，一条命令处理几千张图
   en: FFmpeg for images — one command, thousands of files
+  ar: "بمثابة FFmpeg للصور — أمر واحد، وآلاف الملفات"
 description:
   zh: 命令行图像处理工具与函数库，支持两百多种图片格式。转格式、批量缩放、裁剪、旋转、加水印、拼接、调色、生成缩略图、读取和清除 EXIF，都可以用一条命令对整个文件夹执行。也是大量网站和软件的后端图像引擎。
   en: A command-line image processing toolset and library supporting over two hundred formats. Convert, batch-resize, crop, rotate, watermark, montage, adjust color, generate thumbnails and read or strip EXIF — any of it applied to an entire folder with one command. It is also the image engine behind a great many websites and applications.
+  ar: "مجموعة أدوات ومكتبة معالجة صور عبر سطر الأوامر تدعم أكثر من مئتي صيغة. حوّل، وغيّر الحجم دفعة واحدة، واقطع، ودوّر، وأضف علامات مائية، وادمج، وعدّل الألوان، وأنشئ صورًا مصغرة، واقرأ بيانات EXIF أو امسحها — كل ذلك على مجلد كامل بأمر واحد. كما أنه محرك الصور خلف كثير من المواقع والتطبيقات."
 review:
   zh: |
     "把这 800 张图统一改成宽 1200 像素并转成 WebP"——

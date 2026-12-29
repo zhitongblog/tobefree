@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "图形界面配置的跨平台终端，内置 SSH 和串口管理"
   en: "A cross-platform terminal configured through a GUI, with built-in SSH and serial management"
+  ar: "طرفية متعددة المنصات تُضبط عبر واجهة رسومية مع إدارة مدمجة لـ SSH والاتصال التسلسلي"
 description:
   zh: "MIT 开源的跨平台终端，73,970 颗星。配置全部在图形界面里完成，不用写配置文件；内置 SSH 连接管理和串口工具，适合经常连服务器和硬件设备的人。Electron 架构，比原生终端重。"
   en: "An MIT-licensed cross-platform terminal with 73,970 stars. Everything is configured in a GUI rather than a config file, and it bundles SSH connection management and serial tooling — handy if you constantly connect to servers or hardware. Electron-based, so heavier than native terminals."
+  ar: "طرفية متعددة المنصات بترخيص MIT و73,970 نجمة. يُضبط كل شيء فيها عبر واجهة رسومية بدلًا من ملفات الإعداد، وتضم إدارة اتصالات SSH وأدوات المنفذ التسلسلي — مفيدة لمن يتصل دائمًا بالخوادم أو العتاد. مبنية على Electron لذا فهي أثقل من الطرفيات الأصلية."
 review:
   zh: |
     Tabby 是这一批里对新手最友好的。73,970 颗星，MIT，所有设置都在图形界面里点，

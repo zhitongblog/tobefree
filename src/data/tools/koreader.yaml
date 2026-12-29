@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 装进 Kindle 和墨水屏设备，把阅读器换成你自己的
   en: Install it on a Kindle or e-ink device and take the reader back
+  ar: "ثبّته على Kindle أو جهاز الحبر الإلكتروني واستعد قارئك"
 description:
   zh: 为墨水屏设备设计的开源阅读器，支持 EPUB、PDF、DJVU、漫画等格式。可以安装到 Kindle、Kobo、文石、PocketBook 等设备上，也有安卓版。排版控制极其精细，PDF 重排、字典查词、翻译、统计阅读时长都有。
   en: An open-source reader designed for e-ink devices, handling EPUB, PDF, DJVU, comics and more. It installs onto Kindle, Kobo, Onyx Boox and PocketBook hardware, and an Android build exists too. Typography control is unusually fine-grained, with PDF reflow, dictionary lookup, translation and reading statistics.
+  ar: "قارئ مفتوح المصدر مصمم لأجهزة الحبر الإلكتروني، يتعامل مع EPUB وPDF وDJVU والقصص المصورة وغيرها. يُثبَّت على أجهزة Kindle وKobo وOnyx Boox وPocketBook، وتتوفر نسخة Android أيضًا. يوفر تحكمًا دقيقًا للغاية في الطباعة مع إعادة تدفق PDF والبحث في القواميس والترجمة وإحصاءات القراءة."
 review:
   zh: |
     电纸书设备的原厂系统通常有三个问题：格式支持有限（Kindle 长期不认 EPUB）、

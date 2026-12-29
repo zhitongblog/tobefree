@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: KDE 出品的专业级免费视频剪辑器
   en: A professional-grade free video editor from KDE
+  ar: "محرر فيديو مجاني بمستوى احترافي من KDE"
 description:
   zh: 无限音视频轨道、丰富的特效与转场、调色、音频后期与字幕工具一应俱全，基于 FFmpeg 直接编辑几乎任何格式，完全免费无水印。
   en: Unlimited audio and video tracks, rich effects and transitions, color grading, audio post and subtitle tools — built on FFmpeg to edit almost any format directly, fully free with no watermark.
+  ar: "مسارات صوت وفيديو غير محدودة، ومؤثرات وانتقالات غنية، وتصحيح ألوان، ومعالجة صوت وأدوات ترجمة — مبني على FFmpeg لتحرير أي صيغة تقريبًا مباشرة، ومجاني تمامًا دون علامة مائية."
 review:
   zh: |
     Kdenlive 是 KDE 社区维护多年的非线性剪辑器，功能密度直逼商业软件：无限轨道、关键帧动画、代理剪辑、丰富的特效转场和内置字幕编辑器，做复杂项目也扛得住。基于 FFmpeg，几乎任何格式都能直接拖进时间线。

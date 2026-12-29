@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 颜值与交互出众的现代化 AI 聊天与 Agent 工作区，支持一键自建
   en: Modern, design-forward AI chat workspace supporting local models, plugins,知识库 and self-hosting
+  ar: "مساحة عمل عصرية للدردشة مع الذكاء الاصطناعي تدعم النماذج المحلية والإضافات وقواعد المعرفة والاستضافة الذاتية"
 description:
   zh: 设计精致的现代化 AI 对话与助手平台，支持一键部署到 Vercel / Docker 或直接使用桌面客户端。兼容 Ollama 本地模型与全部主流大模型服务商，具备完善的分支对话、Artifacts 实时预览、本地知识库与插件生态。
   en: A polished AI chat workspace deployable via Docker or desktop app. Supports local Ollama models and major cloud providers, featuring branching conversations, live Artifacts preview, knowledge base management and MCP plugins.
+  ar: "مساحة عمل أنيقة للدردشة بالذكاء الاصطناعي قابلة للنشر عبر Docker أو كتطبيق مكتبي. تدعم نماذج Ollama المحلية وأبرز المزودين السحابيين، وتوفر المحادثات المتفرعة، والمعاينة الحية لـ Artifacts، وإدارة قواعد المعرفة، وإضافات MCP."
 review:
   zh: |
     LobeChat 是 开源工具 领域中一款值得长期留存的代表作。设计精致的现代化 AI 对话与助手平台，支持一键部署到 Vercel / Docker 或直接使用桌面客户端。兼容 Ollama 本地模型与全部主流大模型服务商，具备完善的分支对话、Artifacts 实时预览、本地知识库与插件生态。

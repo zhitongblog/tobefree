@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 一键抓取 YouTube 视频字幕
   en: Pull YouTube video transcripts in one call
+  ar: "اسحب النصوص التفريغية لفيديوهات YouTube في استدعاء واحد"
 description:
   zh: 一个 TypeScript 编写的 MCP 服务器，为 Agent 抓取 YouTube 视频的字幕/文字稿，支持多语言，请求从本机发起，便于做视频内容总结与分析。无需 API Key。
   en: A TypeScript MCP server that fetches YouTube video transcripts for agents, with multi-language support and requests made from your own machine — great for summarizing and analyzing video content. No API key required.
+  ar: "خادم MCP مكتوب بـ TypeScript يجلب النصوص التفريغية لفيديوهات YouTube للوكلاء مع دعم تعدد اللغات وتنفيذ الطلبات من جهازك مباشرةً — رائع لتلخيص محتوى الفيديو وتحليله. لا يتطلب مفتاح API."
 review:
   zh: |
     YouTube Transcript MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。一个 TypeScript 编写的 MCP 服务器，为 Agent 抓取 YouTube 视频的字幕/文字稿，支持多语言，请求从本机发起，便于做视频内容总结与分析。无需 API Key。

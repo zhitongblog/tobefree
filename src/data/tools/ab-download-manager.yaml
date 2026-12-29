@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 体验最接近 IDM 的现代化开源多线程桌面下载器，配齐浏览器自动接管扩展
   en: A modern, open-source multi-threaded desktop download manager built as a free IDM alternative
+  ar: "مدير تنزيلات عصري مفتوح المصدر ومتعدد الخيوط لسطح المكتب، بُني ليكون بديلًا مجانيًا لـ IDM"
 description:
   zh: Apache-2.0 开源的现代桌面多线程下载工具（Internet Download Manager / IDM 的最佳免费开源替代方案）。界面清爽现代（支持深色模式），支持自动接管 Chrome / Firefox 浏览器下载请求、多线程分块加速、排队计划任务与全局限速，彻底告别弹窗与过期假激活报错。
   en: An Apache-2.0 desktop download manager designed to replace paid IDM. Features multi-connection chunk acceleration, browser integration extensions, download queues, schedulers and speed limiters with zero ads.
+  ar: "مدير تنزيلات لسطح المكتب بترخيص Apache-2.0 صُمّم ليحل محل IDM المدفوع. يتميز بتسريع التنزيل عبر تقسيم الملفات إلى اتصالات متعددة، وإضافات للتكامل مع المتصفحات، وقوائم انتظار وجدولة للتنزيلات، ومحدّدات سرعة دون أي إعلانات."
 review:
   zh: |
     AB Download Manager 是 开源工具 领域中一款值得长期留存的代表作。Apache-2.0 开源的现代桌面多线程下载工具（Internet Download Manager / IDM 的最佳免费开源替代方案）。界面清爽现代（支持深色模式），支持自动接管 Chrome / Firefox 浏览器下载请求、多线程分块加速、排队计划任务与全局限速，彻底告别弹窗与过期假激活报错。

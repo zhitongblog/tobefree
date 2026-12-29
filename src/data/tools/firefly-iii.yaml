@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 跑在自己服务器上的个人财务系统
   en: A personal finance system running on your own server
+  ar: "نظام مالية شخصية يعمل على خادمك الخاص"
 description:
   zh: 自建的个人财务管理系统，网页界面。管理多个账户、预算、账单、储蓄目标和定期支出，支持规则引擎自动分类交易，提供丰富的报表和图表。有完整的 API，可以自己写脚本导入数据。
   en: A self-hosted personal finance manager with a web interface. It tracks multiple accounts, budgets, bills, savings goals and recurring expenses, auto-categorizes transactions through a rule engine, and offers extensive reports and charts. A full API lets you script your own imports.
+  ar: "مدير مالية شخصية مستضاف ذاتياً بواجهة ويب. يتتبع الحسابات المتعددة والميزانيات والفواتير وأهداف الادخار والمصروفات الدورية، ويصنّف المعاملات تلقائياً عبر محرك قواعد، ويقدّم تقارير ورسوماً بيانية شاملة. كما تتيح لك واجهة API الكاملة أتمتة عمليات الاستيراد."
 review:
   zh: |
     Firefly III 和 Actual Budget 的定位差别在于：Actual 是本地优先的桌面应用，

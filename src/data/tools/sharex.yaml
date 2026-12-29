@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 一键截图、录屏、上传的全能利器
   en: The all-in-one capture, record and upload powerhouse
+  ar: "الأداة الشاملة لالتقاط الشاشة وتسجيلها ورفعها"
 description:
   zh: 一键截取或录制屏幕任意区域，内置图片编辑、标注、GIF 录制和自动化工作流，支持上传到 80+ 目标。开源、无广告、无水印。
   en: Capture or record any part of your screen with one keystroke. Built-in editor, annotation, GIF recording and automation workflows, with upload to 80+ destinations. Open source, ad-free, no watermark.
+  ar: "التقط أي جزء من شاشتك أو سجّله بضغطة زر واحدة. يضم محرّرًا مدمجًا وأدوات تعليق وتسجيل GIF ومسارات أتمتة، مع إمكانية الرفع إلى أكثر من 80 وجهة. مفتوح المصدر وخالٍ من الإعلانات ودون علامات مائية."
 review:
   zh: |
     ShareX 是免费截图工具里功能天花板级别的存在。别的工具还在纠结要不要加水印、要不要付费解锁编辑器时，它已经把截图、录屏、GIF、OCR、上传、自动化流水线全都免费给你了。

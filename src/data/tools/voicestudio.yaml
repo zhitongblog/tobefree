@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 纯本地运行的开源 ElevenLabs 平替，集成声音克隆、视频配音与有声书制作
   en: Fully local open-source ElevenLabs alternative for voice cloning, video dubbing, and audiobooks
+  ar: "بديل محلي بالكامل ومفتوح المصدر لـ ElevenLabs لاستنساخ الصوت ودبلجة الفيديو والكتب الصوتية"
 description:
   zh: 在本地显卡或 Mac 上离线完成零样本声音克隆、音色设计、多语种视频配音翻译、语音转写与长文本有声书批量合成，不按字符数收费，音色数据留在本机。
   en: Run zero-shot voice cloning, voice design, multilingual video dubbing, transcription, and long-form audiobook generation completely offline on your own GPU or Mac with zero per-character fees.
+  ar: "شغّل استنساخ الصوت دون تدريب مسبق (Zero-shot)، وتصميم الصوت، ودبلجة الفيديو متعددة اللغات، والتفريغ الصوتي، وتوليد الكتب الصوتية الطويلة دون إنترنت بالكامل على بطاقة الرسوميات الخاصة بك أو جهاز Mac بلا أي رسوم لكل حرف."
 review:
   zh: |
     商业 AI 配音平台（如 ElevenLabs）按字符计费极贵，且上传人声样本存在隐私顾虑。VoiceStudio 将开源社区最强的语音合成、克隆与转写模型整合进一套干净的本地工作台中。

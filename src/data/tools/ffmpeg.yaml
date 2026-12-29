@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 几乎所有音视频软件的地基，你早就在用它了
   en: The foundation under nearly all media software — you already use it
+  ar: "الأساس الذي تقوم عليه تقريباً كل برامج الوسائط — أنت تستخدمه بالفعل"
 description:
   zh: 音视频处理的通用命令行工具与函数库。转码、剪切、合并、抽取音轨、压制字幕、调整分辨率码率、录屏、推流、批量处理，几乎所有你能想到的音视频操作它都能做。VLC、HandBrake、OBS、yt-dlp 等大量软件底层都依赖它。
   en: The universal command-line tool and library set for audio and video. Transcode, cut, concatenate, extract audio, burn subtitles, change resolution or bitrate, capture screens, stream and batch-process — nearly any media operation you can name. VLC, HandBrake, OBS, yt-dlp and a great deal of other software depend on it underneath.
+  ar: "مجموعة أدوات ومكتبات سطر الأوامر الشاملة للصوت والفيديو. تحويل الترميز، والقص، والدمج، واستخراج الصوت، ودمج الترجمة، وتغيير الدقة أو معدل البت، وتسجيل الشاشة، والبث، والمعالجة بالجملة — تقريباً كل عملية وسائط تخطر ببالك. وتعتمد عليه برامج VLC وHandBrake وOBS وyt-dlp وغيرها الكثير."
 review:
   zh: |
     FFmpeg 是那种"你没听说过，但你每天都在用"的软件。

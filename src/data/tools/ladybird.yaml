@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 十年来第一个全新浏览器引擎，还没到能用的阶段
   en: The first new browser engine in a decade — and not yet usable
+  ar: "أول محرك متصفح جديد منذ عقد — وليس جاهزًا للاستخدام بعد"
 description:
   zh: 从零写的独立浏览器，不基于 Chromium、WebKit 或 Gecko，是十多年来唯一一个全新的浏览器引擎。多进程架构，渲染、图片解码、网络各自独立。由非营利组织开发，Shopify、Cloudflare、Proton、JetBrains 提供赞助。目前处于 pre-alpha，官方定位是「只适合开发者使用」。
   en: An independent browser written from scratch, based on neither Chromium, WebKit nor Gecko — the only genuinely new browser engine in over a decade. It uses a multi-process architecture with separate renderer, image decoder and network processes. Development is run by a non-profit with sponsorship from Shopify, Cloudflare, Proton and JetBrains. It is currently pre-alpha and, in the project's own words, "only suitable for use by developers".
+  ar: "متصفح مستقل مكتوب من الصفر لا يعتمد على Chromium أو WebKit أو Gecko — المحرك الجديد فعلًا الوحيد منذ أكثر من عقد. يستخدم بنية متعددة العمليات تفصل التصيير وفك تشفير الصور والشبكة. تديره مؤسسة غير ربحية برعاية Shopify وCloudflare وProton وJetBrains. ما زال في مرحلة ما قبل ألفا وهو، بحسب وصف المشروع، \"مناسب للمطورين فقط\"."
 review:
   zh: |
     66.1k 颗星，BSD-2-Clause，一个从零开始写的浏览器引擎。

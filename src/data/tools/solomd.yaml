@@ -16,9 +16,11 @@ badges: [open-source, no-tracking, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: 免费开源的 Markdown 编辑器，一个文件，一个窗口，专心写
   en: A free, open-source Markdown editor — one file, one window, just write
+  ar: "محرّر Markdown مجاني ومفتوح المصدر — ملف واحد، نافذة واحدة، للكتابة فقط"
 description:
   zh: 轻量、无干扰的跨平台 Markdown 编辑器：实时预览、Wiki 链接、本地语义搜索、AutoGit 版本管理，还内置 MCP 与 CLI。离线优先，默认零遥测，永久免费。
   en: A lightweight, distraction-free cross-platform Markdown editor with live preview, wiki links, local semantic search, AutoGit versioning, plus built-in MCP and CLI. Offline-first, zero telemetry, free forever.
+  ar: "محرّر Markdown خفيف ومتعدد المنصات وخالٍ من المشتّتات، مع معاينة مباشرة، وروابط ويكي، وبحث دلالي محلي، وإصدارات تلقائية AutoGit، بالإضافة إلى MCP وCLI مدمجين. يعمل محليًا أولًا، بلا أي قياس عن بُعد، ومجاني إلى الأبد."
 review:
   zh: |
     SoloMD 是我们自己每天在用的 Markdown 编辑器，也是"自由软件"这件事最直接的实践。它免费、MIT 开源、

@@ -2,31 +2,40 @@ kind: skill
 name: Get Shit Done (GSD)
 accent: '#16A34A'
 initials: GD
-license: 'MIT'
+license: MIT
 website: https://github.com/open-gsd/gsd-core
 repo: https://github.com/open-gsd/gsd-core
-install: 'npx @opengsd/gsd-core@latest'
+install: npx @opengsd/gsd-core@latest
 featured: true
 popular: true
 selfMade: false
 added: '2026-07-05'
-tags: [claude-code, 工作流, spec-driven, 上下文工程, 社区]
-clients: [Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Windsurf]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - claude-code
+  - 工作流
+  - spec-driven
+  - 上下文工程
+  - 社区
+clients:
+  - Claude Code
+  - Codex
+  - Cursor
+  - OpenCode
+  - GitHub Copilot
+  - Windsurf
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: 规范驱动、上下文工程的 AI 编码工作流系统
   en: A spec-driven, context-engineering workflow system for AI coding
+  ar: نظام سير عمل قائم على المواصفات وهندسة السياق للبرمجة بالذكاء الاصطناعي
 description:
-  zh: >-
-    由 TÂCHES 发起、现由 open-gsd 社区维护（MIT）的 Claude Code 工作流框架。把开发拆成
-    讨论→计划→执行→验证→交付的循环，用 fresh-context 子 Agent 承担研究与规划，主会话保持精简，
-    产出干净的 git 历史与人机确认点。原始仓库曾在 GitHub 收获 6 万+ star。
-  en: >-
-    A Claude Code workflow framework started by TÂCHES and now maintained by the
-    open-gsd community (MIT). It breaks development into a discuss → plan → execute →
-    verify → ship loop, offloading research and planning to fresh-context subagents
-    so the main session stays lean, yielding clean git history and human checkpoints.
-    The original repo drew 60k+ GitHub stars.
+  zh: 由 TÂCHES 发起、现由 open-gsd 社区维护（MIT）的 Claude Code 工作流框架。把开发拆成 讨论→计划→执行→验证→交付的循环，用 fresh-context 子 Agent 承担研究与规划，主会话保持精简， 产出干净的 git 历史与人机确认点。原始仓库曾在 GitHub 收获 6 万+ star。
+  en: A Claude Code workflow framework started by TÂCHES and now maintained by the open-gsd community (MIT). It breaks development into a discuss → plan → execute → verify → ship loop, offloading research and planning to fresh-context subagents so the main session stays lean, yielding clean git history and human checkpoints. The original repo drew 60k+ GitHub stars.
+  ar: إطار سير عمل لـ Claude Code بدأه TÂCHES ويصونه الآن مجتمع open-gsd بموجب ترخيص MIT. يقسّم التطوير إلى دورة discuss → plan → execute → verify → ship، ويسند البحث والتخطيط إلى وكلاء فرعيين بسياق جديد لإبقاء الجلسة الرئيسية رشيقة، مع سجل Git نظيف ونقاط تحقق بشرية. حصد المستودع الأصلي أكثر من 60 ألف نجمة على GitHub.
 review:
   zh: |
     GSD 常和 Superpowers、gstack 一起被拿来比较，三者都想解决同一个痛点：让编码 Agent 别在长对话里

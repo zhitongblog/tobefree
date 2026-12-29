@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 图片界的 yt-dlp，整个图集一条命令下完
   en: yt-dlp for images — an entire gallery in one command
+  ar: "بمثابة yt-dlp للصور — معرض كامل بأمر واحد"
 description:
   zh: 命令行图片批量下载器，支持数百个图站和社交平台。给它一个图集、用户主页或标签页的链接，它会按原始画质下载全部图片，并按可配置的规则组织目录和文件名，同时保存元数据。
   en: A command-line batch image downloader supporting hundreds of image hosts and social platforms. Give it a gallery, user page or tag URL and it downloads every image at original quality, organizing directories and filenames by configurable rules while saving metadata alongside.
+  ar: "أداة سطر أوامر لتنزيل الصور بالجملة تدعم مئات مواقع استضافة الصور والمنصات الاجتماعية. أعطها رابط معرض أو صفحة مستخدم أو وسم فتنزل كل الصور بجودتها الأصلية، مع تنظيم المجلدات وأسماء الملفات وفق قواعد قابلة للضبط وحفظ البيانات الوصفية بجانبها."
 review:
   zh: |
     保存网上的图片，手动做是一张张右键另存为——遇到几百张的图集就没法办了。

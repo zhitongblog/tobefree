@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 把语义判断变成 Unix 管道命令，用退出码和标准输出衔接 Shell 脚本
   en: A Unix command-line utility for evaluating semantic predicates in shell pipelines
+  ar: "أداة سطر أوامر بأسلوب Unix لتقييم المُسنَدات الدلالية داخل أنابيب الطرفية"
 description:
   zh: 遵循 Unix 哲学的轻量级命令行工具，将 Jev 的二元判断、多选分类与打分原语暴露为标准 CLI 命令。可以直接在管道（pipe）里对日志、提交信息或文本流做毫秒级语义过滤，并用标准退出码配合 if / xargs 编写自动化脚本。
   en: A Unix-philosophy CLI that exposes Jev boolean, select and score primitives to shell pipelines. Pipe logs, commit messages or text streams into SemDecide and branch on semantic predicates using standard exit codes and xargs.
+  ar: "أداة سطر أوامر تتبع فلسفة Unix وتُتيح دوال Jev المنطقية والانتقائية والتقييمية داخل أنابيب الطرفية. مرّر السجلات أو رسائل الالتزام أو تدفقات النصوص إلى SemDecide وتفرّع بناءً على الشروط الدلالية باستخدام رموز الخروج القياسية وxargs."
 review:
   zh: |
     SemDecide 是 开源工具 领域中一款值得长期留存的代表作。遵循 Unix 哲学的轻量级命令行工具，将 Jev 的二元判断、多选分类与打分原语暴露为标准 CLI 命令。可以直接在管道（pipe）里对日志、提交信息或文本流做毫秒级语义过滤，并用标准退出码配合 if / xargs 编写自动化脚本。

@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 专为游戏开黑与兴趣社区打造的开源 Discord 平替，不卖用户数据
   en: Open-source, user-first chat and voice platform built as a privacy-respecting alternative to Discord
+  ar: "منصة دردشة وصوت مفتوحة المصدر تضع المستخدم أولًا، كبديل يحترم الخصوصية لـ Discord"
 description:
   zh: AGPL-3.0 开源的现代社区与游戏语音聊天平台。操作逻辑与 Discord 几乎零学习成本（支持自建服务器分组、自定义角色权限、文字频道与低延迟语音频道），但前后端代码全部开源，不拿你的聊天记录训练商业广告模型，也支持自己架设私有服务端。
   en: An AGPL-3.0 chat platform built from the ground up to feel immediately familiar to Discord users — with servers, custom roles, text channels and voice rooms — while remaining open source and self-hostable.
+  ar: "منصة دردشة بترخيص AGPL-3.0 مبنية من الصفر لتبدو مألوفة فورًا لمستخدمي Discord — مع خوادم وأدوار مخصّصة وقنوات نصية وغرف صوتية — مع بقائها مفتوحة المصدر وقابلة للاستضافة الذاتية."
 review:
   zh: |
     Revolt 是 开源工具 领域中一款值得长期留存的代表作。AGPL-3.0 开源的现代社区与游戏语音聊天平台。操作逻辑与 Discord 几乎零学习成本（支持自建服务器分组、自定义角色权限、文字频道与低延迟语音频道），但前后端代码全部开源，不拿你的聊天记录训练商业广告模型，也支持自己架设私有服务端。

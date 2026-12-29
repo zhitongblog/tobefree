@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 全能开源安全与漏洞扫描器，一键体检 Docker 镜像、代码依赖、K8s 配置与 SBOM
   en: Comprehensive open-source vulnerability, misconfiguration, and secret scanner for containers and codebases
+  ar: "ماسح شامل ومفتوح المصدر للثغرات وأخطاء الإعداد والأسرار المسرّبة في الحاويات وقواعد الشيفرة"
 description:
   zh: 由 Aqua Security 开源的行业标准扫描工具。支持扫描容器镜像、本地文件系统、Git 仓库、虚拟机镜像与 IaC（Terraform/Dockerfile/K8s）配置缺陷及软件物料清单（SBOM）。
   en: Finds CVEs, OS package vulnerabilities, language dependency flaws, IaC misconfigurations, and leaked secrets across Docker images, filesystems, and Git repositories.
+  ar: "يكتشف ثغرات CVE، وثغرات حزم نظام التشغيل، وأعطال التبعيات البرمجية، وأخطاء إعداد IaC، والأسرار المسرّبة عبر صور Docker وأنظمة الملفات ومستودعات Git."
 review:
   zh: |
     不管是拉取别人的 Docker 镜像自建服务，还是发布自己的项目，跑一行 `trivy image` 或 `trivy fs .` 就能把系统底层包、npm/pip/Go 依赖漏洞和 Dockerfile 配置风险查个底朝天，Apache-2.0 完全免费开源。

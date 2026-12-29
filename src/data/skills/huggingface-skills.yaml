@@ -10,20 +10,30 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [huggingface, 模型训练, 数据集, 机器学习, 官方]
-clients: [Claude Code, Codex, Cursor, Gemini CLI]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - huggingface
+  - 模型训练
+  - 数据集
+  - 机器学习
+  - 官方
+clients:
+  - Claude Code
+  - Codex
+  - Cursor
+  - Gemini CLI
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: Hugging Face 官方技能：建数据集、训模型、做评估
   en: Official Hugging Face skills for datasets, training and evals
+  ar: مهارات Hugging Face الرسمية لمجموعات البيانات والتدريب والتقييم
 description:
-  zh: >-
-    Hugging Face 官方开源（Apache-2.0）的技能集，让 Agent 熟练使用 Hub：创建和处理数据集、微调与训练模型、跑评估、发布到 Hub。部分操作需要 Hugging
-    Face 免费账号。
-  en: >-
-    Official open-source (Apache-2.0) skills from Hugging Face that make agents fluent with the Hub
-    — create and process datasets, fine-tune and train models, run evaluations and publish. Some
-    actions need a free Hugging Face account.
+  zh: Hugging Face 官方开源（Apache-2.0）的技能集，让 Agent 熟练使用 Hub：创建和处理数据集、微调与训练模型、跑评估、发布到 Hub。部分操作需要 Hugging Face 免费账号。
+  en: Official open-source (Apache-2.0) skills from Hugging Face that make agents fluent with the Hub — create and process datasets, fine-tune and train models, run evaluations and publish. Some actions need a free Hugging Face account.
+  ar: 'مهارات رسمية ومفتوحة المصدر (Apache-2.0) من Hugging Face تُمكّن الوكلاء من التعامل بسلاسة مع Hub: إنشاء مجموعات البيانات ومعالجتها، وضبط النماذج وتدريبها، وتشغيل التقييمات والنشر. تتطلب بعض الإجراءات حساب Hugging Face مجانياً.'
 review:
   zh: |
     Hugging Face Skills 是面向现代 AI 辅助编程与工作流的开源 AI Agent 技能包（Agent Skill）。Hugging Face 官方开源（Apache-2.0）的技能集，让 Agent 熟练使用 Hub：创建和处理数据集、微调与训练模型、跑评估、发布到 Hub。部分操作需要 Hugging Face 免费账号。

@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, self-hostable]
 tagline:
   zh: 专为 Agent 打造的实时搜索、抓取与爬站
   en: Real-time search, extract, map and crawl built for agents
+  ar: "بحث فوري واستخراج وتخطيط وزحف مصمّم للوكلاء"
 description:
   zh: Tavily 官方的 MCP 服务器，把实时网页搜索、内容提取、站点地图与整站爬取四合一，结果面向 LLM 优化、可直接引用，非常适合做检索增强与自动化研究。需要免费 API Key。
   en: Tavily's official MCP server bundling real-time web search, content extraction, site mapping and full-site crawl, with LLM-optimized, citation-ready results — a natural fit for RAG and automated research. Requires a free API key.
+  ar: "خادم MCP الرسمي من Tavily يجمع البحث الفوري على الويب واستخراج المحتوى ورسم خرائط المواقع والزحف الكامل، مع نتائج محسّنة لنماذج اللغة وجاهزة للإسناد — مناسب بطبيعته لـ RAG والبحث المؤتمت. يتطلب مفتاح API مجانياً."
 review:
   zh: |
     Tavily 是专门为 AI Agent 设计的搜索 API，把「搜索、提取、建图、爬站」四件事打包成一个 MCP 服务器。它不只返回链接，还会把网页内容清洗成结构化、可直接引用的结果，省去了 Agent 自己抓取和解析的麻烦，非常适合做检索增强（RAG）和自动化研究。

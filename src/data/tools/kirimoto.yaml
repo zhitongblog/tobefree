@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 直接在浏览器本地完成 3D 打印切片、CNC 铣削刀路与激光切割排版的开源工具
   en: Browser-based open-source slicer and toolpath generator for 3D printing, CNC milling and laser cutting
+  ar: "برنامج تقطيع ومولّد مسارات مفتوح المصدر يعمل داخل المتصفح للطباعة ثلاثية الأبعاد وCNC والليزر"
 description:
   zh: MIT 开源的三合一数字化制造切片器。无需安装几百兆的桌面切片软件，打开网页即可在浏览器本地将 STL / STEP 模型生成 FDM/SLA 3D 打印 G-code、三轴 CNC 加工刀路或激光切割矢量路径，模型数据完全留在本地。
   en: An MIT-licensed client-side web slicer that generates G-code and toolpaths for FDM/SLA 3D printers, CNC mills and laser cutters right in your browser with zero cloud uploads.
+  ar: "أداة تقطيع ويب من جهة العميل برخصة MIT تولّد G-code ومسارات لطابعات FDM/SLA ثلاثية الأبعاد ومخارط CNC وقواطع الليزر مباشرة في متصفحك دون أي رفع سحابي."
 review:
   zh: |
     Kiri:Moto 是 开源工具 领域中一款值得长期留存的代表作。MIT 开源的三合一数字化制造切片器。无需安装几百兆的桌面切片软件，打开网页即可在浏览器本地将 STL / STEP 模型生成 FDM/SLA 3D 打印 G-code、三轴 CNC 加工刀路或激光切割矢量路径，模型数据完全留在本地。

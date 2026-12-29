@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 装上就能读 RSS，不用搭服务器
   en: Read RSS immediately — no server to set up
+  ar: "اقرأ خلاصات RSS فوراً — دون الحاجة إلى إعداد خادم"
 description:
   zh: 桌面 RSS 阅读器，本机直接抓取订阅源，不需要任何后端服务。支持全文抓取、关键词过滤、离线阅读、深色模式和多种阅读视图，也能连接 Inoreader、Feedbin、Miniflux、FreshRSS 等服务同步。
   en: A desktop RSS reader that fetches feeds directly, with no backend required. It supports full-text retrieval, keyword filtering, offline reading, dark mode and several reading layouts, and can also sync with services such as Inoreader, Feedbin, Miniflux and FreshRSS.
+  ar: "قارئ RSS مكتبي يجلب الخلاصات مباشرة من دون أي خادم خلفي. يدعم جلب النص الكامل والتصفية بالكلمات المفتاحية والقراءة دون اتصال والوضع الداكن وعدة تخطيطات للقراءة، ويمكنه أيضاً المزامنة مع خدمات مثل Inoreader وFeedbin وMiniflux وFreshRSS."
 review:
   zh: |
     自建 RSS 服务器的好处是多设备同步，代价是你得先有一台服务器。

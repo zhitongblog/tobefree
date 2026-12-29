@@ -26,9 +26,11 @@ badges:
 tagline:
   zh: MIT 开源的 Claude Code SEO / AEO / GEO 优化插件，含 12 项技能与 5 个审计代理
   en: MIT-licensed Claude Code plugin for SEO, AEO, and GEO audits — 12 skills, 5 agents, and 3 commands
+  ar: "إضافة Claude Code برخصة MIT لتدقيق SEO وAEO وGEO — تضم 12 مهارة و5 وكلاء و3 أوامر"
 description:
   zh: 面向站长与开发者的开源 Claude Code 插件，内置 12 个技能、5 个专用子代理与 3 条快捷命令，可直接在本地代码库或站点上执行技术 SEO 体检、AI 搜索可见度（GEO/AEO）诊断、结构化 Schema 生成、关键词聚类与死链检查。
   en: An open-source Claude Code plugin packing 12 skills, 5 agents, and 3 commands to audit technical SEO and AI search visibility (AEO/GEO), plan content, generate structured JSON-LD schema, cluster keywords, and detect broken links.
+  ar: "إضافة مفتوحة المصدر لـ Claude Code تضم 12 مهارة و5 وكلاء و3 أوامر لتدقيق تحسين محركات البحث التقني (SEO) والظهور في بحث الذكاء الاصطناعي (AEO/GEO)، وتخطيط المحتوى، وتوليد مخطط JSON-LD المهيكل، وتجميع الكلمات المفتاحية، واكتشاف الروابط المعطلة."
 review:
   zh: |-
     MIT 协议开源，直接运行在你现有的 Claude Code 会话模型之上，无需额外注册 Akii 账号即可安装使用。

@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 为全球任意刺眼白底网站实时生成舒适深色模式的 MIT 开源浏览器扩展
   en: MIT-licensed browser extension that creates real-time dark themes for every website on the fly
+  ar: "إضافة متصفح برخصة MIT تنشئ سمات داكنة فورية لكل موقع إلكتروني"
 description:
   zh: 拥有数百万用户的 MIT 开源护眼浏览器扩展。智能分析网页 CSS 与对比度，把刺眼的纯白网页实时转换为柔和的深色主题（而不会把照片和视频错误反色），完全不含任何广告插入或浏览记录上传。
   en: An MIT-licensed browser extension that analyzes page styles in real time to invert bright white websites into high-contrast dark modes without mangling images, with zero ads or tracking.
+  ar: "إضافة متصفح برخصة MIT تحلل أنماط الصفحات في الوقت الفعلي لتحويل المواقع الساطعة ذات الخلفيات البيضاء إلى أوضاع داكنة عالية التباين دون تشويه الصور، ومن دون أي إعلانات أو تتبع."
 review:
   zh: |
     Dark Reader 是 开源工具 领域中一款值得长期留存的代表作。拥有数百万用户的 MIT 开源护眼浏览器扩展。智能分析网页 CSS 与对比度，把刺眼的纯白网页实时转换为柔和的深色主题（而不会把照片和视频错误反色），完全不含任何广告插入或浏览记录上传。

@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: Arduino 与树莓派创客必用的开源电子设计软件，面包板接线图一键同步转 PCB
   en: Open-source electronics design tool that bridges breadboard prototypes, schematics and PCBs
+  ar: "أداة تصميم إلكترونيات مفتوحة المصدر تربط بين نماذج لوحة التجارب والمخططات ولوحات PCB"
 description:
   zh: 创客与硬件教程里出镜率最高的 GPL-3.0 开源电子设计软件。你只需在可视化的虚拟面包板上把传感器、电阻与 Arduino 开发板用杜邦线连好，软件就会自动同步生成标准电路原理图与可打样的 PCB 版图。
   en: A GPL-3.0 electronics prototyping tool that lets makers wire virtual breadboards with Arduino and Raspberry Pi components and switch seamlessly to schematics and PCB layout.
+  ar: "أداة نماذج أولية إلكترونية برخصة GPL-3.0 تتيح للصنّاع توصيل لوحات تجارب افتراضية بمكونات Arduino وRaspberry Pi والانتقال بسلاسة إلى المخططات التوضيحية وتصميم لوحات PCB."
 review:
   zh: |
     Fritzing 是 开源工具 领域中一款值得长期留存的代表作。创客与硬件教程里出镜率最高的 GPL-3.0 开源电子设计软件。你只需在可视化的虚拟面包板上把传感器、电阻与 Arduino 开发板用杜邦线连好，软件就会自动同步生成标准电路原理图与可打样的 PCB 版图。

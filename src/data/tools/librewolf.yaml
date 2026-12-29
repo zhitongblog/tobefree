@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 把 Firefox 里所有回传厂商的东西拆干净
   en: Firefox with every phone-home path removed
+  ar: "متصفح Firefox مع إزالة كل مسار لإرسال البيانات للخارج"
 description:
   zh: 基于 Firefox 的独立分支，出厂就关掉全部遥测、崩溃上报、赞助磁贴和 Pocket 推荐，预装 uBlock Origin，默认开启严格追踪防护。不需要账号，装完就是干净状态，不用自己调几十项 about:config。
   en: An independent Firefox fork that ships with all telemetry, crash reporting, sponsored tiles and Pocket recommendations removed, uBlock Origin preinstalled and strict tracking protection on by default. No account, clean from the first launch, no about:config marathon needed.
+  ar: "نسخة متفرعة مستقلة من Firefox تأتي مع إزالة جميع القياسات عن بُعد وتقارير الأعطال والبلاطات الممولة وتوصيات Pocket، ومع تثبيت uBlock Origin مسبقًا وتفعيل الحماية الصارمة من التتبع افتراضيًا. دون حساب، نظيف منذ التشغيل الأول، دون ماراثون إعداد about:config."
 review:
   zh: |
     Firefox 本身已经算隐私友好了，但它仍然默认开着遥测、新标签页会推赞助内容、还捆着 Pocket。

@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "最轻的本地语音转文字桌面应用，安装包只有几十 MB"
   en: "The lightest local transcription desktop app — a few dozen MB to install"
+  ar: "أخف تطبيق تفريغ صوتي محلي لسطح المكتب — بضع عشرات من الميجابايت فقط للتثبيت"
 description:
   zh: "跨平台的本地语音转文字桌面应用，点开拖文件就能用，完全离线。安装包在同类里最小：Windows 43.2 MB、macOS 39.8 MB、Linux deb 约 38 MB，约为 Buzz macOS 版的十分之一。"
   en: "A cross-platform desktop transcription app: open it, drag a file in, fully offline. Its installers are the smallest of the class at 43.2 MB on Windows, 39.8 MB on macOS and roughly 38 MB for the Linux deb — about a tenth of Buzz's macOS build."
+  ar: "تطبيق تفريغ صوتي متعدد المنصات لسطح المكتب: افتحه، واسحب ملفًا إليه، ويعمل بالكامل دون إنترنت. مثبّتاته هي الأصغر في فئتها بحجم 43.2 ميجابايت على Windows، و39.8 ميجابايت على macOS، ونحو 38 ميجابايت لحزمة deb على Linux — أي نحو عُشر حجم نسخة macOS من Buzz."
 review:
   zh: |
     Vibe 走的是轻的路子。7,091 颗星，MIT 协议，最新 v3.0.23（2026 年 7 月 15 日），

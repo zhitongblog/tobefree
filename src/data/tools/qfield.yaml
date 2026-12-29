@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: QGIS 官方生态的离线移动地理信息与野外地图采集 App
   en: Open-source mobile GIS and offline map fieldwork app built directly on QGIS
+  ar: "تطبيق GIS محمول مفتوح المصدر للعمل الميداني والخرائط دون اتصال مبني مباشرةً على QGIS"
 description:
   zh: 把桌面端 QGIS 工程和离线底图直接带到手机和平板上。无网络环境下也能高精度查看自定义图层、GPS 定位打点、测量距离面积并填写野外调研表单，数据完全保存在本地文件里。
   en: Takes full QGIS projects and offline map layers onto phones and tablets. View custom vector/raster maps, record GPS points and tracks, measure geometry, and fill field survey forms completely offline with local storage.
+  ar: "ينقل مشاريع QGIS الكاملة وطبقات الخرائط دون اتصال إلى الهواتف والأجهزة اللوحية. استعرض الخرائط المتجهة والنقطية المخصّصة، وسجّل نقاط ومسارات GPS، وقِس الأشكال الهندسية، واملأ نماذج المسح الميداني دون اتصال بالكامل مع التخزين المحلي."
 review:
   zh: |-
     GPL-2.0 协议开源，和目录里已收录的桌面 GIS 标杆 QGIS 无缝衔接。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: VS Code 和 JetBrains 里的 Copilot 替代，模型自己接
   en: A Copilot replacement inside VS Code and JetBrains, with the model your choice
+  ar: "بديل Copilot داخل VS Code وJetBrains، والنموذج من اختيارك"
 description:
   zh: VS Code 与 JetBrains 的 AI 编程扩展，提供行内自动补全、选中代码对话改写、按文件与仓库提问。模型完全由你配置，可以补全用本地小模型、对话用云端大模型，Ollama、LM Studio、各家 API 都能接。
   en: An AI coding extension for VS Code and JetBrains offering inline autocomplete, chat-driven rewriting of selected code, and questions scoped to a file or the repository. The model is entirely yours to configure — a small local model for completion and a large cloud model for chat, via Ollama, LM Studio or any provider API.
+  ar: "إضافة برمجة بالذكاء الاصطناعي لـ VS Code وJetBrains توفّر الإكمال التلقائي داخل السطر، وإعادة كتابة الشيفرة المحددة عبر المحادثة، وطرح أسئلة ضمن نطاق ملف أو المستودع كاملًا. يمكنك إعداد النموذج كما تشاء — نموذج محلي صغير للإكمال ونموذج سحابي كبير للدردشة، عبر Ollama أو LM Studio أو أي مزوّد API."
 review:
   zh: |
     Apache-2.0 协议，3.59 万颗星。

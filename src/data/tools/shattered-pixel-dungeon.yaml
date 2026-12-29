@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 零广告、零氪金抽卡、纯靠策略通关的开源像素地牢 Roguelike 神作
   en: A traditional open-source roguelike pixel dungeon crawler RPG with zero ads or microtransactions
+  ar: "لعبة RPG كلاسيكية مفتوحة المصدر من نوع roguelike لاستكشاف الأبراج المحصّنة برسوم البكسل بلا إعلانات أو مشتريات داخل التطبيق"
 description:
   zh: GPL-3.0 开源的《破碎的像素地牢》。每一局都是随机生成的 26 层地牢、随机药水卷轴鉴定与五大独特职业，没有任何体力限制、复活广告或属性内购，GitHub Releases 与 F-Droid 直接提供全平台免费安装包。
   en: A beloved GPL-3.0 roguelike RPG with five distinct heroes, randomized levels and hundreds of items across 26 dungeon floors — completely playable offline with zero ads or pay-to-win microtransactions.
+  ar: "لعبة roguelike RPG محبوبة بترخيص GPL-3.0 تضم خمسة أبطال مختلفين ومستويات عشوائية ومئات العناصر عبر 26 طابقًا — قابلة للعب بالكامل دون اتصال وبلا إعلانات أو مشتريات مدفوعة تمنح أفضلية."
 review:
   zh: |
     Shattered Pixel Dungeon 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的《破碎的像素地牢》。每一局都是随机生成的 26 层地牢、随机药水卷轴鉴定与五大独特职业，没有任何体力限制、复活广告或属性内购，GitHub Releases 与 F-Droid 直接提供全平台免费安装包。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 用浏览器连远程桌面，什么客户端都不用装
   en: Remote desktop in a browser — no client to install anywhere
+  ar: "سطح مكتب بعيد داخل المتصفح — دون الحاجة لتثبيت أي عميل في أي مكان"
 description:
   zh: 无客户端的远程桌面网关。部署在服务器上之后，任何设备只要有浏览器就能连接内网里的机器，支持 RDP、VNC 和 SSH 协议。不需要在使用的设备上安装任何软件，也不需要给每台目标机器做端口映射。
   en: A clientless remote desktop gateway. Once deployed on a server, any device with a browser can reach machines on the internal network over RDP, VNC or SSH. Nothing is installed on the device you are using, and no per-machine port forwarding is required.
+  ar: "بوابة سطح مكتب بعيد بدون عميل. بمجرد نشرها على خادم، يمكن لأي جهاز مزود بمتصفح الوصول إلى أجهزة الشبكة الداخلية عبر RDP أو VNC أو SSH. لا يُثبَّت شيء على الجهاز الذي تستخدمه، ولا حاجة لتمرير المنافذ لكل جهاز."
 review:
   zh: |
     远程桌面的常见麻烦是"你手上这台设备装不了客户端"：

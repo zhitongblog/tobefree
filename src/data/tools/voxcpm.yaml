@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 面壁智能开源的免分词器（Tokenizer-Free）连续表征语音生成与零样本声音克隆工具
   en: Open-source tokenizer-free speech generation and zero-shot voice cloning toolkit by OpenBMB
+  ar: "أداة مفتوحة المصدر لتوليد الكلام بلا Tokenizer واستنساخ الصوت دون تدريب مسبق من OpenBMB"
 description:
   zh: 摒弃传统离散语音 Token 损失，直接在连续语音空间建模，支持中英双语高表现力语音合成、一句话零样本音色克隆与细粒度情感语调控制，可全离线本地部署。
   en: Models speech directly in continuous space without discrete tokenizer loss, delivering expressive bilingual TTS, zero-shot voice cloning, and fine-grained emotion control offline.
+  ar: "تُنمذج الكلام مباشرةً في الفضاء المستمر دون فقدان بسبب التقطيع المنفصل، لتقدّم تحويل نص إلى كلام ثنائي اللغة ومعبّر، واستنساخًا صوتيًا فوريًا، وتحكمًا دقيقًا بالمشاعر دون إنترنت."
 review:
   zh: |
     传统开源 TTS 模型常因离散量化导致笑声、叹气或情绪起伏生硬。OpenBMB（面壁智能）开源的 VoxCPM 采用免 Tokenizer 的连续语音扩散架构，在中英文自然度、韵律连贯性和零样本克隆还原度上表现惊艳，Apache-2.0 协议允许个人与商业免费使用。

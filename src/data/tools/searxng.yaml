@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 聚合几十个搜索引擎，不记录你，也不给你画像
   en: Aggregates dozens of search engines, without logging you or building a profile
+  ar: "يجمع نتائج عشرات محركات البحث دون تسجيل نشاطك أو بناء ملف شخصي عنك"
 description:
   zh: 开源的元搜索引擎，把 Google、Bing、维基百科、GitHub 等几十个来源的结果聚合到一个页面，中间不插广告、不记录查询、不建立用户画像。可以直接用别人架好的公共实例，也可以用 Docker 在自己的服务器上跑一套。
   en: An open-source metasearch engine that aggregates results from dozens of sources — Google, Bing, Wikipedia, GitHub and more — onto one page with no injected ads, no query logging and no user profiling. Use a public instance someone else runs, or bring up your own with Docker.
+  ar: "محرّك بحث جامع (metasearch) مفتوح المصدر يجمع النتائج من عشرات المصادر — Google وBing وWikipedia وGitHub وغيرها — في صفحة واحدة دون إعلانات مدمجة أو تسجيل لاستعلاماتك أو تنميط سلوكك. استخدم نسخة عامة يديرها غيرك، أو شغّل نسختك الخاصة عبر Docker."
 review:
   zh: |
     AGPL-3.0，36.7k 颗星。

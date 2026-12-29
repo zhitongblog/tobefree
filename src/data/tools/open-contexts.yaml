@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: macOS 开源单窗口切换器与工作区侧边栏，用快捷键直达任意窗口
   en: Open-source macOS window switcher and sidebar for jumping straight to any window
+  ar: "مُبدّل نوافذ وشريط جانبي مفتوح المصدر لنظام macOS للقفز مباشرة إلى أي نافذة"
 description:
   zh: 针对 macOS 默认 ⌘Tab 只能按应用切换的痛点，Open Contexts 允许按单个窗口快速检索、切换，并把跨应用的多个窗口保存成工作区分组，常驻在屏幕边缘侧边栏里一键召回。
   en: Fixes macOS’s app-level ⌘Tab switching by letting you search and jump directly to individual windows, save cross-app window groups, and keep them one click away in a screen-edge sidebar.
+  ar: "يعالج محدودية تبديل التطبيقات ⌘Tab في macOS عبر إتاحة البحث والانتقال المباشر إلى النوافذ الفردية، وحفظ مجموعات النوافذ عبر التطبيقات المختلفة، وإبقائها على بُعد نقرة واحدة في شريط جانبي على حافة الشاشة."
 review:
   zh: |-
     Apache-2.0 协议开源，支持 macOS 13 及以上版本。

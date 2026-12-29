@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 把文章存下来慢慢读，而且是真的存下来了
   en: Save articles to read later — and they are genuinely saved
+  ar: "احفظ المقالات لتقرأها لاحقًا — وتُحفظ لديك فعلًا"
 description:
   zh: 自建的稍后读服务。一键保存网页，它会抓取正文并去掉广告、弹窗和侧边栏，生成干净的阅读版本存进你的库。支持标签、全文搜索、标注、导出 EPUB/PDF/MOBI，有浏览器扩展和手机 App。
   en: A self-hosted read-later service. Save a page with one click and it extracts the article text, stripping ads, pop-ups and sidebars into a clean reading version stored in your library. It supports tags, full-text search, annotations, and export to EPUB, PDF and MOBI, with browser extensions and mobile apps.
+  ar: "خدمة قراءة لاحقًا مستضافة ذاتيًا. احفظ أي صفحة بنقرة واحدة فتستخلص نص المقال وتزيل الإعلانات والنوافذ المنبثقة والأشرطة الجانبية لتقدّم نسخة قراءة نظيفة محفوظة في مكتبتك. تدعم الوسوم والبحث في كامل النص والتعليقات والتصدير إلى EPUB وPDF وMOBI مع إضافات للمتصفح وتطبيقات للهاتف."
 review:
   zh: |
     "稍后读"服务的历史给人上了一课：Pocket 被收购、多次改版、

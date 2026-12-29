@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 现代、多彩的 Rust 版 ls 替代工具，原生集成 Git 状态、文件图标与树状视图
   en: A modern, colorful Rust replacement for ls with Git status, file icons, and tree views
+  ar: "بديل حديث ومليء بالألوان بلغة Rust للأمر ls مع حالة Git وأيقونات الملفات وعرض الشجرة"
 description:
   zh: 经典项目 exa 的社区活跃继任者。用颜色区分文件类型与权限，直接在文件列表旁显示每个文件的 Git 修改状态、目录树层级与扩展属性。
   en: The actively maintained community successor to exa. Color-codes file types and permissions while displaying inline Git repository status, Nerd Font icons, and recursive tree views.
+  ar: "الخليفة المجتمعي النشط لمشروع exa. يلوّن أنواع الملفات وصلاحياتها مع عرض حالة مستودع Git مباشرة وأيقونات Nerd Font وعروض شجرية متكررة."
 review:
   zh: |
     传统的 `ls` 命令几十年没有变过，信息黑白单调。在原 `exa` 停止维护后，开源社区接棒推出了 eza，不仅修复了大量陈年 Bug，还加入了更丰富的 Git 状态展示、超链接支持和配色主题。

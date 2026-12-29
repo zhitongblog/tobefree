@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 安卓上看视频不进广告、能后台播、不要账号
   en: Watch on Android with no ads, background playback and no account
+  ar: "شاهد الفيديو على Android بلا إعلانات، مع تشغيل في الخلفية ودون حساب"
 description:
   zh: 安卓上的第三方视频前端，不调用任何官方客户端库，也不需要登录账号。没有贴片和插播广告，支持后台播放与画中画、下载视频音频到本地、订阅频道存在本机、导入导出订阅列表。
   en: A third-party video front-end for Android that links against no official client libraries and needs no account. There are no pre-roll or mid-roll ads; it supports background and picture-in-picture playback, downloading video and audio locally, and subscriptions stored on the device with import and export.
+  ar: "واجهة فيديو خارجية لنظام Android لا تعتمد على مكتبات العميل الرسمية ولا تتطلب أي حساب. لا توجد إعلانات قبل الفيديو أو أثناؤه؛ وتدعم التشغيل في الخلفية ووضع صورة داخل صورة، وتنزيل الفيديو والصوت محليًا، وحفظ الاشتراكات على الجهاز مع إمكانية الاستيراد والتصدير."
 review:
   zh: |
     GPL-3.0 协议，3.97 万颗星。

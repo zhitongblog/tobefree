@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Rust 编写的全能开发环境版本管理器与任务运行器，一举替代 nvm、pyenv、asdf 与 direnv
   en: Fast Rust polyglot tool version manager, environment manager, and task runner replacing nvm, asdf, and direnv
+  ar: "مدير إصدارات أدوات وبيئات ومشغّل مهام سريع متعدد اللغات بلغة Rust يحل محل nvm وasdf وdirenv"
 description:
   zh: 用极速无垫片（shim-less）架构统一管理 Node.js、Python、Go、Rust、Java 等数百种开发工具版本，内置按目录自动切换的环境变量管理与并行任务执行器。
   en: Manages hundreds of dev runtimes (Node, Python, Go, Rust, Java, etc.) without slow shell shims, while bundling directory-scoped environment variables and a fast project task runner.
+  ar: "يدير مئات بيئات التشغيل التطويرية (مثل Node وPython وGo وRust وJava وغيرها) دون طبقات shell البطيئة، مع دمج متغيرات البيئة الخاصة بكل مجلد ومشغّل مهام سريع للمشاريع."
 review:
   zh: |
     以前配置一台新开发机，往往要装 nvm 管 Node、pyenv 管 Python、sdkman 管 Java、direnv 管环境变量，不仅拖慢终端启动速度，还容易互相冲突。mise 用一个 Rust 二进制文件把这四件事全干了。

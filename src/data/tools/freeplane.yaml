@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 思维导图不该按月收费，节点也不该限制数量
   en: Mind maps should not be a monthly subscription, or capped by node count
+  ar: "الخرائط الذهنية لا ينبغي أن تكون باشتراك شهري أو محدودة بعدد العُقد"
 description:
   zh: 开源思维导图与大纲工具，用于头脑风暴、知识整理、项目规划和会议记录。节点数不限、导出无水印、文件存在本地。支持节点样式、图标、条件格式、公式计算、脚本自动化和加密节点。Windows 安装包约 102 MB。
   en: An open-source mind mapping and outlining tool for brainstorming, organizing knowledge, planning projects and taking meeting notes. No node limits, no watermarked exports, files stored locally. It supports node styling, icons, conditional formatting, formulas, scripting and encrypted nodes. The Windows installer is about 102 MB.
+  ar: "أداة مفتوحة المصدر لرسم الخرائط الذهنية والتخطيط الهيكلي للعصف الذهني وتنظيم المعرفة وتخطيط المشاريع وتدوين محاضر الاجتماعات. لا قيود على عدد العُقد، ولا علامات مائية عند التصدير، وتُحفظ الملفات محلياً. تدعم تنسيق العُقد والأيقونات والتنسيق الشرطي والمعادلات والبرمجة النصية وتشفير العُقد. يبلغ حجم مثبّت Windows نحو 102 MB."
 review:
   zh: |
     思维导图软件是订阅制渗透得最彻底的品类之一：免费版限 100 个节点、

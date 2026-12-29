@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, self-hostable]
 tagline:
   zh: 一台设备，让全家所有屏幕都不见广告
   en: One device, and every screen in the house loses its ads
+  ar: "جهاز واحد يُزيل الإعلانات من كل شاشة في المنزل"
 description:
   zh: 运行在局域网里的 DNS 层广告拦截器。所有设备把 DNS 指向它之后，广告和追踪域名在解析阶段就被拦掉——手机 App 里的广告、智能电视的广告、游戏机的追踪请求都一起拦，不需要在每台设备上装扩展。
   en: A network-level ad blocker that runs as your LAN's DNS server. Once devices point their DNS at it, ad and tracker domains are blocked at resolution time — ads inside phone apps, on smart TVs and tracking calls from game consoles all disappear, with no extension to install per device.
+  ar: "مانع إعلانات على مستوى الشبكة يعمل كخادم DNS لشبكتك المحلية. بمجرد توجيه الأجهزة لاستخدامه كـ DNS، تُحجب نطاقات الإعلانات والمتعقبات أثناء حل العناوين — فتختفي الإعلانات داخل تطبيقات الهواتف وأجهزة التلفاز الذكية وطلبات التتبع من أجهزة الألعاب دون الحاجة لتثبيت أي إضافة على كل جهاز."
 review:
   zh: |
     浏览器扩展只能管浏览器。手机 App 里的横幅广告、智能电视首页的推荐位、

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 开个链接就能视频会议，人数和时长都不卡你
   en: Share a link and start a meeting — no seat caps, no 40-minute timer
+  ar: "شارك رابطًا وابدأ اجتماعًا — دون حدود للمقاعد أو مؤقت 40 دقيقة"
 description:
   zh: 开源视频会议系统，浏览器打开链接就能参会，不用装软件、不用注册。支持屏幕共享、录制、聊天、举手和虚拟背景。整套系统可以部署在自己的服务器上。
   en: An open-source video conferencing system you join by opening a link in a browser — no install, no account. Screen sharing, recording, chat, raise-hand and virtual backgrounds included, and the whole stack can be deployed on your own server.
+  ar: "نظام مؤتمرات فيديو مفتوح المصدر تنضم إليه بفتح رابط في المتصفح — دون تثبيت أو حساب. يتضمن مشاركة الشاشة والتسجيل والدردشة ورفع اليد والخلفيات الافتراضية، ويمكن نشر المنظومة بالكامل على خادمك."
 review:
   zh: |
     Zoom 免费版卡你 40 分钟，腾讯会议要装客户端要登录。Jitsi 的做法是：**发个链接，对方点开就进来了**，

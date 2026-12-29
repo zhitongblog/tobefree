@@ -27,9 +27,11 @@ badges:
 tagline:
   zh: 用极简代码与架构图讲透 System 1 决策模型如何替代笨重的 Chat LLM 调用
   en: Clear architecture breakdowns and minimal code examples showing when and how to replace Chat LLMs with Jev
+  ar: "شروحات معمارية واضحة وأمثلة برمجية موجزة توضح متى وكيف تستبدل نماذج المحادثة بـ Jev"
 description:
   zh: 面向架构师与 AI 工程师的开源对照指南与技能包。用直观的延迟对比、Token 成本测算和可运行的最小代码片段，演示如何将传统 Agent 循环里的路由、裁判（LLM-as-a-Judge）和状态转移拆解为百毫秒级的 Jev 调用。
   en: An open-source reference and agent skill repository explaining System 1 decision models through side-by-side latency benchmarks, cost comparisons and minimal code patterns for routing and LLM-as-a-Judge.
+  ar: "مستودع مرجعي ومهارة وكلاء مفتوحة المصدر يشرح نماذج اتخاذ القرار من النمط الأول (System 1) عبر اختبارات مقارنة لزمن الاستجابة والتكلفة وأنماط برمجية موجزة للتوجيه وأسلوب LLM-as-a-Judge."
 review:
   zh: |
     Jev Explained 是面向现代 AI 辅助编程与工作流的开源 AI Agent 技能包（Agent Skill）。面向架构师与 AI 工程师的开源对照指南与技能包。用直观的延迟对比、Token 成本测算和可运行的最小代码片段，演示如何将传统 Agent 循环里的路由、裁判（LLM-as-a-Judge）和状态转移拆解为百毫秒级的 Jev 调用。

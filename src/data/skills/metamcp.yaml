@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 开源的 MCP 统一编排、工作区命名空间隔离与工具权限管理平台
   en: Open-source MCP aggregator, workspace namespace manager, and middleware GUI for controlling agent tools
+  ar: "مجمّع MCP مفتوح المصدر ومدير مساحات عمل وواجهة رسومية وسيطة للتحكم في أدوات الوكلاء"
 description:
   zh: 将数十个本地 stdio 与远程 SSE MCP 服务统一收纳进可视化管理后台，支持按项目切分不同的「工作区配置（Namespaces）」，一键启用或屏蔽特定工具，并监控所有工具调用日志。
   en: Aggregates all your stdio and remote MCP servers into one unified proxy with visual workspace namespaces—letting you toggle tool sets per project and inspect live tool-call logs.
+  ar: "يجمع كل خوادم MCP المحلية والبعيدة في وكيل واحد موحّد مع مساحات عمل بصرية، مما يتيح لك تفعيل مجموعات الأدوات أو تعطيلها لكل مشروع وفحص سجلات استدعاء الأدوات مباشرةً."
 review:
   zh: |
     装了二十几个 MCP 服务后，如果一股脑全开，光是工具定义就会吃掉大模型上万个 Token。MetaMCP 允许你创建「前端开发包」「后端运维包」「写作研究包」等不同工作区，在网页后台点一下就能热切换当前向 Agent 暴露的工具集。

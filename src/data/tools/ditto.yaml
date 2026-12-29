@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 复制过的东西都还在，随时翻回来
   en: Everything you ever copied is still there, one hotkey away
+  ar: "كل ما نسخته يوماً ما زال موجوداً، على بُعد اختصار واحد"
 description:
   zh: Windows 剪贴板历史管理器。保存你复制过的所有文本、图片和文件路径，按热键呼出列表，可以搜索、置顶常用条目、按分组归类。数据存在本地数据库，支持加密和局域网内多台电脑同步。安装包约 6 MB。
   en: A clipboard history manager for Windows. It keeps every text, image and file path you have copied, recalled through a hotkey with search, pinned frequently used entries and grouping. Data lives in a local database, with optional encryption and sync between machines on a local network. The installer is about 6 MB.
+  ar: "مدير لسجل الحافظة على نظام Windows. يحتفظ بكل نص وصورة ومسار ملف نسخته، وتستدعيه باختصار لوحة مفاتيح مع إمكانية البحث وتثبيت العناصر كثيرة الاستخدام والتجميع. تُخزَّن البيانات في قاعدة بيانات محلية مع خيار للتشفير والمزامنة بين الأجهزة على الشبكة المحلية. يبلغ حجم المثبّت نحو 6 MB."
 review:
   zh: |
     "刚才复制的那段又被覆盖了"——这是每个人每天都会遇到几次的小挫折。

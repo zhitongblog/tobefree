@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 基于 PrusaSlicer 深度演进的开源 3D 打印切片软件，支持多盘排版与多色模型涂色
   en: AGPL-3.0 open-source 3D printing slicer forked from PrusaSlicer with multi-plate layout and multicolor painting
+  ar: "مقطّع طباعة ثلاثية الأبعاد مفتوح المصدر بترخيص AGPL-3.0 متفرّع عن PrusaSlicer مع تخطيط متعدد الألواح وتلوين متعدد"
 description:
   zh: 采用 AGPL-3.0 协议开源的桌面端 3D 打印切片工具，导入 STL / 3MF / STEP 模型后可完成多盘摆放、树状支撑生成、多色涂绘与 G-code 预览导出，支持离线切出标准切片文件及局域网直连打印，也兼容众多第三方开源打印机。
   en: An AGPL-3.0 open-source 3D printing slicer supporting STL, 3MF, and STEP files with multi-plate projects, tree supports, multicolor painting, and full G-code preview. Exports standard G-code completely offline and supports LAN-only printing.
+  ar: "مقطّع طباعة ثلاثية الأبعاد مفتوح المصدر بترخيص AGPL-3.0 يدعم ملفات STL و3MF وSTEP، مع مشاريع متعددة الألواح ودعامات شجرية وتلوين متعدد الألوان ومعاينة كاملة لملفات G-code. يصدّر G-code قياسيًا دون اتصال بالإنترنت بالكامل ويدعم الطباعة عبر الشبكة المحلية LAN فقط."
 review:
   zh: |-
     AGPL-3.0 协议开源，源自 PrusaSlicer，并反过来催生了社区版 OrcaSlicer，在易用性、STEP 原生导入和多色模型涂绘上做得非常顺手。

@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 专业剪辑师私藏的开源视频转码瑞士军刀，不仅能压 H.264/AV1 还能转 ProRes 与 DNxHD
   en: Professional video, audio and image converter built by video editors on top of FFmpeg
+  ar: "محوّل فيديو وصوت وصور احترافي طوّره محرّرو فيديو بالاعتماد على FFmpeg"
 description:
   zh: 由专业影视剪辑师开发并 GPL-3.0 开源的全能媒体转码工具。如果说 HandBrake 只适合把视频压成 MP4/MKV，Shutter Encoder 则把 FFmpeg 的全部功力做成直观界面：支持转苹果 ProRes / 达芬奇 DNxHR 中间片编码、无损抽音轨、烧录字幕、封装替换、帧率插值与响度标准化。
   en: Designed by video editors under GPL-3.0, Shutter Encoder goes beyond consumer transcoders like HandBrake by supporting broadcast codecs (Apple ProRes, Avid DNxHR, GoPro CineForm), lossless re-wrapping, audio normalization and subtitle burn-in.
+  ar: "صمّمه محرّرو فيديو بترخيص GPL-3.0، ويتجاوز Shutter Encoder محوّلات المستخدمين العادية مثل HandBrake بدعمه لبرامج ترميز البث الاحترافي (Apple ProRes وAvid DNxHR وGoPro CineForm)، وإعادة التغليف دون فقدان للجودة، وتسوية مستوى الصوت، وحرق الترجمات داخل الفيديو."
 review:
   zh: |
     Shutter Encoder 是 开源工具 领域中一款值得长期留存的代表作。由专业影视剪辑师开发并 GPL-3.0 开源的全能媒体转码工具。如果说 HandBrake 只适合把视频压成 MP4/MKV，Shutter Encoder 则把 FFmpeg 的全部功力做成直观界面：支持转苹果 ProRes / 达芬奇 DNxHR 中间片编码、无损抽音轨、烧录字幕、封装替换、帧率插值与响度标准化。

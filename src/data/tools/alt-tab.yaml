@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 把 Windows 的 Alt-Tab 原样搬到 macOS
   en: Windows-style Alt-Tab, brought over to macOS intact
+  ar: "ميزة Alt-Tab بأسلوب Windows، منقولة إلى macOS كما هي"
 description:
   zh: 给 macOS 换一套按窗口切换的快捷键。系统自带的 ⌘Tab 切的是应用，同一个应用开五个窗口它只算一个；AltTab 切的是窗口，每个窗口一张实时缩略图，可以按显示器、按空间过滤，快捷键和外观都能改。
   en: Replaces macOS window switching with a per-window one. The built-in ⌘Tab switches applications, counting five windows of the same app as one; AltTab switches windows, showing a live thumbnail for each, filterable by display or space, with configurable shortcuts and appearance.
+  ar: "يستبدل آلية تبديل النوافذ في macOS بتبديل على مستوى كل نافذة. الاختصار المدمج ⌘Tab يبدّل بين التطبيقات ويحسب خمس نوافذ من التطبيق نفسه كعنصر واحد؛ أما AltTab فيبدّل بين النوافذ مع عرض معاينة حيّة لكل منها، مع إمكانية التصفية حسب الشاشة أو مساحة العمل وتخصيص الاختصارات والمظهر."
 review:
   zh: |
     GPL-3.0 协议，1.63 万颗星。

@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 可一条 Docker 命令自建的开源 GitHub Copilot 替代方案
   en: Self-hosted open-source AI coding assistant and GitHub Copilot alternative written in Rust
+  ar: "مساعد برمجة بالذكاء الاصطناعي مفتوح المصدر ومستضاف ذاتيًا وبديل لـ GitHub Copilot مكتوب بلغة Rust"
 description:
   zh: 用 Rust 编写的自托管开源 AI 编程助手。一条 Docker 命令即可在本地或团队内网启动完整服务，无需外部数据库，提供毫秒级行内代码补全、基于仓库索引的问答（Answer Engine）以及 VS Code / JetBrains 插件支持，代码完全不出内网。
   en: A self-hosted AI coding assistant written in Rust that deploys as a single self-contained binary or Docker container. Delivers low-latency inline code completion, repo-aware chat and VS Code/JetBrains extensions while keeping all source code on your own hardware.
+  ar: "مساعد برمجة بالذكاء الاصطناعي مستضاف ذاتيًا ومكتوب بلغة Rust يُنشر كملف ثنائي مستقل أو حاوية Docker. يوفّر إكمالًا فوريًا للشيفرة، ودردشة واعية بالمستودع، وإضافات لـ VS Code وJetBrains مع إبقاء جميع ملفاتك البرمجية على عتادك الخاص."
 review:
   zh: |
     Tabby 是 开源工具 领域中一款值得长期留存的代表作。用 Rust 编写的自托管开源 AI 编程助手。一条 Docker 命令即可在本地或团队内网启动完整服务，无需外部数据库，提供毫秒级行内代码补全、基于仓库索引的问答（Answer Engine）以及 VS Code / JetBrains 插件支持，代码完全不出内网。

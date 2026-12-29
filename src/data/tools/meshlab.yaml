@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 3D 打印与三维扫描玩家必备的开源三角网格修复、减面、补洞与点云重建神器
   en: The open-source system for processing, cleaning, healing and converting 3D triangular meshes
+  ar: "النظام مفتوح المصدر لمعالجة الشبكات المثلثية ثلاثية الأبعاد وتنظيفها وإصلاحها وتحويلها"
 description:
   zh: 由意大利国家研究委员会视觉计算实验室研发的 GPL-3.0 开源三维网格处理系统。当你从网上下载的 STL 模型有破面、法线反转无法切片，或者三维扫描仪扫出来的几千万面点云需要重建、平滑和减面时，MeshLab 是行业里最权威的免费手术刀。
   en: Developed by the ISTI-CNR Visual Computing Lab under GPL-3.0, MeshLab is the go-to tool for cleaning, healing, remeshing, simplifying and inspecting dense 3D triangular meshes and 3D scan point clouds before 3D printing.
+  ar: "طوّره مختبر الحوسبة البصرية ISTI-CNR برخصة GPL-3.0، ويُعد MeshLab الأداة المرجعية لتنظيف الشبكات المثلثية ثلاثية الأبعاد الكثيفة وإصلاحها وإعادة بنائها وتبسيطها وفحصها، بالإضافة إلى سحب النقاط الناتجة عن المسح ثلاثي الأبعاد قبل الطباعة."
 review:
   zh: |
     MeshLab 是 开源工具 领域中一款值得长期留存的代表作。由意大利国家研究委员会视觉计算实验室研发的 GPL-3.0 开源三维网格处理系统。当你从网上下载的 STL 模型有破面、法线反转无法切片，或者三维扫描仪扫出来的几千万面点云需要重建、平滑和减面时，MeshLab 是行业里最权威的免费手术刀。

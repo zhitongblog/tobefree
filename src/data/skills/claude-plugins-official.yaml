@@ -10,19 +10,26 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [插件市场, claude code, 官方, 技能目录]
-clients: [Claude Code]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - 插件市场
+  - claude code
+  - 官方
+  - 技能目录
+clients:
+  - Claude Code
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: Anthropic 官方维护的 Claude Code 插件市场
   en: The Anthropic-managed Claude Code plugin marketplace
+  ar: متجر إضافات Claude Code الذي تديره Anthropic
 description:
-  zh: >-
-    Anthropic 官方维护的 Claude Code 插件目录，收录经过审核的插件，里面打包了技能、子 Agent、斜杠命令和 MCP 服务器。Claude Code 自带这个市场，输入
-    /plugin 就能浏览安装。
-  en: >-
-    Anthropic's official directory of vetted Claude Code plugins bundling skills, subagents, slash
-    commands and MCP servers. It ships with Claude Code — type /plugin to browse and install.
+  zh: Anthropic 官方维护的 Claude Code 插件目录，收录经过审核的插件，里面打包了技能、子 Agent、斜杠命令和 MCP 服务器。Claude Code 自带这个市场，输入 /plugin 就能浏览安装。
+  en: Anthropic's official directory of vetted Claude Code plugins bundling skills, subagents, slash commands and MCP servers. It ships with Claude Code — type /plugin to browse and install.
+  ar: الدليل الرسمي من Anthropic لإضافات Claude Code الموثقة التي تجمع المهارات والوكلاء الفرعيين والأوامر المائلة وخوادم MCP. يأتي مدمجًا مع Claude Code — اكتب /plugin للتصفح والتثبيت.
 review:
   zh: |
     Claude Plugins Official 是面向现代 AI 辅助编程与工作流的开源 AI Agent 技能包（Agent Skill）。Anthropic 官方维护的 Claude Code 插件目录，收录经过审核的插件，里面打包了技能、子 Agent、斜杠命令和 MCP 服务器。Claude Code 自带这个市场，输入 /plugin 就能浏览安装。

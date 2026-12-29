@@ -16,9 +16,11 @@ badges: [open-source, cross-platform, no-ads]
 tagline:
   zh: "AI 深度集成的终端，但不支持完全离线"
   en: "A terminal with deep AI integration — but no fully offline mode"
+  ar: "طرفية بتكامل عميق مع الذكاء الاصطناعي — لكن من دون وضع عمل كامل دون اتصال"
 description:
   zh: "AGPL-3.0 开源的终端，64,288 颗星，把 AI 做成核心而不是插件。2024 年 11 月取消了登录要求，2026 年 4 月把客户端开源。但官方明确说明「登出不等于离线」：未登录仍发送遥测（可手动关），团队协作与部分 AI 功能仍需账号，完全离线使用不被支持；云端 Oz 编排平台仍闭源。"
   en: "An AGPL-3.0 terminal with 64,288 stars that treats AI as core rather than a plugin. The login requirement was dropped in November 2024 and the client was open-sourced in April 2026. But the project states plainly that being logged out is not the same as being offline: telemetry still goes out when signed out (it can be disabled), team and some AI features still require an account, fully offline use is unsupported, and the Oz cloud orchestration platform remains closed."
+  ar: "طرفية برخصة AGPL-3.0 مع 64,288 نجمة تعامل الذكاء الاصطناعي كجزء أساسي لا كمكوّن إضافي. أُلغي شرط تسجيل الدخول في نوفمبر 2024، وفُتح مصدر العميل في أبريل 2026. غير أن المشروع يوضح بصراحة أن تسجيل الخروج لا يعني العمل دون اتصال: إذ تظل بيانات القياس عن بُعد تُرسل عند عدم تسجيل الدخول (مع إمكانية تعطيلها)، وتظل ميزات الفرق وبعض ميزات الذكاء الاصطناعي تتطلب حسابًا، كما لا يُدعم الاستخدام الكامل دون اتصال، وتبقى منصة تنسيق السحابة Oz مغلقة المصدر."
 review:
   zh: |
     Warp 是这一批里 AI 集成做得最深的，64,288 颗星，2026 年 4 月客户端以 AGPL-3.0 开源。

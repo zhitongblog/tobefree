@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 比传统 find 快数倍、语法极度直觉的命令行文件搜索工具
   en: A simple, fast and user-friendly alternative to the classic Unix find command
+  ar: "بديل بسيط وسريع وسهل الاستخدام لأمر find الكلاسيكي في Unix"
 description:
   zh: 与 bat 同作者的 Rust 命令行文件搜索器。不需要像传统 find 那样敲一堆 -name 参数，直接输入 fd pattern 就能并行遍历目录，默认自动忽略 .gitignore 与隐藏目录，速度往往比传统 find 快出数倍。
   en: 'Written in Rust by the author of bat, fd replaces awkward find syntax with intuitive defaults: just run fd pattern to search directories in parallel, automatically respecting .gitignore and hidden files at a fraction of the runtime.'
+  ar: "أداة مكتوبة بلغة Rust من مطوّر bat، تستبدل صياغة find المربكة بإعدادات افتراضية بديهية: شغّل `fd pattern` فقط للبحث في المجلدات بالتوازي، مع احترام `.gitignore` والملفات المخفية تلقائياً في جزء يسير من الوقت."
 review:
   zh: |
     fd 是 开源工具 领域中一款值得长期留存的代表作。与 bat 同作者的 Rust 命令行文件搜索器。不需要像传统 find 那样敲一堆 -name 参数，直接输入 fd pattern 就能并行遍历目录，默认自动忽略 .gitignore 与隐藏目录，速度往往比传统 find 快出数倍。

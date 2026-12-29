@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 给 aria2 套一个好看的壳，替掉那些流氓下载器
   en: A clean GUI for aria2 — the replacement for adware download managers
+  ar: "واجهة رسومية نظيفة لـ aria2 — البديل الأمثل لمديري التنزيل المليئين بالإعلانات"
 description:
   zh: 基于 aria2 的图形化下载工具，支持 HTTP、FTP、BT 和磁力链接，单任务最多 64 线程。界面清爽，没有广告、没有捆绑、没有「开会员提速」。Windows 安装包约 59 MB。
   en: A graphical download manager built on aria2, handling HTTP, FTP, BitTorrent and magnet links with up to 64 connections per task. Clean interface, no ads, no bundled extras, no paid speed tier. The Windows installer is about 59 MB.
+  ar: "مدير تنزيل رسومي مبني على aria2 يدعم بروتوكولات HTTP وFTP وBitTorrent وروابط Magnet بما يصل إلى 64 اتصالًا لكل مهمة. واجهة نظيفة بلا إعلانات أو إضافات مرفقة أو اشتراكات لتسريع التنزيل، وحجم مثبّت Windows نحو 59 MB."
 review:
   zh: |
     国内的下载工具生态相当糟糕：限速、弹窗、装完多三个软件、满速要开会员。Motrix 存在的意义

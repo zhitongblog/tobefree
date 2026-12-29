@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 主打深度文档布局理解与精准溯源的开源 RAG 知识库引擎
   en: Open-source RAG engine built around deep document layout understanding and grounded citations
+  ar: "محرّك RAG مفتوح المصدر مبني على فهم عميق لتخطيط المستندات والاستشهادات الموثّقة"
 description:
   zh: Apache-2.0 开源的检索增强生成（RAG）引擎。不同于粗暴按字数切块的普通知识库，它内置专门的文档布局分析模型，能精准识别复杂 PDF 中的多栏排版、表格和扫描件，回答问题时直接高亮原文依据，支持全套私有化部署。
   en: An Apache-2.0 RAG engine that replaces naive text chunking with deep document layout recognition. Accurately parses complex multi-column PDFs, tables and scans, returning answers with highlighted source citations on your own server.
+  ar: "محرّك RAG بترخيص Apache-2.0 يستبدل تقسيم النصوص البسيط بالتعرّف العميق على تخطيط المستندات. يحلّل بدقة ملفات PDF المعقّدة متعددة الأعمدة والجداول والممسوحات الضوئية، ويعيد إجابات مع استشهادات مظلّلة من المصدر على خادمك الخاص."
 review:
   zh: |
     RAGFlow 是 开源工具 领域中一款值得长期留存的代表作。Apache-2.0 开源的检索增强生成（RAG）引擎。不同于粗暴按字数切块的普通知识库，它内置专门的文档布局分析模型，能精准识别复杂 PDF 中的多栏排版、表格和扫描件，回答问题时直接高亮原文依据，支持全套私有化部署。

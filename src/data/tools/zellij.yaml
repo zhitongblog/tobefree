@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 断开 ssh 也不会丢的终端会话，而且不用背快捷键
   en: Terminal sessions that survive a dropped ssh — without memorising shortcuts
+  ar: "جلسات طرفية تصمد عند انقطاع اتصال ssh — دون حفظ الاختصارات عن ظهر قلب"
 description:
   zh: 终端复用工具，在一个窗口里开多个面板和标签页，会话跑在后台，ssh 断线重连后原样接回去。和 tmux 的主要差别是底部常驻一条快捷键提示栏，不需要先背一套组合键才能用；支持布局文件和 WebAssembly 插件。
   en: A terminal multiplexer that runs multiple panes and tabs in one window with sessions living in the background, so a dropped ssh connection reattaches exactly where it was. The main difference from tmux is a permanent hint bar of keybindings along the bottom, so nothing has to be memorised first; it also supports layout files and WebAssembly plugins.
+  ar: "مقسّم ومعدد جلسات للطرفية يشغّل عدة أجزاء وتبويبات في نافذة واحدة مع بقاء الجلسات في الخلفية، بحيث يعود الاتصال إلى موضعه تمامًا إذا انقطع ssh. يتميز عن tmux بشريط تلميحات دائم لاختصارات لوحة المفاتيح أسفل الشاشة فلا تضطر لحفظها مسبقًا؛ كما يدعم ملفات التخطيط وإضافات WebAssembly."
 review:
   zh: |
     MIT 协议，3.5 万颗星。

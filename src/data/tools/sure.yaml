@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 界面精致、社区接力维护的开源自建个人财务与净资产追踪系统
   en: Polished, community-maintained open-source self-hosted personal finance and net-worth tracker
+  ar: "متتبّع مالية شخصية وصافي ثروة أنيق ومفتوح المصدر ومستضاف ذاتيًا بصيانة مجتمعية"
 description:
   zh: 在知名开源理财项目 Maybe 停止官方维护后，由核心社区接手持续演进的 AGPL-3.0 开源个人财务管理平台。支持 Docker 一键自建，把银行账户、投资持仓、负债、多币种净资产趋势和预算收支全部留在自己的服务器上。
   en: The active community-maintained fork carrying forward the Maybe personal finance codebase under AGPL-3.0. Self-host via Docker to track accounts, investments, liabilities, multi-currency net worth, and budgets on your own hardware.
+  ar: "التفرّع المجتمعي النشط الذي يواصل تطوير قاعدة شيفرة Maybe للمالية الشخصية بترخيص AGPL-3.0. استضفه ذاتيًا عبر Docker لتتبّع الحسابات والاستثمارات والالتزامات وصافي الثروة بعملات متعددة والميزانيات على أجهزتك الخاصة."
 review:
   zh: |-
     AGPL-3.0 协议开源，GitHub 1.9 万+ 星，是少数界面质感能媲美商业理财应用、同时彻底开源可自建的个人资产看板。

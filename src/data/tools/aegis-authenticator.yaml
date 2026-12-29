@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, self-hostable]
 tagline:
   zh: 两步验证码存本机，加密上锁，不联网
   en: Two-factor codes on your phone, encrypted, never online
+  ar: "رموز التحقق بخطوتين على هاتفك، مشفّرة ولا تتصل بالإنترنت أبدًا"
 description:
   zh: 安卓上的开源两步验证器。所有验证码密钥用主密码或指纹加密后存在本机，App 不申请联网权限，也没有账号系统。可以导出加密备份，也能从 Google Authenticator、Authy 等导入。安装包约 6 MB。
   en: An open-source two-factor authenticator for Android. Every secret is encrypted with a master password or fingerprint and stored on the device; the app requests no network permission and has no account system. Encrypted exports are supported, as are imports from Google Authenticator, Authy and others. The APK is about 6 MB.
+  ar: "تطبيق تحقق بخطوتين مفتوح المصدر لنظام Android. يُشفَّر كل سر بكلمة مرور رئيسية أو بصمة إصبع ويُخزَّن على الجهاز؛ ولا يطلب التطبيق إذن الشبكة وليس لديه نظام حسابات. يدعم التصدير المشفّر، والاستيراد من Google Authenticator وAuthy وغيرهما. يبلغ حجم ملف APK نحو 6 MB."
 review:
   zh: |
     两步验证器是很多人安全链条上最脆弱的一环。Google Authenticator 多年不支持加密备份，

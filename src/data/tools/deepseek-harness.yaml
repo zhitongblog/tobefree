@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-signup, cross-platform, self-hostable]
 tagline:
   zh: DeepSeek 开源的 Agent 运行时，万物皆插件
   en: DeepSeek's open-source agent runtime, where everything is a plugin
+  ar: "بيئة تشغيل الوكلاء مفتوحة المصدر من DeepSeek حيث كل شيء فيها إضافة"
 description:
   zh: DeepSeek 在 2026 年 8 月 13 日开源的 Agent 运行时，MIT 协议。模型、工具、技能、会话、沙箱、文件系统、调度循环乃至界面本身全部实现为插件，可以替换和扩展。一条 npx 命令在本机起一个 Web 界面，Agent 在你指定的工作目录里读写文件、执行命令。
   en: An agent runtime DeepSeek open-sourced on 13 August 2026 under the MIT licence. Models, tools, skills, sessions, sandboxes, filesystems, orchestration loops and even the UI are all implemented as swappable, extensible plugins. One npx command brings up a local web UI where the agent reads and edits files in a workspace you choose and runs commands.
+  ar: "بيئة تشغيل وكلاء فتحت DeepSeek مصدرها في 13 أغسطس 2026 برخصة MIT. تُنفَّذ النماذج والأدوات والمهارات والجلسات والبيئات المعزولة وأنظمة الملفات وحلقات التنسيق وحتى واجهة المستخدم كإضافات قابلة للتبديل والتوسيع. أمر npx واحد يشغّل واجهة ويب محلية يقرأ فيها الوكيل الملفات ويحررها في مساحة العمل التي تختارها وينفّذ الأوامر."
 review:
   zh: |
     2026 年 8 月 13 日发布，一天破 6.6 万星，现在 21.5 万颗星，MIT 协议，

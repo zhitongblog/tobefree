@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: Rust 编写的极速 Python 代码检查与格式化工具，一套顶 Flake8 + Black + isort
   en: Extremely fast MIT-licensed Python linter and code formatter written in Rust, replacing Flake8, Black, and isort
+  ar: "مدقّق ومنسّق شيفرة Python فائق السرعة بترخيص MIT ومكتوب بلغة Rust، بديل لـ Flake8 وBlack وisort"
 description:
   zh: 由 Astral（uv 同一团队）开源的 Python 静态检查与格式化工具。内置 800+ 条规则，运行速度比传统 Python 工具快 10～100 倍，单工具替代 Flake8、Black、isort、pyupgrade 等一长串开发依赖，支持自动修复。
   en: An ultra-fast Python linter and formatter written in Rust by Astral (the team behind uv). Ships 800+ built-in rules with automatic fixes at 10–100x the speed of legacy tools, replacing Flake8, Black, isort, and pyupgrade in one binary.
+  ar: "مدقّق ومنسّق Python فائق السرعة مكتوب بلغة Rust من فريق Astral (مطوّرو uv). يأتي بأكثر من 800 قاعدة مدمجة مع إصلاحات تلقائية بسرعة تفوق الأدوات التقليدية بـ 10–100 مرة، ليحلّ محل Flake8 وBlack وisort وpyupgrade في ملف تنفيذي واحد."
 review:
   zh: |-
     MIT 协议开源，GitHub 5.1 万+ 星，几乎已经成为现代 Python 项目的默认标配。

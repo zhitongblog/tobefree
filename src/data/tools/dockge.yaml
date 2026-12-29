@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: Uptime Kuma 作者出品的 Docker Compose 可视化管理面板，所有配置保持标准目录文件
   en: A reactive, stack-oriented Docker Compose manager by the creator of Uptime Kuma
+  ar: "مدير تفاعلي موجه للحزم (stacks) لـ Docker Compose من مطوّر Uptime Kuma"
 description:
   zh: 由 Uptime Kuma 作者开发的 MIT 开源 Docker Compose 管理工具。不同于 Portainer 把编排文件藏进私有数据库，Dockge 直接读写你硬盘上标准的 `compose.yaml` 目录，删掉面板也丝毫不影响正在跑的容器，还自带交互式网页终端与 docker run 一键转换。
   en: Created by the author of Uptime Kuma, Dockge manages `compose.yaml` stacks through a clean reactive web UI while keeping your standard compose files on disk untouched, complete with a docker-run converter and live terminal.
+  ar: "أداة من مبتكر Uptime Kuma تدير حزم `compose.yaml` عبر واجهة ويب تفاعلية نظيفة مع إبقاء ملفات compose القياسية على القرص دون تعديل، إلى جانب محوّل لأوامر docker-run وطرفية مباشرة."
 review:
   zh: |
     Dockge 是 开源工具 领域中一款值得长期留存的代表作。由 Uptime Kuma 作者开发的 MIT 开源 Docker Compose 管理工具。不同于 Portainer 把编排文件藏进私有数据库，Dockge 直接读写你硬盘上标准的 `compose.yaml` 目录，删掉面板也丝毫不影响正在跑的容器，还自带交互式网页终端与 docker run 一键转换。

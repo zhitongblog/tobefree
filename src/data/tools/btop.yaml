@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 颜值天花板级的终端系统资源监控器，支持鼠标点击与进程管理
   en: A gorgeous terminal resource monitor showing CPU, memory, disks, network and processes
+  ar: "مراقب موارد طَرَفية رائع يعرض CPU والذاكرة والأقراص والشبكة والعمليات"
 description:
   zh: 用 C++ 编写的现代终端资源监控面板（htop 的华丽进化版）。在字符终端里画出高分辨率渐变折线图，同屏展示多核 CPU 频率温度、内存、磁盘 IO、网卡吞吐与进程树，并且完整支持鼠标点击排序、搜索与一键杀进程。
   en: A C++ continuation of bashtop and bpytop that renders smooth braille graphs for CPU, GPU, memory, disk I/O and network throughput right in your terminal, complete with full mouse support and process filtering.
+  ar: "امتداد مكتوب بـ C++ لكل من bashtop وbpytop، يعرض رسومًا بيانية سلسة بنقاط برايل لـ CPU وGPU والذاكرة وإدخال/إخراج القرص وسرعة الشبكة مباشرةً داخل الطَرَفية، مع دعم كامل للفأرة وتصفية العمليات."
 review:
   zh: |
     btop++ 是 开源工具 领域中一款值得长期留存的代表作。用 C++ 编写的现代终端资源监控面板（htop 的华丽进化版）。在字符终端里画出高分辨率渐变折线图，同屏展示多核 CPU 频率温度、内存、磁盘 IO、网卡吞吐与进程树，并且完整支持鼠标点击排序、搜索与一键杀进程。

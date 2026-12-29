@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 超可扩展的现代 Vim，内置 LSP 与 Lua
   en: A hyperextensible modern Vim with built-in LSP and Lua
+  ar: "محرر Vim حديث فائق القابلية للتوسيع مع دعم مدمج لـ LSP وLua"
 description:
   zh: 从 Vim 分叉而来、专注扩展性与可维护性的终端编辑器。内置语言服务器协议、Lua 脚本与异步任务，可从零打造成一套完整 IDE，全程离线、无账号。
   en: A Vim fork focused on extensibility and usability. With built-in Language Server Protocol, Lua scripting and async jobs, it can grow into a full IDE — fully offline, no account.
+  ar: "تفرّع من Vim يركّز على القابلية للتوسيع وسهولة الاستخدام. بفضل الدعم المدمج لبروتوكول LSP والبرمجة بلغة Lua والمهام غير المتزامنة، يمكنه التطور إلى بيئة تطوير متكاملة (IDE) تعمل بالكامل دون إنترنت ودون حساب."
 review:
   zh: |
     Neovim 把"编辑器该属于用户"这件事做到了极致。它是纯开源、纯本地的终端编辑器，装好即用，不联网、不埋点、不需要任何账号。

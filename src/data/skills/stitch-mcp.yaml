@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking]
 tagline:
   zh: 把 Google Stitch 生成的 UI 直接接进你的代码
   en: Pipe Google Stitch-generated UI straight into your code
+  ar: "مرّر واجهات المستخدم المولّدة عبر Google Stitch مباشرةً إلى شيفرتك"
 description:
   zh: 一个开源 MCP 服务器，把 Google Stitch 里 AI 生成的界面设计搬进你的开发流程 —— 拿到屏幕代码、截图，按路由拼出站点。客户端开源，使用需一个免费 Google 账号。
   en: An open-source MCP server that moves AI-generated UI designs from Google Stitch into your dev workflow — fetch screen code, images, and assemble sites by route. The client is open source; use needs a free Google account.
+  ar: "خادم MCP مفتوح المصدر ينقل تصاميم واجهة المستخدم المولّدة بالذكاء الاصطناعي من Google Stitch إلى سير عملك التطويري: جلب شيفرة الشاشات والصور وتجميع المواقع حسب المسارات. العميل مفتوح المصدر ويتطلب الاستخدام حساب Google مجانياً."
 review:
   zh: |
     Google Stitch MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。一个开源 MCP 服务器，把 Google Stitch 里 AI 生成的界面设计搬进你的开发流程 —— 拿到屏幕代码、截图，按路由拼出站点。客户端开源，使用需一个免费 Google 账号。

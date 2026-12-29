@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: Astro 官方提供的免费免密钥文档 MCP，彻底解决大模型把 Astro 5 写回旧版语法的毛病
   en: Official Astro documentation MCP server giving AI assistants real-time access to the latest Astro 5 APIs
+  ar: "خادم MCP الرسمي لتوثيق Astro الذي يمنح مساعدي الذكاء الاصطناعي وصولًا فوريًا إلى أحدث واجهات Astro 5 API"
 description:
   zh: 由 Astro 官方团队提供的免费、免注册 MCP 服务。大模型经常分不清 Astro 旧版 Content Collections 与新版 Content Layer API，接入此服务后 AI 每次改 Astro 代码前都能实时核对最新官方文档。
   en: Provided free by the Astro team with no API key required, giving coding agents live search over current Astro documentation so they never hallucinate outdated v2/v3 syntax.
+  ar: "يوفره فريق Astro مجانًا ودون الحاجة إلى مفتاح API، ليتيح لوكلاء البرمجة البحث المباشر في توثيق Astro الحالي وتجنب هلوسة صيغ v2/v3 القديمة."
 review:
   zh: |
     Astro Docs MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。由 Astro 官方团队提供的免费、免注册 MCP 服务。大模型经常分不清 Astro 旧版 Content Collections 与新版 Content Layer API，接入此服务后 AI 每次改 Astro 代码前都能实时核对最新官方文档。

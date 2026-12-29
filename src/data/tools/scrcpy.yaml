@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 把安卓手机投到电脑上，还能用鼠标键盘操作
   en: Mirror an Android phone to your desktop and drive it with mouse and keyboard
+  ar: "اعكس شاشة هاتف Android على سطح مكتبك وتحكّم فيه بالفأرة ولوحة المفاتيح"
 description:
   zh: 通过 USB 或 Wi-Fi 把安卓设备的画面投到电脑上，并用电脑的鼠标键盘直接操作手机。手机端不需要装任何 App，不需要 root，不需要账号。延迟通常在几十毫秒，可录屏、可复制粘贴、可拖文件安装。
   en: Mirrors an Android device to your desktop over USB or Wi-Fi and lets you drive it with your mouse and keyboard. Nothing is installed on the phone, no root is required and no account is involved. Latency typically sits in the tens of milliseconds, with screen recording, clipboard sync and drag-to-install.
+  ar: "يعكس شاشة جهاز Android على سطح مكتبك عبر USB أو Wi-Fi ويتيح التحكم فيه بالفأرة ولوحة المفاتيح. لا يُثبَّت شيء على الهاتف، ولا يلزم روت، ولا يتطلب حسابًا. يقع زمن الاستجابة عادةً في عشرات المللي ثانية، مع تسجيل الشاشة ومزامنة الحافظة والسحب للتثبيت."
 review:
   zh: |
     147,608 颗星，Apache-2.0，Genymobile 出品。它解决的问题很具体：**用电脑操作安卓手机**——

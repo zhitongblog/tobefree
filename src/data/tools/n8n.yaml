@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 可免费自建的 Zapier 强力替代品，内置 400+ 集成节点与本地 AI 工作流
   en: Self-hostable workflow automation platform with 400+ integrations and native AI agent nodes
+  ar: "منصة أتمتة سير عمل قابلة للاستضافة الذاتية مع أكثر من 400 تكامل وعقد وكلاء AI أصلية"
 description:
   zh: 全球最受欢迎的自托管工作流自动化平台。在可视化画布上把 Webhook、定时任务、数据库、飞书/Telegram/Slack 通知、自定义 JS/Python 代码以及本地 Ollama 大模型串联成全自动流水线，个人与内部业务使用 Docker 自建完全免费且不限执行次数。
   en: A node-based workflow automation tool that lets you wire webhooks, cron jobs, databases, chat apps, custom JS/Python code and local LLMs together. Free for self-hosting on your own server with unlimited workflow executions.
+  ar: "أداة أتمتة سير عمل قائمة على العقد تتيح لك ربط Webhooks ومهام cron وقواعد البيانات وتطبيقات الدردشة وشيفرات JS/Python المخصصة ونماذج LLM المحلية معًا. مجانية للاستضافة الذاتية على خادمك الخاص مع عدد غير محدود من التنفيذات."
 review:
   zh: |
     n8n 是 开源工具 领域中一款值得长期留存的代表作。全球最受欢迎的自托管工作流自动化平台。在可视化画布上把 Webhook、定时任务、数据库、飞书/Telegram/Slack 通知、自定义 JS/Python 代码以及本地 Ollama 大模型串联成全自动流水线，个人与内部业务使用 Docker 自建完全免费且不限执行次数。

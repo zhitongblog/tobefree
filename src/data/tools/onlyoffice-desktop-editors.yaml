@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 兼容性极强的免费办公套件
   en: A free office suite with outstanding format compatibility
+  ar: "حزمة مكتبية مجانية بتوافق ممتاز مع الصيغ"
 description:
   zh: 文字、表格、演示、PDF 与表单编辑器集于一身，对 docx/xlsx/pptx 的还原度在开源套件里名列前茅，界面接近 MS Office，全程离线可用。
   en: Text, spreadsheet, presentation, PDF and form editors in one app, with best-in-class fidelity for docx/xlsx/pptx and an MS Office-like interface — fully offline.
+  ar: "محررات النصوص وجداول البيانات والعروض التقديمية وملفات PDF والنماذج في تطبيق واحد، مع دقة رائدة لملفات docx/xlsx/pptx وواجهة قريبة من MS Office — وتعمل بالكامل دون اتصال بالإنترنت."
 review:
   zh: |
     如果你被 Office 文档的排版兼容折磨过，ONLYOFFICE 值得一试。它对 docx、xlsx、pptx 的还原度在开源套件里数一数二，打开别人发来的复杂表格和演示也很少错位。

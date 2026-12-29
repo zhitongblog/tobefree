@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 把整个终端暴露成 65+ 个 MCP 方法
   en: Exposes an entire terminal as 65+ MCP methods
+  ar: "يعرض طرفية كاملة عبر أكثر من 65 أسلوب MCP"
 description:
   zh: Unterm 是我们自研的终端，通过 MCP 暴露 65+ 个方法（跨 11 个命名空间）—— 开窗格、跑命令、读屏、录制、多实例编排，让任意 AI 客户端安全地驱动终端。
   en: Unterm is our own terminal that exposes 65+ MCP methods across 11 namespaces — spawn panes, run commands, read the screen, record, orchestrate instances — so any AI client can safely drive a terminal.
+  ar: "Unterm هو الطرفية الخاصة بنا التي تعرض أكثر من 65 أسلوب MCP عبر 11 مساحة أسماء — فتح الألواح وتشغيل الأوامر وقراءة الشاشة والتسجيل وتنسيق النسخ — ليتحكم أي عميل ذكاء اصطناعي في الطرفية بأمان."
 review:
   zh: |
     大多数 MCP 服务器只暴露一两个能力，Unterm 直接把"一个终端能做的一切"都开放给 AI：从执行命令、读取屏幕，

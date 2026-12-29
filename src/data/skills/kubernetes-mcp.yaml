@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable, cross-platf
 tagline:
   zh: 用自然语言操作和排障 Kubernetes 集群
   en: Operate and troubleshoot Kubernetes clusters in natural language
+  ar: "شغّل عناقيد Kubernetes واستكشف أعطالها بلغة طبيعية"
 description:
   zh: 一个开源 MCP 服务器，连接你的 Kubernetes 集群，让模型列 Pod、看日志、描述资源并跑系统化排障流程。提供只读/非破坏性模式并对 Secret 脱敏，沿用现有 kubeconfig，无需额外注册。
   en: An open-source MCP server that connects to your Kubernetes cluster so the model can list pods, read logs, describe resources and run systematic troubleshooting flows. Offers a read-only/non-destructive mode with secrets masking, reuses your existing kubeconfig, and needs no extra sign-up.
+  ar: "خادم MCP مفتوح المصدر يتصل بعنقود Kubernetes ليمكّن النموذج من سرد الـ pods وقراءة السجلات ووصف الموارد وتشغيل مسارات استكشاف الأخطاء المنهجية. يوفر وضع قراءة فقط غير هدّام مع إخفاء الأسرار، ويعيد استخدام kubeconfig الحالي دون الحاجة إلى تسجيل إضافي."
 review:
   zh: |
     当你的服务跑在 Kubernetes 上，排障往往意味着在 kubectl、日志和一堆 YAML 之间反复横跳。这个 MCP 服务器把集群操作直接接给模型：列 Pod、看日志、描述资源、跑排障流程，甚至按关键字对某个命名空间做系统化的故障诊断——全部用自然语言完成。它从多个来源按优先级加载 kubeconfig，沿用你已有的集群凭据。

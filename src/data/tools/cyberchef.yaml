@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: 被称为「赛博瑞士军刀」的数据编码、加解密与格式转换神器，纯本地浏览器运行
   en: The Cyber Swiss Army Knife for encoding, encryption, compression and data analysis in your browser
+  ar: "السكين السويسرية السيبرانية للترميز والتشفير والضغط وتحليل البيانات داخل متصفحك"
 description:
   zh: Apache-2.0 开源的纯前端数据料理工作台，内置超过 300 种操作（Base64、Hex、JWT、AES/RSA、Gzip、正则提取、时间戳、二进制解析等）。支持像搭积木一样串联多步转换配方，所有计算 100% 在本地浏览器内完成，也可下载单个 HTML 断网使用。
   en: An Apache-2.0 web app packing over 300 operations — Base64, Hex, JWT, AES/RSA, compression, regex extraction, timestamps and binary parsing. Chain steps into reusable recipes; everything executes 100% client-side and downloads as a standalone offline HTML bundle.
+  ar: "تطبيق ويب بترخيص Apache-2.0 يضم أكثر من 300 عملية — Base64 وHex وJWT وAES/RSA والضغط والاستخراج بـ regex والطوابع الزمنية وتحليل البيانات الثنائية. اربط الخطوات في وصفات قابلة لإعادة الاستخدام؛ كل شيء يُنفَّذ محليًا بنسبة 100% على جهاز العميل ويمكن تنزيله كحزمة HTML مستقلة تعمل دون اتصال."
 review:
   zh: |
     CyberChef 是 开源工具 领域中一款值得长期留存的代表作。Apache-2.0 开源的纯前端数据料理工作台，内置超过 300 种操作（Base64、Hex、JWT、AES/RSA、Gzip、正则提取、时间戳、二进制解析等）。支持像搭积木一样串联多步转换配方，所有计算 100% 在本地浏览器内完成，也可下载单个 HTML 断网使用。

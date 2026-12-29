@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: FUTO 出品的「关注创作者而非平台」跨平台聚合流媒体客户端，无广告看遍全网视频
   en: Creator-first, ad-free multi-platform video client aggregating YouTube, Twitch, Bilibili, Patreon, and more
+  ar: "عميل فيديو متعدد المنصات يركز على صانعي المحتوى وخالٍ من الإعلانات، يجمع YouTube وTwitch وBilibili وPatreon وغيرها"
 description:
   zh: 通过开放插件体系将 YouTube、Bilibili、Twitch、Kick、Nebula、Patreon、Odysee 等十余个视频平台整合进同一个纯净播放器中。支持离线下载、后台播放、跳过赞助片段（SponsorBlock），无广告、无算法信息茧房、无需登录平台账号。
   en: Aggregates YouTube, Twitch, Bilibili, Kick, Patreon, Odysee, and more into one unified, ad-free player via open plugins—supporting background playback, offline downloads, SponsorBlock, and local subscriptions.
+  ar: "يجمع YouTube وTwitch وBilibili وKick وPatreon وOdysee وغيرها في مشغل واحد موحد وخالٍ من الإعلانات عبر إضافات مفتوحة — مع دعم التشغيل في الخلفية، والتنزيل دون اتصال، وSponsorBlock، والاشتراكات المحلية."
 review:
   zh: |
     由捍卫数字主权的公益组织 FUTO 打造的 Grayjay，彻底打破了视频平台的围墙花园。你不再需要打开五个不同的 App 被各自的算法流绑架，而是可以直接在一个干净无广告的界面里合并关注同一位创作者在 YouTube、B站、Twitch 上的全部动态。

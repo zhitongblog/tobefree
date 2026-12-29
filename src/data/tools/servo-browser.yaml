@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 诞生于 Mozilla、现由 Linux 基金会托管的纯 Rust 并行渲染浏览器引擎
   en: Independent, memory-safe parallel web rendering engine written in Rust under the Linux Foundation
+  ar: "محرّك تصيير ويب مستقل ومتوازي وآمن للذاكرة مكتوب بلغة Rust تحت مظلة Linux Foundation"
 description:
   zh: 为打破 Blink（Chrome）与 WebKit 垄断而生的独立开源浏览器渲染引擎。最早由 Mozilla 发起并催生了 Rust 语言，如今在 Linux 基金会欧洲分会旗下高速复兴，利用 Rust 的内存安全与多核 GPU 并行排版，提供每日构建的轻量级体验外壳。
   en: Originally started at Mozilla and now stewarded by Linux Foundation Europe, Servo is a brand-new web browser rendering engine written in Rust to take full advantage of multi-core CPUs and GPUs.
+  ar: "انطلق أصلًا في Mozilla وتشرف عليه الآن Linux Foundation Europe، وهو محرّك تصيير متصفح ويب جديد بالكامل مكتوب بلغة Rust للاستفادة القصوى من المعالجات متعددة الأنوية ووحدات معالجة الرسوميات."
 review:
   zh: |
     Servo 是 开源工具 领域中一款值得长期留存的代表作。为打破 Blink（Chrome）与 WebKit 垄断而生的独立开源浏览器渲染引擎。最早由 Mozilla 发起并催生了 Rust 语言，如今在 Linux 基金会欧洲分会旗下高速复兴，利用 Rust 的内存安全与多核 GPU 并行排版，提供每日构建的轻量级体验外壳。

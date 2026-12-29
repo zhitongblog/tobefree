@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: Windows 资源管理器该有的样子
   en: What Windows Explorer should have been
+  ar: "ما كان ينبغي أن يكون عليه Windows Explorer"
 description:
   zh: 开源的 Windows 文件管理器。多标签页、双栏对照、列视图、文件预览、标签分类，界面遵循现代 Windows 设计语言。支持直接查看压缩包、集成 OneDrive 和 Google Drive 等云盘，可以自定义右键菜单和快捷键。
   en: An open-source file manager for Windows with tabs, dual-pane comparison, column view, file previews and colored tags, following modern Windows design language. It browses archives in place, integrates cloud drives such as OneDrive and Google Drive, and supports custom context menus and shortcuts.
+  ar: "مدير ملفات مفتوح المصدر لنظام Windows يضم علامات التبويب والعرض المزدوج وعرض الأعمدة ومعاينة الملفات والوسوم الملوّنة، وفق لغة تصميم Windows الحديثة. يتصفح الأرشيفات في مكانها، ويتكامل مع خدمات التخزين السحابي مثل OneDrive وGoogle Drive، ويدعم قوائم السياق والاختصارات المخصصة."
 review:
   zh: |
     Windows 资源管理器这些年是有进步的（终于加了标签页），

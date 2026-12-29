@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 多 Agent 军团工作区与并发编码编排器，通过 Git Worktree 让十几个 AI 同时改代码不冲突
   en: Multi-agent workspace and git-worktree orchestrator for running parallel fleets of AI coding assistants
+  ar: "مساحة عمل متعددة الوكلاء ومنسق لأشجار عمل git لتشغيل أسراب متوازية من مساعدي البرمجة بالذكاء الاصطناعي"
 description:
   zh: 由资深工程师 Steve Yegge 发起的开源多 Agent 协同调度底座。自动为每个 Claude Code / Codex / OpenCode 实例分配独立的 Git Worktree 与持久化状态管道，崩溃自动恢复并统一合并分支。
   en: Created by Steve Yegge, Gas Town coordinates multiple concurrent coding agents across isolated Git worktrees with persistent state recovery and structured inter-agent messaging.
+  ar: "أداة ابتكرها Steve Yegge لتنسيق عدة وكلاء برمجة متزامنين عبر أشجار عمل Git معزولة، مع استعادة مستمرة للحالة وتراسل مهيكل بين الوكلاء."
 review:
   zh: |
     只开一个编程 Agent 改代码时，你往往要干等它跑测试；但如果同时在同一个目录开 5 个 Agent，它们又会互相覆盖文件把代码库搞崩。Gas Town 用精巧的 Git Worktree 自动化管理解决了「多 Agent 并发写代码」的核心难题。

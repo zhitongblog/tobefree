@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 端到端加密的相册，服务器只存密文
   en: An end-to-end encrypted photo library where the server only ever holds ciphertext
+  ar: "مكتبة صور مشفرة من طرف إلى طرف لا يحتفظ فيها الخادم إلا بنص مشفر"
 description:
   zh: 开源的加密相册，照片在设备上加密后再上传，服务器拿到的是密文，Ente 自己也解不开。覆盖安卓、iOS、Windows、macOS、Linux 和网页端，有人脸识别、地图、回忆这些相册该有的功能，且全部在本地设备上算。服务端 AGPL 开源，可以自己部署。
   en: An open-source encrypted photo library that encrypts on device before upload, so the server holds only ciphertext that Ente itself cannot decrypt. It covers Android, iOS, Windows, macOS, Linux and the web with the features a photo app should have — face recognition, maps, memories — all computed on your own device. The server is AGPL and self-hostable.
+  ar: "مكتبة صور مشفرة ومفتوحة المصدر تشفّر الملفات على جهازك قبل الرفع، فلا يحتفظ الخادم إلا بنص مشفر لا تستطيع Ente نفسها فك تشفيره. تدعم Android وiOS وWindows وmacOS وLinux والويب مع كل المزايا التي تتوقعها — التعرّف على الوجوه والخرائط والذكريات — وتُحسب جميعها على جهازك. الخادم برخصة AGPL وقابل للاستضافة الذاتية."
 review:
   zh: |
     AGPL-3.0，和已经收录的 Ente Auth 同一家、同一个仓库。

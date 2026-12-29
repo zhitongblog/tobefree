@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 剪视频不重新编码，几秒完成、画质零损失
   en: Trim video without re-encoding — seconds, and zero quality loss
+  ar: "قص الفيديو دون إعادة ترميز — في ثوانٍ وبلا أي فقدان في الجودة"
 description:
   zh: 无损视频剪切工具。切段、删片段、合并、分离音视频轨、批量导出，全程不重新编码，所以速度极快（几乎等同于复制文件的时间）且画质完全不变。也能提取封面、修改元数据、按章节自动切分。
   en: A lossless video trimmer. Cut segments, remove sections, merge files, separate audio and video tracks and batch-export — all without re-encoding, so it runs at roughly file-copy speed with the picture bit-for-bit unchanged. It also extracts thumbnails, edits metadata and splits by chapters.
+  ar: "أداة لقص الفيديو دون فقدان الجودة. تتيح قص المقاطع، وحذف الأجزاء، ودمج الملفات، وفصل مسارات الصوت والفيديو، والتصدير الدفعي — وكل ذلك دون إعادة ترميز، فتعمل بسرعة تقارب سرعة نسخ الملفات مع بقاء الصورة مطابقة للأصل بتًّا ببت. كما تستخرج الصور المصغرة، وتحرر البيانات الوصفية، وتقسّم حسب الفصول."
 review:
   zh: |
     大多数剪辑软件处理"我只想把这段视频的前 30 秒删掉"这种需求，

@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 统一管理、容器化隔离并聚合路由任意 GitHub MCP 服务的开源本地网关
   en: Unified open-source gateway to discover, containerize, and route multiple MCP servers through a single endpoint
+  ar: "بوابة موحّدة مفتوحة المصدر لاكتشاف عدة خوادم MCP وعزلها في حاويات وتوجيهها عبر نقطة نهاية واحدة"
 description:
   zh: 告别在 Claude、Cursor、Windsurf 里重复维护十几份零散的 JSON 配置文件。在一个面板中统一安装并容器化运行所有 MCP 服务，向所有客户端暴露单一聚合端点。
   en: Stop duplicating JSON config files across Claude, Cursor, and Windsurf. MCP Anywhere runs your MCP servers in isolated containers and exposes them through one unified endpoint.
+  ar: "تخلّص من تكرار ملفات إعداد JSON عبر Claude وCursor وWindsurf. يشغّل MCP Anywhere خوادم MCP في حاويات معزولة ويعرضها عبر نقطة نهاية موحّدة واحدة."
 review:
   zh: |
     当你同时使用 Claude Desktop、Claude Code 和 Cursor 时，每装一个新 MCP 都要去改三个软件的配置文件。MCP Anywhere 提供了统一的本地聚合网关，配置一次即可全客户端共享，还能按需开关工具以节省上下文。

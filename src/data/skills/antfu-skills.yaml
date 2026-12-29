@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: Anthony Fu 整理的现代前端 Agent 技能包：Vue / Nuxt / Vite / Vitest / Slidev 最佳实践
   en: Anthony Fu’s curated MIT-licensed Agent Skills for Vue, Nuxt, Vite, Vitest, Slidev, and modern TypeScript
+  ar: "مهارات Agent Skills مختارة من Anthony Fu برخصة MIT لـ Vue وNuxt وVite وVitest وSlidev وTypeScript الحديث"
 description:
   zh: 由 Vue / Vite / Vitest 核心团队成员 Anthony Fu 开源维护的高质量前端 Agent Skills 合集，沉淀了一线现代 TypeScript、Vue、Nuxt、Vite、UnoCSS、Vitest 与 Slidev 的最新惯用法，减少大模型写出过时 API 的概率。
   en: Curated by Vue, Vite, and Vitest core team member Anthony Fu, this MIT-licensed skills collection encodes up-to-date conventions for Vue, Nuxt, Vite, Vitest, UnoCSS, Slidev, and TypeScript tooling so coding agents stop reaching for outdated APIs.
+  ar: "تجمع هذه السلسلة المرخصة بـ MIT، والتي ينتقيها عضو الفريق الأساسي لـ Vue وVite وVitest المطور Anthony Fu، أحدث الأعراف البرمجية لأدوات Vue وNuxt وVite وVitest وUnoCSS وSlidev وTypeScript حتى يتوقف وكلاء البرمجة عن استخدام واجهات API القديمة."
 review:
   zh: |-
     MIT 协议开源，GitHub 6100+ 星，前端尤其是 Vue / Vite 生态开发者闭眼可入的高信噪比技能包。

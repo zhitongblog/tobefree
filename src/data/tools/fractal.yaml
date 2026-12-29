@@ -27,9 +27,11 @@ badges:
 tagline:
   zh: 用纯 Rust 与 GTK4 编写的 GNOME 官方 Matrix 加密聊天客户端
   en: Fast, native GTK4 Matrix messaging app for GNOME written in Rust
+  ar: "تطبيق مراسلة Matrix أصلي وسريع مبني بـ GTK4 لبيئة GNOME ومكتوب بلغة Rust"
 description:
   zh: 基于 Rust `matrix-sdk` 与 GTK4 / Libadwaita 构建的原生 Linux 聊天客户端。摒弃了占内存的 Electron 外壳，在 Linux 桌面与移动设备上极速启动，完整支持 Matrix 端到端加密聊天与媒体浏览。
   en: Built in Rust on top of `matrix-sdk` and GTK4, Fractal delivers a fast, native Linux desktop experience for encrypted Matrix rooms without Electron overhead.
+  ar: "بُني Fractal بلغة Rust فوق `matrix-sdk` وGTK4 ليقدّم تجربة سطح مكتب سريعة وأصلية على Linux لغرف Matrix المشفرة دون أعباء Electron."
 review:
   zh: |
     Fractal 是 开源工具 领域中一款值得长期留存的代表作。基于 Rust `matrix-sdk` 与 GTK4 / Libadwaita 构建的原生 Linux 聊天客户端。摒弃了占内存的 Electron 外壳，在 Linux 桌面与移动设备上极速启动，完整支持 Matrix 端到端加密聊天与媒体浏览。

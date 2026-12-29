@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 微软官方的浏览器自动化 MCP 服务器
   en: Microsoft's official browser automation MCP server
+  ar: "خادم MCP الرسمي من Microsoft لأتمتة المتصفح"
 description:
   zh: 微软官方开源的 MCP 服务器，基于 Playwright，让模型通过结构化的无障碍树快照来导航、点击、填表和抓取网页，无需依赖截图。
   en: Microsoft's official open-source MCP server built on Playwright, letting the model navigate, click, fill forms and scrape pages via structured accessibility-tree snapshots rather than screenshots.
+  ar: "خادم MCP الرسمي ومفتوح المصدر من Microsoft المبني على Playwright، يتيح للنموذج التصفح والنقر وملء النماذج واستخراج البيانات من الصفحات عبر لقطات هيكلية لشجرة الوصول (accessibility-tree) بدلاً من لقطات الشاشة."
 review:
   zh: |
     Playwright MCP 是浏览器自动化领域的标杆。它没有走「截图 + 视觉识别」的老路，而是把网页的无障碍树（accessibility tree）快照喂给模型——结构化、体积小、语义清晰，模型据此就能精准地点击、输入、跳转，比像素级识别可靠得多。

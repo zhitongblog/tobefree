@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 一屏同看几十台局域网电脑画面、一键屏幕广播与远程控制的开源机房/实验室神器
   en: Open-source computer monitoring and classroom management software for Windows and Linux
+  ar: "برنامج مفتوح المصدر لمراقبة الحواسيب وإدارة الفصول الدراسية لنظامي Windows وLinux"
 description:
   zh: GPL-2.0 开源的跨平台多机远程监控与控制软件。不仅适合学校机房和培训室（一屏网格查看所有机器画面、一键把主机屏幕广播给所有人、远程锁屏或分发文件），也非常适合家里或工作室管理多台测试机，完全局域网运行零费用。
   en: A GPL-2.0 LAN monitoring and remote control suite. View dozens of Windows and Linux screens in a single grid, broadcast your screen in real time, distribute files and take remote control with zero cloud relays.
+  ar: "حزمة مراقبة وتحكم عن بُعد عبر الشبكة المحلية بترخيص GPL-2.0. اعرض عشرات شاشات Windows وLinux في شبكة واحدة، وبثّ شاشتك في الوقت الفعلي، ووزّع الملفات وتحكّم عن بُعد دون أي خوادم وسيطة سحابية."
 review:
   zh: |
     Veyon 是 开源工具 领域中一款值得长期留存的代表作。GPL-2.0 开源的跨平台多机远程监控与控制软件。不仅适合学校机房和培训室（一屏网格查看所有机器画面、一键把主机屏幕广播给所有人、远程锁屏或分发文件），也非常适合家里或工作室管理多台测试机，完全局域网运行零费用。

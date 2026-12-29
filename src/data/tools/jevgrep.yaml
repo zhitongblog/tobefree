@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 用自然语言搜代码的命令行工具，无需预建笨重的向量索引
   en: Natural-language semantic code search CLI & MCP tool without heavy vector indexes
+  ar: "أداة CLI وMCP للبحث الدلالي عن الشيفرة باللغة الطبيعية دون فهارس متجهات ثقيلة"
 description:
   zh: 结合传统快速文本过滤与 Jev 并发打分的命令行代码搜索工具（同时可作为 MCP Server 运行）。不需要提前给整个代码库建庞大的 Embedding 向量库，直接用自然语言提问即可按语义相关性对代码片段和 Git diff 快速重排。
   en: A command-line semantic code search utility (and MCP server) that combines fast lexical filtering with parallel Jev relevance scoring. Query your codebase in plain language and rank code chunks or diffs without maintaining a heavy embedding database.
+  ar: "أداة سطر أوامر (وخادم MCP) للبحث الدلالي عن الشيفرة تجمع بين التصفية المعجمية السريعة وتقييم الصلة المتوازي عبر Jev. استعلم عن قاعدة الشيفرة بلغة طبيعية ورتّب المقاطع أو الفروقات (diffs) دون إدارة قاعدة بيانات تضمينات ثقيلة."
 review:
   zh: |
     jevgrep 是 开源工具 领域中一款值得长期留存的代表作。结合传统快速文本过滤与 Jev 并发打分的命令行代码搜索工具（同时可作为 MCP Server 运行）。不需要提前给整个代码库建庞大的 Embedding 向量库，直接用自然语言提问即可按语义相关性对代码片段和 Git diff 快速重排。

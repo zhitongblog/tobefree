@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 拯救各种老旧与难用原厂驱动的开源全能文档扫描软件，内置多语言离线 OCR
   en: 'Not Another PDF Scanner: free, open-source document scanning and OCR software for any scanner'
+  ar: "Not Another PDF Scanner: برنامج مجاني ومفتوح المصدر للمسح الضوئي وOCR مع أي ماسح ضوئي"
 description:
   zh: 名字就叫「Not Another PDF Scanner」的 GPL 开源扫描神器。打印机原厂自带的扫描软件往往高达几百兆还逼你登录账号，NAPS2 安装包极小，通吃 WIA、TWAIN、SANE 与局域网 ESCL 无线扫描仪，支持双面交叉合并、自动纠偏裁剪，并内置 Tesseract 离线 OCR 生成可搜索 PDF。
   en: Replaces bloated manufacturer scanner software with a fast, tiny GPL-2.0 app supporting WIA, TWAIN, SANE and network ESCL scanners. Includes duplex interleaving, auto-deskew and built-in offline Tesseract OCR for searchable PDFs.
+  ar: "يستبدل برامج الشركات المصنّعة الثقيلة بتطبيق سريع وصغير برخصة GPL-2.0 يدعم ماسحات WIA وTWAIN وSANE والماسحات الشبكية ESCL. يتضمن ترتيب الصفحات المزدوج، وتقويم الميل تلقائيًا، ومحرك Tesseract OCR مدمجًا دون اتصال بالإنترنت لإنشاء ملفات PDF قابلة للبحث."
 review:
   zh: |
     NAPS2 是 开源工具 领域中一款值得长期留存的代表作。名字就叫「Not Another PDF Scanner」的 GPL 开源扫描神器。打印机原厂自带的扫描软件往往高达几百兆还逼你登录账号，NAPS2 安装包极小，通吃 WIA、TWAIN、SANE 与局域网 ESCL 无线扫描仪，支持双面交叉合并、自动纠偏裁剪，并内置 Tesseract 离线 OCR 生成可搜索 PDF。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 把纸质文件扫进去，之后靠搜索找，不用再翻抽屉
   en: Scan the paper in once, then search for it instead of digging through drawers
+  ar: "امسح الورقة ضوئيًا مرة واحدة، ثم ابحث عنها بدلًا من التنقيب في الأدراج"
 description:
   zh: 自建的文档管理系统。扫描或拍照上传纸质文件后，自动做 OCR 识别文字、推断文档类型和日期、按规则打标签归档，之后可以全文搜索任意一份文件的内容。合同、发票、保单、说明书、证件都能这样管。
   en: A self-hosted document management system. Scan or photograph paper documents and it runs OCR, infers document type and date, files them by rule-based tagging, and makes every word searchable afterwards. Contracts, invoices, insurance policies, manuals and certificates all work this way.
+  ar: "نظام مستضاف ذاتيًا لإدارة المستندات. امسح المستندات الورقية ضوئيًا أو صوّرها، فيقوم بتشغيل OCR واستنتاج نوع المستند وتاريخه وتصنيفه بوسوم مبنية على قواعد، ويجعل كل كلمة داخله قابلة للبحث لاحقًا. يصلح للعقود والفواتير ووثائق التأمين والأدلة والشهادات."
 review:
   zh: |
     每个家庭都有一个装满纸的抽屉：合同、保单、发票、

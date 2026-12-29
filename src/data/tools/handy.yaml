@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 全平台开源离线按键说话桌面输入工具，彻底免费替代 Wispr Flow 等收费听写软件
   en: Cross-platform MIT-licensed offline push-to-talk speech-to-text desktop app — a free alternative to Wispr Flow
+  ar: "تطبيق سطح مكتب متعدد المنصات برخصة MIT لتحويل الكلام إلى نص بالضغط للتحدث دون اتصال — بديل مجاني لـ Wispr Flow"
 description:
   zh: 一款极致简洁的跨平台离线语音听写桌面软件。在任何编辑器、聊天框或文档里按住快捷键说话，松手即通过本机 Whisper 或 Parakeet 模型把语音精准输入到光标处，全程断网、无订阅、不上传录音。
   en: A clean, completely offline push-to-talk desktop dictation app for Windows, macOS, and Linux. Hold a shortcut in any app, speak, release, and Handy transcribes locally via Whisper or Parakeet directly into your active cursor — no cloud, no subscription.
+  ar: "تطبيق إملاء صوتي لسطح المكتب نظيف ويعمل دون اتصال بالكامل بنظام الضغط للتحدث على Windows وmacOS وLinux. اضغط مطولًا على اختصار في أي تطبيق، وتحدث، ثم أفلت، وسيفرّغ Handy كلامك محليًا عبر Whisper أو Parakeet مباشرة عند المؤشر النشط — دون سحابة أو اشتراك."
 review:
   zh: |-
     MIT 协议开源，GitHub 4.1 万+ 星，是 Wispr Flow、Superwhisper 等高价订阅制语音输入软件的头号开源免费替代品。

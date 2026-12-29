@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 收藏网页的同时存一份截图和 PDF，原网页没了也还在
   en: Bookmarks that keep a screenshot and PDF, even after the page is gone
+  ar: "إشارات مرجعية تحفظ لقطة شاشة وPDF، حتى بعد اختفاء الصفحة"
 description:
   zh: 自建的书签管理和网页存档工具。每收藏一个链接，自动保存截图、PDF 和单文件 HTML，可选同时提交到互联网档案馆。支持阅读模式、高亮批注、按集合分组协作，有浏览器扩展和官方手机 App。自建免费，官方云服务收费。
   en: A self-hosted bookmark manager and web archiver. Every saved link gets an automatic screenshot, PDF and single-file HTML copy, with optional submission to the Wayback Machine. It offers a reader view, highlights and annotations, shared collections, a browser extension and official mobile apps. Self-hosting is free; the official cloud is paid.
+  ar: "مدير إشارات مرجعية وأرشيف ويب مستضاف ذاتيًا. يحصل كل رابط محفوظ تلقائيًا على لقطة شاشة وPDF ونسخة HTML بملف واحد، مع إرسال اختياري إلى Wayback Machine. يوفر وضع قراءة وتظليلات وتعليقات ومجموعات مشتركة وإضافة متصفح وتطبيقات جوال رسمية. الاستضافة الذاتية مجانية بينما السحابة الرسمية مدفوعة."
 review:
   zh: |
     AGPL-3.0 协议，19,834 颗星。

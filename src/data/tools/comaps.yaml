@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: Organic Maps 的社区分支，同一套代码，非营利治理
   en: The community fork of Organic Maps — same code, not-for-profit governance
+  ar: "التفرّع المجتمعي من Organic Maps — الشيفرة نفسها، وحوكمة غير ربحية"
 description:
   zh: 从 Organic Maps fork 出来的离线地图 App，功能一脉相承：OpenStreetMap 数据、地图下载到本机、搜索和导航全程离线、不收集个人信息。区别在治理结构，项目由社区主导、明确非营利，代码托管在 Codeberg。
   en: An offline maps app forked from Organic Maps and sharing its lineage — OpenStreetMap data, maps stored on the device, fully offline search and navigation, no personal data collected. The difference is governance, being community-led and explicitly not-for-profit, with the code hosted on Codeberg.
+  ar: "تطبيق خرائط دون اتصال متفرّع من Organic Maps ويشاركه أصوله — بيانات OpenStreetMap، وخرائط محفوظة على الجهاز، وبحث وملاحة دون اتصال بالكامل، ودون جمع أي بيانات شخصية. الفارق يكمن في الحوكمة، فهو يقوده المجتمع وغير ربحي صراحةً، وتُستضاف شيفرته على Codeberg."
 review:
   zh: |
     Apache-2.0 协议，代码在 Codeberg，2025 年 6 月上 F-Droid，7 月上 Play 商店和 App Store。

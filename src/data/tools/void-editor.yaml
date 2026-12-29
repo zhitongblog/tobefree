@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 完全开源的 Cursor 替代编辑器，支持直接连接本地模型与自有 API
   en: The open-source Cursor alternative built on VS Code with direct local and BYOK model connections
+  ar: "بديل Cursor المفتوح المصدر المبني على VS Code مع اتصال مباشر بالنماذج المحلية ومفاتيحك الخاصة (BYOK)"
 description:
   zh: 基于 VS Code 源码分支构建的开源 AI 代码编辑器。提供与 Cursor 一致的行内修改、全局代码库问答、智能补全与 Agent 体验，但所有 AI 请求直接从你的电脑发往本地 Ollama 或你自己的模型密钥，不经过任何中间商服务器截留，兼容全部 VS Code 插件。
   en: An open-source AI code editor forked from VS Code as a privacy-first alternative to Cursor. Offers inline edits, codebase chat, tab autocomplete and agentic tools while sending requests directly to your local Ollama or personal API keys with zero middleman proxy.
+  ar: "محرّر شيفرة بالذكاء الاصطناعي مفتوح المصدر متفرّع من VS Code كبديل يضع الخصوصية أولًا لـ Cursor. يوفّر التعديل المباشر، والدردشة مع قاعدة الشيفرة، والإكمال التلقائي بزر Tab، وأدوات الوكلاء مع إرسال الطلبات مباشرةً إلى Ollama المحلي أو مفاتيح API الشخصية بلا أي خادم وسيط."
 review:
   zh: |
     Void 是 开源工具 领域中一款值得长期留存的代表作。基于 VS Code 源码分支构建的开源 AI 代码编辑器。提供与 Cursor 一致的行内修改、全局代码库问答、智能补全与 Agent 体验，但所有 AI 请求直接从你的电脑发往本地 Ollama 或你自己的模型密钥，不经过任何中间商服务器截留，兼容全部 VS Code 插件。

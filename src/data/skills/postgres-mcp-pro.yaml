@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, offline, self-hostable]
 tagline:
   zh: 会调优的 Postgres 数据库 MCP
   en: A Postgres MCP that also tunes your database
+  ar: "خادم MCP لـ Postgres يضبط أداء قاعدة بياناتك أيضاً"
 description:
   zh: Crystal DBA 出品的开源 MCP 服务器，为 AI Agent 提供 Postgres 的读写访问、健康检查、索引调优和 EXPLAIN 执行计划分析。支持只读的受限模式，可安全用于生产环境，全程本地运行。
   en: An open-source MCP server from Crystal DBA giving AI agents read/write access to Postgres plus database health checks, index tuning and EXPLAIN plan analysis. A restricted read-only mode makes it safe for production, and it runs entirely locally.
+  ar: "خادم MCP مفتوح المصدر من Crystal DBA يمنح وكلاء الذكاء الاصطناعي وصولاً للقراءة والكتابة إلى Postgres، إلى جانب فحوصات سلامة قاعدة البيانات وضبط الفهارس وتحليل خطط EXPLAIN. يوفر وضع قراءة فقط مقيّد يجعله آمناً للإنتاج ويعمل محلياً بالكامل."
 review:
   zh: |
     Postgres MCP Pro 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Crystal DBA 出品的开源 MCP 服务器，为 AI Agent 提供 Postgres 的读写访问、健康检查、索引调优和 EXPLAIN 执行计划分析。支持只读的受限模式，可安全用于生产环境，全程本地运行。

@@ -34,9 +34,11 @@ badges:
 tagline:
   zh: 支持普通话、粤语、四川话等方言与多语种的开源本地超自然语音合成
   en: Apache-2.0 multilingual local neural TTS with top-tier Chinese, regional dialects, and streaming synthesis
+  ar: "نموذج TTS عصبي محلي متعدد اللغات بترخيص Apache-2.0 بأداء متميز للصينية واللهجات المحلية والتوليد المتدفق"
 description:
   zh: 阿里通义实验室 FunAudioLLM 开源的多语种本地语音大模型，覆盖中、英、日、韩及粤语、四川话、上海话等多种方言，支持自然语言指令控制语气情绪与低延迟双向流式输出，可离线自建。
   en: Open-source multilingual speech generation model from FunAudioLLM supporting Chinese, English, Japanese, Korean, and multiple Chinese dialects, with instruction-controlled emotion/style and low-latency local streaming.
+  ar: "نموذج توليد كلام متعدد اللغات مفتوح المصدر من FunAudioLLM يدعم الصينية والإنجليزية واليابانية والكورية وعدة لهجات صينية، مع تحكم بالمشاعر والأسلوب عبر التعليمات وتوليد متدفق محلي منخفض الكمون."
 review:
   zh: |-
     Apache-2.0 协议开源，GitHub 2.4 万+ 星，中文语感、多音字和方言表现处于目前开源本地 TTS 的天花板级别。

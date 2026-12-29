@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 十万张照片的图库管理，全部离线，不上传
   en: Managing a hundred thousand photos, entirely offline, nothing uploaded
+  ar: "إدارة مئة ألف صورة دون إنترنت بالكامل، دون رفع أي ملف"
 description:
   zh: 专业级照片管理软件，由 KDE 社区开发。管理大型照片库、读取和编辑 RAW、按人脸识别自动归类、按地点在地图上浏览、批量重命名和转换、维护标签与评分。全部在本机运行，不需要账号也不上传任何照片。
   en: Professional photo library management from the KDE community. Handle large collections, read and process RAW files, group photos automatically by recognized faces, browse by location on a map, batch rename and convert, and maintain tags and ratings. Everything runs locally with no account and no uploads.
+  ar: "برنامج احترافي لإدارة مكتبات الصور من مجتمع KDE. يتعامل مع المجموعات الضخمة، ويقرأ ملفات RAW ويعالجها، ويجمّع الصور تلقائياً حسب الوجوه المتعرَّف عليها، ويتيح التصفح حسب الموقع على الخريطة، وإعادة التسمية والتحويل بالجملة، وإدارة الوسوم والتقييمات. يعمل كل شيء محلياً دون حساب أو رفع للملفات."
 review:
   zh: |
     照片管理有个尴尬的断层：手机相册和 Google Photos 这类服务很方便但要上传；

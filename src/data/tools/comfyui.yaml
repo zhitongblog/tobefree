@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 把 AI 出图流程拆成节点，每一步都归你控制
   en: AI image generation broken into nodes, every step under your control
+  ar: "توليد الصور بالذكاء الاصطناعي مقسّم إلى عقد، وكل خطوة تحت تحكمك"
 description:
   zh: 节点式的 AI 图像生成界面。把模型加载、提示词编码、采样、放大、后处理拆成一个个节点用连线组装，工作流可以保存、分享和复用。在自己电脑上运行，不联网、不限次数、不加水印，出图版权归你。
   en: A node-based interface for AI image generation. Model loading, prompt encoding, sampling, upscaling and post-processing become individual nodes you wire together, and workflows can be saved, shared and reused. It runs on your own machine — offline, unlimited, watermark-free, and the output is yours.
+  ar: "واجهة تعتمد على العقد لتوليد الصور بالذكاء الاصطناعي. يصبح تحميل النموذج، وترميز الموجه (prompt)، والاعتيان، والتكبير، والمعالجة اللاحقة عقدًا منفصلة توصلها ببعضها، ويمكن حفظ مسارات العمل ومشاركتها وإعادة استخدامها. يعمل على جهازك — دون اتصال، وبلا حدود، وبلا علامة مائية، والناتج ملكك."
 review:
   zh: |
     在线 AI 画图服务的问题很一致：按张收费或按积分扣、有生成队列、

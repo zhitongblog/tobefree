@@ -17,9 +17,11 @@ badges: [open-source, no-ads, offline, no-signup, cross-platform]
 tagline:
   zh: 默认只给你看四个参数的切片软件，插件市场是它的底牌
   en: A slicer that shows you four settings by default, with a plugin marketplace as its trump card
+  ar: "برنامج تقطيع (Slicer) يعرض لك أربعة إعدادات افتراضيًا، وسلاحه السري هو متجر الإضافات"
 description:
   zh: UltiMaker 开发并开源的 3D 打印切片软件。内置数百种第三方打印机的配置，默认界面只露出层高、填充、支撑几个参数，展开后有四百多项可调。应用内的 Marketplace 可以装插件和材料配置，不用登录。
   en: A 3D printing slicer developed and open-sourced by UltiMaker. It ships profiles for hundreds of third-party printers, shows only layer height, infill and supports by default, and expands to more than four hundred settings. The in-app Marketplace installs plugins and material profiles without signing in.
+  ar: "برنامج تقطيع للطباعة ثلاثية الأبعاد طوّرته UltiMaker وأتاحته مفتوح المصدر. يضم ملفات إعداد لمئات الطابعات الخارجية، ويعرض فقط ارتفاع الطبقة ونسبة الحشو والدعامات افتراضيًا، ويتوسع إلى أكثر من أربعمئة إعداد. كما يتيح متجر Marketplace الداخلي تثبيت الإضافات وملفات المواد دون تسجيل دخول."
 review:
   zh: |
     LGPL-3.0 协议，7,045 颗星。最新版 5.13.0 发布于 2026 年 5 月。

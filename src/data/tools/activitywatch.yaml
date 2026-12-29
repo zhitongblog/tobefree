@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 自动记录时间去哪了，数据一个字节都不上传
   en: Automatically records where your time went, uploading not one byte
+  ar: "يسجّل تلقائيًا أين ذهب وقتك دون أن يرفع بايتًا واحدًا"
 description:
   zh: 自动时间追踪工具。在后台记录你用了哪些程序、打开了哪些网页、每个窗口停留多久，生成可视化的时间报告。**所有数据存在本机的数据库里**，不联网、不上传、没有账号，和商业时间追踪服务的模式完全相反。
   en: An automatic time tracker. It records in the background which applications you used, which pages you opened and how long each window held focus, then visualizes the result. **All data lives in a local database** — no network, no upload, no account — the opposite of how commercial time-tracking services operate.
+  ar: "أداة تتبّع وقت تلقائية. تسجّل في الخلفية التطبيقات التي استخدمتها، والصفحات التي فتحتها، والمدة التي بقيت فيها كل نافذة في الواجهة، ثم تعرض النتائج بصريًا. **تُحفظ جميع البيانات في قاعدة بيانات محلية** — بلا شبكة، وبلا رفع، وبلا حساب — على النقيض من طريقة عمل خدمات تتبّع الوقت التجارية."
 review:
   zh: |
     "今天怎么又什么都没干成"——大多数人对自己时间的实际去向估计得很差。

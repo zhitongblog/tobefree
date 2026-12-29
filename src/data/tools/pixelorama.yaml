@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 画像素图和精灵动画，Aseprite 的免费替代
   en: Pixel art and sprite animation — the free answer to Aseprite
+  ar: "رسم البكسل وتحريك الشخصيات — البديل المجاني لـ Aseprite"
 description:
   zh: 开源像素画编辑器。逐帧动画时间轴、洋葱皮预览、图层与图层组、调色板管理、瓦片地图模式、精灵图（sprite sheet）导入导出。用 Godot 引擎开发，桌面三平台加网页版都能跑。
   en: An open-source pixel art editor with a frame-by-frame animation timeline, onion skinning, layers and layer groups, palette management, a tilemap mode, and sprite sheet import and export. Built with the Godot engine, it runs on all three desktop platforms and in the browser.
+  ar: "محرّر رسوم بكسل مفتوح المصدر يضم خطًا زمنيًا للتحريك إطارًا بإطار، وقشرة البصل (onion skinning)، وطبقات ومجموعات طبقات، وإدارة لوحات الألوان، ووضع خرائط البلاط (tilemap)، واستيراد وتصدير أوراق الشخصيات (sprite sheets). مبني بمحرك Godot ويعمل على أنظمة سطح المكتب الثلاثة وفي المتصفح."
 review:
   zh: |
     像素画这个领域的事实标准是 Aseprite，做得非常好，但要付费

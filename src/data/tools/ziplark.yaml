@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费、快速、跨平台的压缩解压工具
   en: A free, fast, cross-platform archiver
+  ar: "أداة أرشفة وضغط مجانية وسريعة ومتعددة المنصات"
 description:
   zh: 解压 ZIP / RAR / 7z / tar / ISO 等多种格式，创建 ZIP（AES-256 加密）/ 7z / tar。桌面应用、CLI 与 MCP 三种形态。MIT 开源，无广告、无弹窗。
   en: Extracts ZIP / RAR / 7z / tar / ISO and more, and creates ZIP (with AES-256), 7z and tar. Ships as a desktop app, a CLI and an MCP server. MIT-licensed, no ads, no nag screens.
+  ar: "تفك ضغط ZIP / RAR / 7z / tar / ISO وغيرها، وتنشئ أرشيفات ZIP (بتشفير AES-256) و7z وtar. تتوفر كتطبيق سطح مكتب وأداة CLI وخادم MCP. برخصة MIT، بلا إعلانات ولا نوافذ تذكير مزعجة."
 review:
   zh: |
     压缩解压这么基础的事，本不该被弹窗和"请购买"打扰。Ziplark 把它做回该有的样子：一个界面干净、

@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 写给人看的现代化命令行 DNS 查询工具，支持彩色表格、JSON 输出与 DoH / DoT
   en: A modern, human-friendly command-line DNS client replacing dig with DoH, DoT and DoQ support
+  ar: "عميل DNS حديث ومريح لسطر الأوامر يستبدل dig مع دعم DoH وDoT وDoQ"
 description:
   zh: 用 Go 编写的 GPL-3.0 现代 DNS 诊断命令行工具（古老 `dig` 命令的优雅替代品）。输出结构清晰的高亮表格或标准 JSON，且原生支持直接测试 DNS-over-HTTPS（DoH）、DNS-over-TLS（DoT）与 DNSCrypt 上游服务器。
   en: A GPL-3.0 command-line DNS client written in Go. Replaces cryptic `dig` output with color-coded tables, JSON mode and native support for DNS-over-HTTPS (DoH), DoT and DoQ.
+  ar: "عميل DNS لسطر الأوامر مكتوب بلغة Go برخصة GPL-3.0. يستبدل مخرجات `dig` المبهمة بجداول ملوّنة ووضع JSON ودعم أصلي لكل من DNS-over-HTTPS (DoH) وDoT وDoQ."
 review:
   zh: |
     doggo 是 开源工具 领域中一款值得长期留存的代表作。用 Go 编写的 GPL-3.0 现代 DNS 诊断命令行工具（古老 `dig` 命令的优雅替代品）。输出结构清晰的高亮表格或标准 JSON，且原生支持直接测试 DNS-over-HTTPS（DoH）、DNS-over-TLS（DoT）与 DNSCrypt 上游服务器。

@@ -34,9 +34,11 @@ badges:
 tagline:
   zh: 横跨 iPad、安卓平板与电脑的开源手写笔记软件，深色模式下连 PDF 底色都自动反色护眼
   en: Open-source cross-platform handwritten notes app built for tablets with smart dark-mode PDF inversion
+  ar: "تطبيق ملاحظات مكتوبة بخط اليد مفتوح المصدر ومتعدد المنصات للأجهزة اللوحية مع عكس ذكي لملفات PDF في الوضع الداكن"
 description:
   zh: GPL-3.0 开源的全平台手写笔记应用（GoodNotes / Notability 的开源替代方案）。针对夜间学习做了智能反色（深色模式下黑白 PDF 与字迹自动反色，而彩色插图保持原色），并支持使用你自己的 Nextcloud / WebDAV 服务器进行端到端加密同步。
   en: A GPL-3.0 cross-platform handwriting app for iPad, Android tablets and desktop. Intelligently inverts black-and-white PDFs in dark mode while keeping diagrams in color, and syncs via your own Nextcloud/WebDAV server.
+  ar: "تطبيق كتابة يدوية متعدد المنصات بترخيص GPL-3.0 لـ iPad وأجهزة Android اللوحية وسطح المكتب. يعكس بذكاء ملفات PDF بالأبيض والأسود في الوضع الداكن مع إبقاء الرسوم التوضيحية ملوّنة، ويزامن عبر خادم Nextcloud/WebDAV الخاص بك."
 review:
   zh: |
     Saber 是 开源工具 领域中一款值得长期留存的代表作。GPL-3.0 开源的全平台手写笔记应用（GoodNotes / Notability 的开源替代方案）。针对夜间学习做了智能反色（深色模式下黑白 PDF 与字迹自动反色，而彩色插图保持原色），并支持使用你自己的 Nextcloud / WebDAV 服务器进行端到端加密同步。

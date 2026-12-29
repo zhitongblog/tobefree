@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 拆分合并 PDF，不用把文件传到网站上
   en: Split and merge PDFs without uploading them to a website
+  ar: "قسّم ملفات PDF وادمجها دون رفعها إلى أي موقع ويب"
 description:
   zh: 专做 PDF 页面操作的桌面工具：合并多个文件、按页数或书签拆分、提取指定页、旋转页面、混合交替合并（适合双面扫描件）。全部在本机完成，文件不上传。Windows 安装包约 94 MB。
   en: "A desktop tool dedicated to PDF page operations: merging files, splitting by page count or bookmarks, extracting selected pages, rotating pages and alternate-mix merging for double-sided scans. Everything runs locally and no file is uploaded. The Windows installer is about 94 MB."
+  ar: "أداة سطح مكتب مخصّصة لعمليات صفحات PDF: دمج الملفات، والتقسيم حسب عدد الصفحات أو الإشارات المرجعية، واستخراج صفحات محدّدة، وتدوير الصفحات، والدمج المتناوب للمسح الضوئي على الوجهين. يعمل كل شيء محليًا دون رفع أي ملف. يبلغ حجم مثبّت Windows نحو 94 MB."
 review:
   zh: |
     "在线 PDF 合并"这类网站是个很大的隐患。合同、身份证扫描件、体检报告、

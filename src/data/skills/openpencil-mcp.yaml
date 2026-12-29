@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 让 AI 编程助手直接读写矢量 UI 画布与组件树的开源设计 MCP 服务
   en: Open-source MCP server enabling coding agents to read and edit vector UI canvases and component trees live
+  ar: "خادم MCP مفتوح المصدر يمكّن وكلاء البرمجة من قراءة لوحات واجهة المستخدم الشعاعية وأشجار المكونات وتعديلها مباشرةً"
 description:
   zh: 连接 OpenPencil 设计画布与终端编程 Agent，支持双向同步：Agent 既能读取选中图层的精确布局属性生成前端代码，也能直接通过指令在画布上批量创建和修改 UI 组件。
   en: "Bridges the OpenPencil vector canvas and your coding agent for two-way sync: agents can inspect selected layer tokens or programmatically create and update UI layouts on the canvas."
+  ar: "يربط لوحة OpenPencil الشعاعية بوكيل البرمجة لمزامنة ثنائية الاتجاه: يمكن للوكلاء فحص رموز الطبقات المحددة أو إنشاء تخطيطات واجهة المستخدم وتحديثها برمجياً على اللوحة."
 review:
   zh: |
     相比只读的 Figma MCP，OpenPencil MCP 支持真正的**双向读写**：你可以让多个 AI Agent 在画布上直接生成页面原型、调整间距规范，并实时导出为干净的 React / Vue / Tailwind 代码。

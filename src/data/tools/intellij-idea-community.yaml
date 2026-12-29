@@ -17,9 +17,11 @@ badges: [open-source, no-ads, cross-platform]
 tagline:
   zh: 写 Java 和 Kotlin 的重型 IDE，社区版商用也免费
   en: The heavyweight Java and Kotlin IDE, free for commercial use too
+  ar: "بيئة التطوير المتكاملة الثقيلة لـ Java وKotlin، ومجانية للاستخدام التجاري أيضًا"
 description:
   zh: JetBrains 的 Java/Kotlin 集成开发环境，社区版以 Apache-2.0 开源，商业项目同样免费。以深度代码分析、重构能力和调试器著称，内置 Git、构建工具（Maven/Gradle）和测试框架集成。
   en: JetBrains' integrated development environment for Java and Kotlin. The Community Edition is Apache-2.0 open source and free for commercial projects as well. It is known for deep code analysis, refactoring and debugging, with Git, build tools (Maven and Gradle) and testing frameworks integrated.
+  ar: "بيئة التطوير المتكاملة من JetBrains لـ Java وKotlin. تأتي نسخة Community Edition مفتوحة المصدر برخصة Apache-2.0 ومجانية للمشاريع التجارية أيضًا. تشتهر بتحليلها العميق للشيفرة، وإعادة الهيكلة، والتنقيح، مع تكامل Git وأدوات البناء (Maven وGradle) وأطر الاختبار."
 review:
   zh: |
     编辑器和 IDE 的区别，在 Java 这类语言上体现得最明显。

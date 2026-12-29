@@ -34,9 +34,11 @@ badges:
 tagline:
   zh: 利用 Tor 洋葱网络直接从你电脑临时开启匿名文件收发站，文件绝不经过任何第三方云盘
   en: Open-source tool that lets you securely and anonymously share files, host websites and chat using Tor
+  ar: "أداة مفتوحة المصدر لمشاركة الملفات واستضافة المواقع والدردشة بأمان ومجهولية عبر Tor"
 description:
   zh: 调查记者与隐私安全专家标配的 GPL-3.0 开源工具。它直接在你的电脑上临时启动一个隐藏的 `.onion` 洋葱服务，生成一次性地址与密钥发给对方；对方用 Tor 浏览器直接从你的硬盘拉取文件（或向你的匿名收件箱投递文件），传完即焚，中间没有任何云盘服务器留存痕迹。
   en: A GPL-3.0 tool that spins up an ephemeral `.onion` service right on your computer so recipients can download files, drop documents into an anonymous inbox or chat directly with you over Tor without any middleman server.
+  ar: "أداة برخصة GPL-3.0 تنشئ خدمة `.onion` مؤقتة مباشرة على جهازك ليتمكن المستلمون من تنزيل الملفات أو إيداع المستندات في صندوق وارد مجهول أو الدردشة معك مباشرة عبر Tor دون أي خادم وسيط."
 review:
   zh: |
     OnionShare 是 隐私、加密与安全防护 领域中一款值得长期留存的代表作。调查记者与隐私安全专家标配的 GPL-3.0 开源工具。它直接在你的电脑上临时启动一个隐藏的 `.onion` 洋葱服务，生成一次性地址与密钥发给对方；对方用 Tor 浏览器直接从你的硬盘拉取文件（或向你的匿名收件箱投递文件），传完即焚，中间没有任何云盘服务器留存痕迹。

@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 按「书架 → 书籍 → 章节 → 页面」组织的开源自托管知识库，像整理图书馆一样管文档
   en: MIT-licensed self-hosted wiki that organizes documentation intuitively into Shelves, Books, Chapters, and Pages
+  ar: "ويكي ذاتي الاستضافة بترخيص MIT ينظّم التوثيق ببداهة ضمن رفوف وكتب وفصول وصفحات"
 description:
   zh: 摒弃容易变成乱麻的无限嵌套目录树，采用符合直觉的「书架-书-章节-页」四级结构，内置所见即所得与 Markdown 双编辑器、Draw.io 图表集成与一键导出 PDF 电子书。
   en: Replaces messy infinite folder trees with a clear Shelf → Book → Chapter → Page hierarchy, complete with WYSIWYG and Markdown editors, built-in Draw.io diagrams, and one-click PDF exports.
+  ar: "يستبدل أشجار المجلدات الفوضوية اللانهائية بهيكلية واضحة: رف ← كتاب ← فصل ← صفحة، مع محرّرَي WYSIWYG وMarkdown، ومخططات Draw.io مدمجة، وتصدير PDF بنقرة واحدة."
 review:
   zh: |
     很多公司的 Wiki 用久了就会变成没人找得到东西的「文档垃圾场」，因为无限层级的文件夹没有结构约束。BookStack 强制把文档组织成一本本清晰的「书」，100% MIT 开源且没有任何付费企业版阉割，非常适合编写产品手册、家庭服务指南与运维 SOP。

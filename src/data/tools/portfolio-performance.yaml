@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 算清楚你的投资到底赚了多少，数据不上传
   en: Work out what your investments actually returned, with nothing uploaded
+  ar: "احسب العائد الفعلي لاستثماراتك دون رفع أي بيانات"
 description:
   zh: 桌面投资组合跟踪工具。记录买入卖出、分红和手续费，计算真实收益率（内部收益率 IRR 和时间加权收益率 TWR），展示资产配置、地区和行业分布、历史走势。数据存在本地文件里，不需要账号，也不连接你的券商。
   en: A desktop portfolio tracker. Record purchases, sales, dividends and fees, and it computes real returns — internal rate of return and time-weighted return — alongside asset allocation, regional and sector breakdowns and historical performance. Data lives in a local file, with no account and no connection to your broker.
+  ar: "أداة لسطح المكتب لتتبع المحافظ الاستثمارية. سجّل عمليات الشراء والبيع وتوزيعات الأرباح والرسوم، ليحسب العوائد الحقيقية — معدل العائد الداخلي والعائد المرجّح زمنيًا — إلى جانب توزيع الأصول والتقسيمات الجغرافية والقطاعية والأداء التاريخي. تُحفظ البيانات في ملف محلي دون حساب أو اتصال بوسيطك المالي."
 review:
   zh: |
     券商 App 显示的"收益率"通常是最粗糙的那种：

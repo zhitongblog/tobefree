@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: Linux 上一个窗口管齐 RDP、VNC 和 SSH 连接
   en: One Linux window for all your RDP, VNC and SSH connections
+  ar: "نافذة Linux واحدة لجميع اتصالات RDP وVNC وSSH"
 description:
   zh: Linux 桌面上的远程连接客户端，用插件支持 RDP、VNC、SPICE、X2Go、SSH 和 SFTP。每条连接存成一个配置，分辨率、账号、共享目录都记在里面，下次双击就连。多数发行版的软件源里都有，也提供 Flatpak 和 Snap。
   en: A remote connection client for the Linux desktop, with plugins for RDP, VNC, SPICE, X2Go, SSH and SFTP. Each connection is saved as a profile holding resolution, credentials and shared folders, so reconnecting is a double-click. It is in most distributions' repositories and also ships as Flatpak and Snap.
+  ar: "عميل اتصال عن بُعد لسطح مكتب Linux مع إضافات لـ RDP وVNC وSPICE وX2Go وSSH وSFTP. يُحفظ كل اتصال كملف إعدادات يضم الدقة وبيانات الاعتماد والمجلدات المشتركة، فيكون إعادة الاتصال بنقرة مزدوجة. متوفر في مستودعات معظم التوزيعات كما يتوفر بصيغتي Flatpak وSnap."
 review:
   zh: |
     GPL-2.0-or-later 协议。主仓库在 GitLab，909 颗星；GitHub 上的只读镜像 2,551 颗星。

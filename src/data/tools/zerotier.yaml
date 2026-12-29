@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 把分散在世界各地的电脑、手机与 NAS 接进同一个虚拟二层交换机的老牌组网工具
   en: A global virtual Ethernet switch that connects your devices across any network via Layer-2 P2P
+  ar: "مبدّل Ethernet افتراضي عالمي يربط أجهزتك عبر أي شبكة باتصال P2P من الطبقة الثانية"
 description:
   zh: 异地组网领域的老牌标杆。不同于多数三层 VPN，ZeroTier 模拟的是真正的二层以太网交换机（支持广播、多播与任意协议，打局域网老游戏联机尤其好用）。输入一串 16 位网络 ID 即可把家里的 NAS、在外办公的笔记本与手机直连互通，也支持自建控制器与 Moon 中转节点。
   en: Emulates a true Layer-2 Ethernet switch over encrypted peer-to-peer UDP tunnels, supporting broadcast/multicast traffic for LAN games, NAS access and remote administration.
+  ar: "يحاكي مبدّل Ethernet حقيقيًا من الطبقة الثانية عبر أنفاق UDP مشفرة بنمط الند للند (P2P)، مع دعم حركة البث والإرسال المتعدد لألعاب الشبكة المحلية والوصول إلى NAS والإدارة عن بُعد."
 review:
   zh: |
     ZeroTier 是 开源工具 领域中一款值得长期留存的代表作。异地组网领域的老牌标杆。不同于多数三层 VPN，ZeroTier 模拟的是真正的二层以太网交换机（支持广播、多播与任意协议，打局域网老游戏联机尤其好用）。输入一串 16 位网络 ID 即可把家里的 NAS、在外办公的笔记本与手机直连互通，也支持自建控制器与 Moon 中转节点。

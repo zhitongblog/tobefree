@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: macOS 开源网络诊断命令行工具，集 Wi-Fi、DNS、连接追踪与 MCP 服务于一体
   en: Open-source macOS network diagnostics CLI with Wi-Fi, DNS, traffic inspection, and a built-in MCP server
+  ar: "أداة CLI مفتوحة المصدر لتشخيص الشبكة على macOS مع Wi-Fi وDNS وفحص الحركة وخادم MCP مدمج"
 description:
   zh: 把 macOS 上排查网络问题常用的 Wi-Fi 信号检测、DNS 解析排查、本地进程流量查看、API 请求追踪整合进单一命令行工具，并内置 MCP Server 让 AI 编程助手直接调用本机网络诊断。
   en: Brings Wi-Fi health checks, DNS troubleshooting, per-process local traffic inspection, and API request tracing into one macOS CLI — plus a built-in MCP server so AI coding agents can run local network diagnostics.
+  ar: "تجمع فحوصات صحة Wi-Fi، وحل مشكلات DNS، وفحص الحركة المحلية لكل عملية، وتتبع طلبات API في أداة CLI واحدة لـ macOS — إضافة إلى خادم MCP مدمج يتيح لوكلاء برمجة AI تشغيل تشخيصات الشبكة المحلية."
 review:
   zh: |-
     GPL-3.0 协议开源，专为 macOS 14+ 打造。

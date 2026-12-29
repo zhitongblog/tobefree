@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking]
 tagline:
   zh: 给 Agent 一个安全隔离的代码执行沙箱
   en: A secure, isolated code-execution sandbox for agents
+  ar: "بيئة معزولة وآمنة لتنفيذ الشيفرات من أجل الوكلاء"
 description:
   zh: E2B 官方开源的 MCP 服务器，让模型在 E2B 云端沙箱里安全地运行代码。沙箱基于 Firecracker 微虚拟机做硬件级隔离，适合让 Agent 执行不受信任的代码。需要 E2B API Key。
   en: E2B's official open-source MCP server that lets the model run code safely inside an E2B cloud sandbox. Sandboxes use Firecracker microVMs for hardware-level isolation, ideal for letting agents execute untrusted code. Requires an E2B API key.
+  ar: "خادم MCP الرسمي مفتوح المصدر من E2B الذي يتيح للنموذج تشغيل الشيفرات بأمان داخل بيئة E2B السحابية المعزولة. تستخدم هذه البيئات أجهزة Firecracker microVMs لعزل على مستوى العتاد، ما يجعلها مثالية لتشغيل الشيفرات غير الموثوقة. يتطلب مفتاح API من E2B."
 review:
   zh: |
     E2B MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。E2B 官方开源的 MCP 服务器，让模型在 E2B 云端沙箱里安全地运行代码。沙箱基于 Firecracker 微虚拟机做硬件级隔离，适合让 Agent 执行不受信任的代码。需要 E2B API Key。

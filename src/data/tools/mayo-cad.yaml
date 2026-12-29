@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 秒开 STEP / IGES 工业三维图纸并支持一键跨格式互转的开源 3D CAD 看图器
   en: Fast open-source 3D CAD viewer and converter powered by OpenCASCADE for STEP, IGES and STL
+  ar: "عارض ومحوّل CAD ثلاثي الأبعاد سريع ومفتوح المصدر مبني على OpenCASCADE لصيغ STEP وIGES وSTL"
 description:
   zh: 基于 OpenCASCADE 内核的 BSD 开源三维 CAD 看图与格式转换神器。机械工程师收到客户发来的几百兆 `.step` 或 `.iges` 装配体图纸时，不用苦等庞大的 SolidWorks 启动，用 Mayo 秒开查看装配树、剖切面测量尺寸，并支持批量互转 STL / OBJ / glTF。
   en: A fast BSD-licensed 3D CAD viewer and converter built on OpenCASCADE. Inspect STEP, IGES, BREP, STL, OBJ and glTF assemblies, measure cross-sections and convert formats offline.
+  ar: "عارض ومحوّل CAD ثلاثي الأبعاد سريع برخصة BSD مبني على OpenCASCADE. يتيح فحص تجميعات STEP وIGES وBREP وSTL وOBJ وglTF وقياس المقاطع العرضية وتحويل الصيغ دون اتصال بالإنترنت."
 review:
   zh: |
     Mayo 是 开源工具 领域中一款值得长期留存的代表作。基于 OpenCASCADE 内核的 BSD 开源三维 CAD 看图与格式转换神器。机械工程师收到客户发来的几百兆 `.step` 或 `.iges` 装配体图纸时，不用苦等庞大的 SolidWorks 启动，用 Mayo 秒开查看装配树、剖切面测量尺寸，并支持批量互转 STL / OBJ / glTF。

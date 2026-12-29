@@ -10,20 +10,31 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [duckdb, sql, csv, parquet, 数据分析]
-clients: [Claude, Claude Code, Cursor, Any MCP client]
-badges: [open-source, no-ads, no-tracking, no-signup, offline]
+tags:
+  - duckdb
+  - sql
+  - csv
+  - parquet
+  - 数据分析
+clients:
+  - Claude
+  - Claude Code
+  - Cursor
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - offline
 tagline:
   zh: 让 AI 用 DuckDB 直接分析本地 CSV / Parquet
   en: Let AI analyze local CSV and Parquet with DuckDB
+  ar: اسمح للذكاء الاصطناعي بتحليل ملفات CSV وParquet المحلية باستخدام DuckDB
 description:
-  zh: >-
-    MotherDuck 开源（MIT）的 MCP 服务器，本地模式下就是一个 DuckDB：AI 用 SQL 直接查询 CSV、Parquet、JSON 文件或本地 .duckdb
-    库，完全离线。MotherDuck 云端是可选项，不用也行。
-  en: >-
-    MotherDuck's open-source (MIT) MCP server — in local mode it's just DuckDB, letting AI query
-    CSV, Parquet, JSON or a local .duckdb file with SQL, fully offline. The MotherDuck cloud is
-    optional.
+  zh: MotherDuck 开源（MIT）的 MCP 服务器，本地模式下就是一个 DuckDB：AI 用 SQL 直接查询 CSV、Parquet、JSON 文件或本地 .duckdb 库，完全离线。MotherDuck 云端是可选项，不用也行。
+  en: MotherDuck's open-source (MIT) MCP server — in local mode it's just DuckDB, letting AI query CSV, Parquet, JSON or a local .duckdb file with SQL, fully offline. The MotherDuck cloud is optional.
+  ar: خادم MCP مفتوح المصدر (MIT) من MotherDuck — في الوضع المحلي هو مجرد DuckDB يتيح للذكاء الاصطناعي الاستعلام عن CSV وParquet وJSON أو ملف .duckdb محلي باستخدام SQL دون اتصال بالإنترنت تمامًا. السحابة الخاصة بـ MotherDuck اختيارية.
 review:
   zh: |
     DuckDB MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。MotherDuck 开源（MIT）的 MCP 服务器，本地模式下就是一个 DuckDB：AI 用 SQL 直接查询 CSV、Parquet、JSON 文件或本地 .duckdb 库，完全离线。MotherDuck 云端是可选项，不用也行。

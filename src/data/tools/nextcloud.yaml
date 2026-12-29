@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自己的那块硬盘，也能有网盘的所有功能
   en: Everything a cloud drive does, on a disk you own
+  ar: "كل ما يفعله التخزين السحابي، على قرص تملكه أنت"
 description:
   zh: 自建私有云平台。文件同步、共享链接、在线预览、日历、通讯录、任务、协同编辑文档，功能对齐商业网盘，但整套跑在你自己的服务器上，没有容量套餐、没有限速、没有文件审查。
   en: A self-hosted private cloud. File sync, share links, in-browser preview, calendar, contacts, tasks and collaborative document editing — the feature set of a commercial cloud drive, running entirely on your own server with no storage tiers, no throttling and no file scanning.
+  ar: "سحابة خاصة مستضافة ذاتيًا. مزامنة الملفات وروابط المشاركة والمعاينة داخل المتصفح والتقويم وجهات الاتصال والمهام والتحرير التعاوني للمستندات — مجموعة مزايا التخزين السحابي التجاري بالكامل، تعمل على خادمك الخاص بلا حدود سعة أو تقييد سرعة أو فحص للملفات."
 review:
   zh: |
     商业网盘的三个老问题：容量按月收费、非会员限速、文件可能因为审查被删。

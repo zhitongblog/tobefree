@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 连接官方 GitLab 或企业内网自建 GitLab 实例，自动审阅 MR、查 Issue 与看流水线
   en: MCP server for GitLab.com and self-hosted GitLab instances to manage repositories, issues and MRs
+  ar: "خادم MCP لمنصة GitLab.com ونسخ GitLab ذاتية الاستضافة لإدارة المستودعات والمشكلات وطلبات الدمج"
 description:
   zh: 支持连接 GitLab.com 及企业自建 GitLab 私有实例的标准 MCP 服务器。让 AI 助手能够直接搜索项目代码、读取或创建 Merge Request 评审意见、管理 Issue 并排查 CI/CD 构建失败原因。
   en: Connects AI assistants to both GitLab.com and self-hosted GitLab servers to search repositories, review Merge Requests, file issues and inspect pipeline statuses.
+  ar: "يربط مساعدي الذكاء الاصطناعي بكلٍ من GitLab.com وخوادم GitLab ذاتية الاستضافة للبحث في المستودعات، ومراجعة طلبات الدمج (Merge Requests)، وفتح المشكلات، وفحص حالات خطوط الأنابيب."
 review:
   zh: |
     GitLab MCP Server 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。支持连接 GitLab.com 及企业自建 GitLab 私有实例的标准 MCP 服务器。让 AI 助手能够直接搜索项目代码、读取或创建 Merge Request 评审意见、管理 Issue 并排查 CI/CD 构建失败原因。

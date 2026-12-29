@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 打开 SQLite 文件，像用表格一样改数据
   en: Open a SQLite file and edit it like a spreadsheet
+  ar: "افتح أي ملف SQLite وحرره كما لو كان جدول بيانات"
 description:
   zh: 专门用于 SQLite 数据库的图形工具。像表格一样浏览和编辑数据、可视化建表改字段、执行 SQL、导入导出 CSV，还能查看和编辑数据库结构。不需要服务器、不需要配置连接，双击打开 .db 文件即可。Windows 安装包约 17 MB。
   en: A graphical tool dedicated to SQLite databases. Browse and edit rows like a spreadsheet, create and alter tables visually, run SQL, import and export CSV, and inspect or edit the schema. No server, no connection setup — just open the .db file. The Windows installer is about 17 MB.
+  ar: "أداة رسومية مخصصة لقواعد بيانات SQLite. تصفّح الصفوف وحررها كجدول بيانات، وأنشئ الجداول وعدّلها بصرياً، ونفّذ استعلامات SQL، واستورد ملفات CSV وصدّرها، وافحص البنية أو عدّلها. لا حاجة إلى خادم أو إعداد اتصال — افتح ملف .db مباشرة. يبلغ حجم مثبّت Windows نحو 17 MB."
 review:
   zh: |
     SQLite 无处不在：手机 App 的本地数据、浏览器的历史记录和 Cookie、

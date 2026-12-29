@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: GitHub 上最受欢迎的现代化开源 CRM 系统，界面媲美 Notion / Linear 的 Salesforce 自建平替
   en: "The #1 modern open-source CRM on GitHub — a fast, self-hostable alternative to Salesforce and HubSpot"
+  ar: "نظام CRM الحديث المفتوح المصدر رقم 1 على GitHub — بديل سريع وقابل للاستضافة الذاتية لـ Salesforce وHubSpot"
 description:
   zh: 彻底告别老旧难用的传统企业软件。支持自定义业务对象与字段、看板与表格视图、邮箱与日历自动同步、工作流自动化以及完整的 GraphQL / REST API，支持 Docker 私有化部署。
   en: Features a keyboard-first UI inspired by Notion and Linear, custom objects and fields, pipeline kanban boards, email/calendar sync, workflow automation, and easy Docker Compose self-hosting.
+  ar: "يتميز بواجهة تركز على لوحة المفاتيح مستوحاة من Notion وLinear، وكائنات وحقول مخصصة، ولوحات kanban لمسار المبيعات، ومزامنة البريد والتقويم، وأتمتة سير العمل، واستضافة ذاتية سهلة عبر Docker Compose."
 review:
   zh: |
     传统 CRM 软件要么界面停留在十年前，要么像 HubSpot / Salesforce 一样按席位收取高昂年费。Twenty 用类似 Linear 和 Notion 的极简现代交互彻底重做了客户关系管理。

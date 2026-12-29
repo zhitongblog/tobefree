@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 默认端到端加密、无限设备免费同步的笔记应用
   en: End-to-end encrypted notes with free unlimited-device sync
+  ar: "ملاحظات مشفّرة من طرف إلى طرف مع مزامنة مجانية لعدد غير محدود من الأجهزة"
 description:
   zh: 一款以隐私和长期可用为设计理念的开源加密笔记工具，免费版即可无限笔记、无限设备加密同步，也可自建服务器；付费仅解锁编辑器、主题等增强功能。
   en: An open-source encrypted notes app built around privacy and longevity. The free tier gives unlimited notes and encrypted sync across unlimited devices, and you can self-host the server; paid tiers only add editors, themes and extras.
+  ar: "تطبيق ملاحظات مشفّر ومفتوح المصدر مبني حول الخصوصية والاستدامة. تمنحك الخطة المجانية ملاحظات غير محدودة ومزامنة مشفّرة عبر عدد غير محدود من الأجهزة، مع إمكانية استضافة الخادم ذاتيًا؛ ولا تضيف الخطط المدفوعة سوى محررات وسمات ومزايا إضافية."
 review:
   zh: |
     Standard Notes 是 效率与知识管理 领域中一款值得长期留存的代表作。一款以隐私和长期可用为设计理念的开源加密笔记工具，免费版即可无限笔记、无限设备加密同步，也可自建服务器；付费仅解锁编辑器、主题等增强功能。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 网页里压图片，但图片一个字节都没上传
   en: Compress images in a web page — with nothing uploaded
+  ar: "اضغط الصور في صفحة ويب — دون رفع أي شيء"
 description:
   zh: 图片压缩与格式转换的网页工具，由 Google Chrome Labs 开发。左右分屏实时对比压缩前后的画质差异，可以调节质量、尺寸和编码参数，支持 WebP、AVIF、JPEG XL、MozJPEG 等现代格式。**全部计算在浏览器本地完成，图片不上传服务器。**
   en: A web-based image compression and format conversion tool from Google Chrome Labs. A split view compares original and compressed quality in real time while you adjust quality, dimensions and encoder settings, with support for WebP, AVIF, JPEG XL and MozJPEG. **All processing happens locally in the browser — images are never uploaded.**
+  ar: "أداة ويب لضغط الصور وتحويل صيغها من Google Chrome Labs. تعرض نافذة منقسمة مقارنة فورية بين الصورة الأصلية والمضغوطة أثناء تعديل الجودة والأبعاد وإعدادات الترميز، مع دعم WebP وAVIF وJPEG XL وMozJPEG. **تتم جميع عمليات المعالجة محليًا داخل المتصفح — ولا تُرفع الصور أبدًا.**"
 review:
   zh: |
     "在线压缩图片"的网站到处都是，但它们有一个共同问题：

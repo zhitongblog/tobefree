@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 轻量级剪贴板守护小工具，一键把复制的 Markdown 转为富文本粘贴进 Word / 邮件 / 企微
   en: Lightweight clipboard daemon that converts copied Markdown into rich HTML/RTF on the fly via hotkey
+  ar: "خدمة حافظة خفيفة تحوّل نص Markdown المنسوخ إلى HTML/RTF منسّق فورًا عبر اختصار لوحة مفاتيح"
 description:
   zh: "从大模型对话框或 Obsidian 复制出来的文本往往带着满屏的 **星号** 与 ### 井号。按下全局快捷键即可在剪贴板内原地将其转化为带格式的富文本，直接完美粘贴到 Word、Outlook、Teams 等办公软件。"
   en: "Eliminates raw **asterisks** and ### hashes when pasting LLM output or Obsidian notes into Microsoft Word, Outlook, Google Docs, or Slack by converting clipboard Markdown into rich HTML/RTF instantly."
+  ar: "يزيل رموز **النجوم** و### المربعات الخام عند لصق مخرجات نماذج اللغة أو ملاحظات Obsidian في Microsoft Word أو Outlook أو Google Docs أو Slack، عبر تحويل نص Markdown في الحافظة إلى HTML/RTF منسّق مباشرةً."
 review:
   zh: |
     经常从 AI 聊天框或 Markdown 编辑器里复制内容粘贴到 Word、邮件或工作群的人一定懂这种痛：满篇都是未解析的 `**加粗星号**` 和表格竖线。PasteRich 常驻后台，按一下快捷键就能把剪贴板里的 Markdown 变成排版整齐的富文本，小巧纯粹。

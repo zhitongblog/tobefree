@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 电脑上的天文馆，看到的和肉眼一样
   en: A planetarium on your desktop, showing exactly what your eyes would see
+  ar: "قبة فلكية على سطح مكتبك تعرض السماء تمامًا كما تراها عيناك"
 description:
   zh: 开源桌面天文馆软件。输入位置和时间，它渲染出那一刻真实的星空，可以看到六十万颗恒星、行星轨迹、星座连线、日月食和流星雨。支持控制望远镜，也能倒推几千年前或几千年后的天象。Windows 安装包约 456 MB。
   en: An open-source desktop planetarium. Give it a location and a time and it renders the sky exactly as it would appear, with hundreds of thousands of stars, planetary motion, constellation lines, eclipses and meteor showers. It can drive a telescope and can wind the sky thousands of years forwards or backwards. The Windows installer is about 456 MB.
+  ar: "قبة فلكية مفتوحة المصدر لسطح المكتب. أدخل الموقع والوقت وستعرض السماء بدقة تامة بمئات الآلاف من النجوم، وحركة الكواكب، وخطوط الأبراج، والكسوفات وزخات الشهب. يمكنها توجيه التلسكوب وتقديم السماء أو إرجاعها آلاف السنين. يبلغ حجم مثبّت Windows نحو 456 ميجابايت."
 review:
   zh: |
     Stellarium 是那种"第一次打开会安静看很久"的软件。它不是示意图，

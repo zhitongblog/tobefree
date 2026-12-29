@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 终端里的 Git 界面，暂存和变基不用再背命令
   en: A Git interface in your terminal — no more memorizing rebase flags
+  ar: "واجهة Git في طرفيتك — لا مزيد من حفظ رايات rebase"
 description:
   zh: 终端里的 Git 图形界面。在一个窗口里看到分支、提交、暂存区和文件改动，用单键完成暂存、提交、切分支、合并、变基、拣选和撤销。支持逐行暂存和交互式变基，操作可撤销。Windows 版压缩包约 7 MB。
   en: A terminal user interface for Git. See branches, commits, the staging area and file changes in one window, and stage, commit, switch branches, merge, rebase, cherry-pick and undo with single keystrokes. It supports line-by-line staging and interactive rebase, and actions can be undone. The Windows archive is about 7 MB.
+  ar: "واجهة مستخدم طرفية لـ Git. شاهد الفروع والالتزامات ومنطقة التجهيز وتغييرات الملفات في نافذة واحدة، وجهّز والتزم وبدّل الفروع وادمج ونفّذ rebase وcherry-pick وتراجع بضغطات مفاتيح مفردة. يدعم التجهيز سطرًا بسطر وinteractive rebase، ويمكن التراجع عن الإجراءات. يبلغ حجم أرشيف Windows نحو 7 MB."
 review:
   zh: |
     Git 的命令行很强，但有些操作的心智负担确实高：交互式变基要记参数、

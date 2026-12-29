@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: 曾烧掉百万美金风投后全部开源的超高颜值个人财务与全资产净值管理系统
   en: The open-source OS for your personal finances, net worth tracking and investment portfolios
+  ar: "نظام تشغيل مفتوح المصدر لشؤونك المالية الشخصية وتتبّع صافي الثروة والمحافظ الاستثمارية"
 description:
   zh: 原本是硅谷明星创业项目，后团队决定将价值百万美金的代码库以 AGPL-3.0 完全开源。界面设计堪称记账软件天花板，统一追踪日常流水、多币种账户、房产车辆、股票基金持仓与净值曲线，支持用 Docker Compose 在自己电脑或 NAS 上免费部署。
   en: Originally a VC-backed fintech startup that open-sourced its entire codebase under AGPL-3.0. Tracks cash flow, multi-currency accounts, debts, real estate and investment portfolios in a stunning self-hostable dashboard.
+  ar: "بدأت كشركة تقنية مالية مدعومة برأس مال مخاطر ثم فتحت مصدر شيفرتها بالكامل تحت رخصة AGPL-3.0. تتتبّع التدفق النقدي والحسابات متعددة العملات والديون والعقارات والمحافظ الاستثمارية عبر لوحة تحكم أنيقة قابلة للاستضافة الذاتية."
 review:
   zh: |
     Maybe 是 开源工具 领域中一款值得长期留存的代表作。原本是硅谷明星创业项目，后团队决定将价值百万美金的代码库以 AGPL-3.0 完全开源。界面设计堪称记账软件天花板，统一追踪日常流水、多币种账户、房产车辆、股票基金持仓与净值曲线，支持用 Docker Compose 在自己电脑或 NAS 上免费部署。

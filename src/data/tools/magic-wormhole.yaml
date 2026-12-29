@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 开创「一次性人类可读口令」安全传文件范式的 MIT 开源鼻祖
   en: Get things from one computer to another safely using short, human-pronounceable one-time codes
+  ar: "انقل الملفات بأمان بين حاسوبين باستخدام رموز قصيرة لمرة واحدة يسهل نطقها"
 description:
   zh: 开创了口令直传文件先河的 MIT 开源工具（Python 生态及多语言客户端如 Warp / Wormhole William 通用协议）。只需在电话里或聊天窗把类似 `7-crossover-clockwork` 的一次性短语报给对方，两台处于不同内网的电脑就能完成 SPAKE2 密钥协商并高速直传文件。
   en: The original MIT-licensed tool and protocol for moving files safely between computers using short, human-pronounceable one-time SPAKE2 codes like `7-crossover-clockwork` with no accounts or SSH keys.
+  ar: "الأداة والبروتوكول الأصليان برخصة MIT لنقل الملفات بأمان بين الحواسيب عبر رموز SPAKE2 قصيرة وسهلة النطق لمرة واحدة مثل `7-crossover-clockwork` دون حسابات أو مفاتيح SSH."
 review:
   zh: |
     Magic Wormhole 是 开源工具 领域中一款值得长期留存的代表作。开创了口令直传文件先河的 MIT 开源工具（Python 生态及多语言客户端如 Warp / Wormhole William 通用协议）。只需在电话里或聊天窗把类似 `7-crossover-clockwork` 的一次性短语报给对方，两台处于不同内网的电脑就能完成 SPAKE2 密钥协商并高速直传文件。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 复式记账的底子，个人理财软件的用法
   en: Double-entry underneath, personal-finance software on the surface
+  ar: "قيد مزدوج في العمق، وبرنامج مالية شخصية في الظاهر"
 description:
   zh: KDE 出品的个人财务软件，底层按复式记账原则记录，操作上接近 Quicken 这类家用理财软件。支持银行和信用卡账户、股票基金持仓、预算、定期交易和图表报表，能导入 QIF、OFX、CSV 和 GnuCash 文件。数据存在本地，可以用 GPG 加密。
   en: Personal finance software from KDE that records everything on double-entry principles while working much like home finance tools such as Quicken. It covers bank and card accounts, stock and fund holdings, budgets, scheduled transactions and charted reports, and imports QIF, OFX, CSV and GnuCash files. Data stays local and can be GPG-encrypted.
+  ar: "برنامج مالية شخصية من KDE يسجّل كل شيء وفق مبادئ القيد المزدوج بينما يعمل بأسلوب أدوات المالية المنزلية مثل Quicken. يغطي حسابات البنوك والبطاقات، والأسهم والصناديق، والميزانيات، والمعاملات المجدولة والتقارير البيانية، ويستورد QIF وOFX وCSV وملفات GnuCash. تبقى البيانات محلية ويمكن تشفيرها بـ GPG."
 review:
   zh: |
     GPL-2.0-or-later 协议，KDE 项目，代码在 KDE 自己的 GitLab（invent.kde.org）上，

@@ -10,18 +10,29 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [写作, 文档, 协作, prd, 官方]
-clients: [Claude, Claude Code, Claude Desktop]
-badges: [open-source, no-ads, no-tracking, no-signup]
+tags:
+  - 写作
+  - 文档
+  - 协作
+  - prd
+  - 官方
+clients:
+  - Claude
+  - Claude Code
+  - Claude Desktop
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
 tagline:
   zh: 和 Claude 一起写方案、PRD、技术文档的结构化流程
   en: A structured workflow for co-writing specs and docs with Claude
+  ar: سير عمل منظم للتأليف المشترك للمواصفات والمستندات مع Claude
 description:
   zh: Anthropic 官方开源（Apache-2.0）技能，把写文档拆成收集背景、逐节打磨、读者视角检验三个阶段，适合写技术方案、PRD、决策文档，避免 AI 一口气吐出一篇空洞长文。
-  en: >-
-    An official open-source (Apache-2.0) skill that splits writing into context gathering,
-    section-by-section refinement and a reader-perspective check — good for tech specs, PRDs and
-    decision docs instead of one hollow wall of text.
+  en: An official open-source (Apache-2.0) skill that splits writing into context gathering, section-by-section refinement and a reader-perspective check — good for tech specs, PRDs and decision docs instead of one hollow wall of text.
+  ar: مهارة رسمية مفتوحة المصدر (Apache-2.0) تقسّم الكتابة إلى جمع السياق، ثم التنقيح قسمًا تلو الآخر، ثم مراجعة بمنظور القارئ — ملائمة للمواصفات التقنية ومستندات PRD ووثائق القرارات بدلًا من نص واحد مطوّل وخالٍ من العمق.
 review:
   zh: |
     Doc Co-authoring 是面向现代 AI 辅助编程与工作流的开源 AI Agent 技能包（Agent Skill）。Anthropic 官方开源（Apache-2.0）技能，把写文档拆成收集背景、逐节打磨、读者视角检验三个阶段，适合写技术方案、PRD、决策文档，避免 AI 一口气吐出一篇空洞长文。

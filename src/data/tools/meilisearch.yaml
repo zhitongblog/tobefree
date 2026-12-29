@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: Rust 编写的毫秒级开源全文与混合向量搜索引擎，开箱即用的 Algolia 免费自建平替
   en: Lightning-fast Rust full-text and hybrid vector search engine — a turnkey open-source Algolia alternative
+  ar: "محرك بحث فائق السرعة بلغة Rust للنص الكامل والبحث الهجين بالمتجهات — بديل جاهز ومفتوح المصدر لـ Algolia"
 description:
   zh: 无需像 Elasticsearch 那样调整几百行配置。单文件启动即可在 50 毫秒内返回支持拼写容错（Typo-tolerant）、同义词、中文分词、分面过滤（Facets）及语义向量混合检索的结果。
   en: Delivers sub-50ms typo-tolerant search, faceted filtering, CJK tokenization, and hybrid keyword + semantic vector search from a single zero-config Rust binary under the MIT license.
+  ar: "يوفر بحثًا متسامحًا مع الأخطاء الإملائية بزمن استجابة أقل من 50 مللي ثانية، وتصفية متعددة الأوجه، وتقطيعًا للنصوص CJK، وبحثًا هجينًا يجمع بين الكلمات المفتاحية والمتجهات الدلالية من ملف Rust تنفيذي واحد دون إعداد مسبق تحت رخصة MIT."
 review:
   zh: |
     给自己的网站、博客或内部知识库加搜索功能，Elasticsearch 太重太吃内存，Algolia 按搜索次数收费又太贵。Meilisearch 用 Rust 打造了一个单二进制文件就能跑起来的极速搜索引擎。

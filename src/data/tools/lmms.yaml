@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费的编曲软件，做电子音乐的入门选择
   en: Free music production software, the entry point for electronic music
+  ar: "برنامج مجاني لإنتاج الموسيقى، وبوابة الدخول المثالية للموسيقى الإلكترونية"
 description:
   zh: 开源的数字音频工作站（DAW），面向电子音乐制作。内置多个合成器和采样器、钢琴卷帘编辑器、节拍编排器、混音台和效果器，支持 VST 插件和 MIDI 键盘输入，可导出 WAV、OGG、MP3 和 MIDI。
   en: An open-source digital audio workstation aimed at electronic music production. It includes several synthesizers and samplers, a piano roll editor, a beat sequencer, a mixer and effects, with VST plugin and MIDI keyboard support, exporting WAV, OGG, MP3 and MIDI.
+  ar: "محطة عمل صوتية رقمية (DAW) مفتوحة المصدر موجّهة لإنتاج الموسيقى الإلكترونية. تتضمن عدة مُركّبات صوت ومُعينات (Samplers)، ومحرر Piano Roll، ومُتسلسِل إيقاعات، ومازج صوت ومؤثرات، مع دعم إضافات VST ولوحات مفاتيح MIDI، والتصدير بصيغ WAV وOGG وMP3 وMIDI."
 review:
   zh: |
     做音乐的软件（DAW）是个昂贵的品类：FL Studio、Ableton Live、

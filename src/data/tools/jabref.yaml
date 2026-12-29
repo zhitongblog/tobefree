@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 直接管 BibTeX 文件的文献库，LaTeX 用户的原生选择
   en: A reference manager that edits BibTeX directly — native ground for LaTeX
+  ar: "مدير مراجع يحرّر BibTeX مباشرة — بيئة أصلية لـ LaTeX"
 description:
   zh: 文献管理软件，数据格式就是纯文本的 BibTeX 文件，不用导入导出中转。支持按 DOI、ISBN、arXiv ID 自动抓取元数据，管理 PDF 全文，自定义引用键规则，与 LaTeX 编辑器和 Word 配合使用。
   en: A reference manager whose native format is the plain-text BibTeX file, with no import or export step in between. It fetches metadata by DOI, ISBN or arXiv ID, manages full-text PDFs, supports custom citation key rules, and works alongside LaTeX editors and Word.
+  ar: "مدير مراجع يتخذ ملف BibTeX النصي البسيط صيغة أصلية له دون خطوة استيراد أو تصدير وسيطة. يجلب البيانات الوصفية عبر DOI أو ISBN أو معرف arXiv، ويدير ملفات PDF الكاملة، ويدعم قواعد مخصصة لمفاتيح الاستشهاد، ويعمل جنبًا إلى جنب مع محررات LaTeX وWord."
 review:
   zh: |
     MIT 协议。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 专业级录屏与直播，完全开源、完全免费
   en: Pro-grade screen recording and live streaming — fully open, fully free
+  ar: "تسجيل شاشة وبث مباشر بمستوى احترافي — مفتوح بالكامل ومجاني بالكامل"
 description:
   zh: 行业标准的录制与直播软件，多场景、多来源、实时混流。没有水印、没有时长限制、没有付费墙。
   en: The industry-standard recording and streaming tool with scenes, sources, and live mixing. No watermark, no time limit, no paywall.
+  ar: "الأداة القياسية في القطاع لتسجيل الشاشة والبث المباشر مع المشاهد والمصادر والمزج الحي. دون علامة مائية أو حد زمني أو جدار دفع."
 review:
   zh: |
     几乎所有付费录屏软件能做的，OBS 都能做，而且做得更好 —— 多路画面、绿幕抠像、实时切换、推流到任意平台。

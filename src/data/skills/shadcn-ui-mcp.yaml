@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 让 AI 编程助手实时读取最新 shadcn/ui 组件源码、Blocks 模板与使用规范的开源 MCP 服务
   en: MCP server providing coding agents with live access to shadcn/ui component source code, demos, and blocks
+  ar: "خادم MCP رسمي ومجتمعي يزوّد وكلاء البرمجة بوصول حي لشيفرة مكونات shadcn/ui والعروض التوضيحية والكتل"
 description:
   zh: 解决大模型使用旧版 shadcn/ui 命令（如已废弃的 shadcn-ui CLI）或乱编组件 Props 的痛点，支持直接拉取 React、Svelte、Vue 版本的最新组件源码与页面级 Blocks。
   en: Eliminates hallucinated props and deprecated CLI commands by giving your coding agent direct access to the latest shadcn/ui component implementations, installation instructions, and dashboard blocks.
+  ar: "يقضي على اختلاق الخصائص (props) وأوامر CLI المهجورة عبر منح وكيل البرمجة وصولاً مباشراً لأحدث تطبيقات مكونات shadcn/ui وتعليمات التثبيت وكتل لوحات المعلومات."
 review:
   zh: |
     大模型写 shadcn/ui 最常犯的错就是还在敲早已废弃的 `npx shadcn-ui@latest`，或者自己瞎编不存在的组件属性。挂载这款 MCP 后，Agent 每次写前端前都能直接查到最新的组件源码与官方示例，一次跑通。

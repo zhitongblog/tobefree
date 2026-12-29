@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 打卡养习惯，不推送、不收费、不联网
   en: Habit tracking with no notifications spam, no fees, no network
+  ar: "تتبّع العادات دون إشعارات مزعجة أو رسوم أو اتصال بالإنترنت"
 description:
   zh: 安卓上的习惯追踪应用。记录每天是否完成某个习惯，用曲线展示长期趋势，并按连续性给出一个随时间变化的"强度"评分。完全离线运行，没有广告、没有内购、没有账号。
   en: A habit tracker for Android. Log whether you completed a habit each day, see long-term trends as a curve, and get a strength score that responds to consistency over time. It runs entirely offline with no ads, no in-app purchases and no account.
+  ar: "تطبيق لتتبّع العادات على Android. سجّل إنجازك اليومي لكل عادة، وشاهد الاتجاهات طويلة الأمد على شكل منحنى، واحصل على مؤشر قوة يتفاعل مع الاستمرارية بمرور الوقت. يعمل بالكامل دون إنترنت ودون إعلانات أو مشتريات داخل التطبيق أو حساب."
 review:
   zh: |
     习惯类 App 是内购和订阅最密集的品类之一：免费版限三个习惯、

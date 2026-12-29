@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 干净纯粹的 Windows 任务栏网速、CPU、内存与硬件温度监控悬浮窗
   en: Clean, open-source Windows taskbar monitor for network speeds, CPU, RAM and temperatures
+  ar: "مراقب أنيق ومفتوح المصدر لشريط مهام Windows يعرض سرعة الشبكة والمعالج والذاكرة والحرارة"
 description:
   zh: 国内开发者开源的轻量级 Windows 状态监控小工具。曾经只有安全卫士全家桶才带的「桌面网速悬浮球」和「任务栏嵌入式监控」，用它只需几兆内存就能实现，完全开源、无弹窗、无后台驻留服务，支持自定义皮肤与硬件温度读取。
   en: A lightweight GPL-3.0 Windows utility that embeds real-time upload/download speeds, CPU/RAM load and hardware temperatures right into your taskbar or a tiny floating widget — with zero bloatware or pop-up ads.
+  ar: "أداة خفيفة لنظام Windows بترخيص GPL-3.0 تدمج سرعات الرفع والتنزيل الحية وحمل المعالج والذاكرة وحرارة العتاد مباشرةً في شريط المهام أو في نافذة عائمة صغيرة — بلا برامج زائدة أو إعلانات منبثقة."
 review:
   zh: |
     TrafficMonitor 是 开源工具 领域中一款值得长期留存的代表作。国内开发者开源的轻量级 Windows 状态监控小工具。曾经只有安全卫士全家桶才带的「桌面网速悬浮球」和「任务栏嵌入式监控」，用它只需几兆内存就能实现，完全开源、无弹窗、无后台驻留服务，支持自定义皮肤与硬件温度读取。

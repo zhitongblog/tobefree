@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 两步验证码多设备同步，服务器也看不见
   en: Two-factor codes synced across devices, invisible to the server
+  ar: "رموز المصادقة الثنائية متزامنة عبر أجهزتك وغير مرئية للخادم"
 description:
   zh: 开源的跨平台两步验证器，覆盖安卓、iOS、Windows、macOS、Linux 和网页端。验证码密钥在本机加密后再上传，服务器只存密文，换设备登录即可恢复。服务端代码同样开源，可以自建。
   en: An open-source cross-platform two-factor authenticator covering Android, iOS, Windows, macOS, Linux and the web. Secrets are encrypted on your device before upload, so the server only ever holds ciphertext, and a new device restores by signing in. The server is open source too, and self-hostable.
+  ar: "تطبيق مصادقة ثنائية مفتوح المصدر ومتعدد المنصات يعمل على Android وiOS وWindows وmacOS وLinux والويب. تُشفَّر المفاتيح على جهازك قبل الرفع، فلا يحتفظ الخادم إلا بنص مشفر، ويستعيد أي جهاز جديد بياناتك بمجرد تسجيل الدخول. الخادم مفتوح المصدر أيضاً وقابل للاستضافة الذاتية."
 review:
   zh: |
     Aegis 把密钥锁死在一台安卓手机上，安全但不方便——你在电脑上登录某个网站时，

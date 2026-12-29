@@ -15,9 +15,11 @@ badges: [offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: 图形界面跑本地大模型，个人和商用都免费
   en: Run local LLMs in a desktop GUI — free for personal and commercial use
+  ar: "تشغيل نماذج LLM المحلية عبر واجهة رسومية مكتبية — مجاني للاستخدام الشخصي والتجاري"
 description:
   zh: 桌面端本地大模型客户端：模型搜索、量化版本选择、显存占用预估、参数调节全在图形界面里，不用碰命令行。闭源，但 2025 年 7 月起个人与商用均免费，不需要申请授权，也不需要注册账号即可下载模型。另有面向组织的 Enterprise 付费版。
   en: "A desktop client for local LLMs: model search, quantization picker, VRAM estimates and parameter tuning all in a GUI, no command line needed. Closed source, but free for both personal and commercial use since July 2025 — no licence request, no account required to download models. A paid Enterprise tier exists for organizations."
+  ar: "عميل مكتبي لنماذج LLM المحلية يوفر البحث عن النماذج، واختيار التكميم (Quantization)، وتقديرات ذاكرة VRAM، وضبط المعلمات كلها داخل واجهة رسومية دون الحاجة إلى سطر الأوامر. وهو مغلق المصدر، لكنه مجاني للاستخدام الشخصي والتجاري منذ يوليو 2025 دون طلب ترخيص أو إنشاء حساب لتنزيل النماذج، مع توفر خطة Enterprise مدفوعة للمؤسسات."
 review:
   zh: |
     四个常见选择里唯一闭源的一个，但授权比不少开源项目还宽松：2025 年 7 月起个人和商用都免费，

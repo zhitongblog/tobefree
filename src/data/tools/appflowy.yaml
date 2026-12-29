@@ -17,9 +17,11 @@ badges: [open-source, no-ads, offline, no-signup, cross-platform, self-hostable]
 tagline:
   zh: 数据握在自己手里的开源 Notion 替代品
   en: The open-source Notion alternative that keeps your data in your hands
+  ar: "البديل مفتوح المصدر لـ Notion الذي يُبقي بياناتك بين يديك"
 description:
   zh: 把文档、维基、看板和项目管理集成到一个工作区的开源协作工具，可完全离线本地使用，也能用 Docker 自托管，不必把数据交给第三方云。
   en: An open-source workspace that brings docs, wikis, kanban and project tracking together. It runs fully offline and locally, and can be self-hosted with Docker so your data never leaves your hands.
+  ar: "مساحة عمل مفتوحة المصدر تجمع المستندات ومواقع الويكي ولوحات Kanban وتتبّع المشاريع معًا. تعمل بالكامل محليًا ودون اتصال، ويمكن استضافتها ذاتيًا باستخدام Docker حتى لا تغادر بياناتك أجهزتك أبدًا."
 review:
   zh: |
     AppFlowy 想解决的正是 Notion 让人不安的地方：数据到底在谁手上。它把文档、表格、看板、日历都做进一个本地优先的工作区，

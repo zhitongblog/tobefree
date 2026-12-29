@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自建的投资看板，手机电脑都能看
   en: A self-hosted investment dashboard, readable from anywhere
+  ar: "لوحة استثمارات مستضافة ذاتياً يمكنك قراءتها من أي مكان"
 description:
   zh: 自建的投资组合管理服务，网页界面。汇总分散在多个券商、多个账户、多个国家的持仓，统一显示总资产、收益率、配置比例和历史走势。支持股票、ETF、加密货币和现金，数据在你自己的服务器上。
   en: A self-hosted portfolio management service with a web interface. It consolidates holdings spread across several brokers, accounts and countries into one view of total assets, returns, allocation and historical performance. Stocks, ETFs, cryptocurrencies and cash are supported, with the data on your own server.
+  ar: "خدمة مستضافة ذاتياً لإدارة المحافظ الاستثمارية بواجهة ويب. تجمّع استثماراتك الموزعة على عدة وسطاء وحسابات ودول في عرض واحد يوضح إجمالي الأصول والعوائد والتوزيع والأداء التاريخي. تدعم الأسهم وصناديق ETF والعملات الرقمية والنقد، مع بقاء البيانات على خادمك الخاص."
 review:
   zh: |
     持仓分散是很常见的状态：券商 A 有股票、券商 B 有基金、

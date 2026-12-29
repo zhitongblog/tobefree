@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: "56 个全本地 PDF 工具：离线 BM25 检索、公式/表格提取、闪烁对比与真脱敏"
   en: "56 local-first PDF tools for AI agents — BM25 retrieval, math/table snip, visual diff & redaction"
+  ar: "56 أداة PDF محلية أولاً لوكلاء الذكاء الاصطناعي — استرجاع BM25 واقتصاص المعادلات والجداول والمقارنة البصرية والتنقيح"
 description:
   zh: "SoloPDF 内置的本地 MCP 服务器，默认提供 25 个只读工具（本地 BM25 段落检索带页码引用、表格与 LaTeX 公式提取、文字/像素对比、数字签名验签等），开启 --allow-write 后解锁 31 个 Copy-out 文档处理与伴生批注工具，合同与论文全程不出本机。"
   en: "Bundled local MCP server for SoloPDF exposing 25 read-only tools by default (offline BM25 chunk retrieval with page citations, math/table snip, text & visual diff, signature verification) plus 31 write-gated copy-out PDF & Markdown annotation tools — confidential docs never leave your machine."
+  ar: "خادم MCP محلي مدمج مع SoloPDF يعرض 25 أداة للقراءة فقط افتراضياً (استرجاع مقاطع BM25 دون اتصال مع إسناد الصفحات، واقتصاص المعادلات والجداول، والمقارنة النصية والبصرية، والتحقق من التوقيع) إضافةً إلى 31 أداة مقيدة للكتابة لتعليق نسخ من PDF وMarkdown — لتبقى مستنداتك السرية على جهازك."
 review:
   zh: |
     把几百页的技术规范、论文或机密合同直接丢给云端大模型，既消耗海量 Token 又存在隐私风险。SoloPDF MCP 在本机直接复用与桌面阅读器完全一致的 `pdf.js` + 纯 Rust 文档引擎，默认只读安全运行。

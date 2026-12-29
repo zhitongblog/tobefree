@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 支持多角色模式切换的开源 VS Code 自主编程 Agent
   en: Open-source autonomous coding agent for VS Code with customizable Architect/Code/Debug modes
+  ar: "وكيل برمجة ذاتي مفتوح المصدر لـ VS Code مع أوضاع قابلة للتخصيص مثل Architect وCode وDebug"
 description:
   zh: 源于 Cline 生态并高速演进的 Apache-2.0 开源编程智能体扩展。独创 Architect（架构设计）、Code（编码）、Ask（问答）、Debug（排错）及自定义角色模式，可按模式绑定不同成本的模型（含本地 Ollama 或自带 API Key），插件本身完全免费无抽成。
   en: An Apache-2.0 autonomous coding agent extension for VS Code featuring customizable modes (Architect, Code, Ask, Debug). Assign different local or BYOK models to each role with zero platform markup or mandatory account.
+  ar: "إضافة وكيل برمجة ذاتي بترخيص Apache-2.0 لـ VS Code توفّر أوضاعًا قابلة للتخصيص (Architect وCode وAsk وDebug). خصّص نموذجًا محليًا أو بمفتاحك الخاص (BYOK) لكل دور دون أي عمولة منصة أو حساب إلزامي."
 review:
   zh: |
     Roo Code 是 开源工具 领域中一款值得长期留存的代表作。源于 Cline 生态并高速演进的 Apache-2.0 开源编程智能体扩展。独创 Architect（架构设计）、Code（编码）、Ask（问答）、Debug（排错）及自定义角色模式，可按模式绑定不同成本的模型（含本地 Ollama 或自带 API Key），插件本身完全免费无抽成。

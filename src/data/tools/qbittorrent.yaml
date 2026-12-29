@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: BT 下载的默认答案，没有广告没有限速
   en: The default BitTorrent client — no ads, no speed tiers
+  ar: "عميل BitTorrent الافتراضي — بلا إعلانات، وبلا حدود سرعة مدفوعة"
 description:
   zh: 开源的 BitTorrent 客户端，界面接近当年的 µTorrent，但没有广告、没有捆绑、没有会员提速。支持磁力链接、顺序下载、RSS 订阅自动下载、内置搜索和远程 Web UI。Windows 安装包约 41 MB。
   en: An open-source BitTorrent client with the classic µTorrent-style interface minus the ads, bundles and paid speed tiers. Magnet links, sequential download, RSS auto-download, built-in search and a remote Web UI. The Windows installer is about 41 MB.
+  ar: "عميل BitTorrent مفتوح المصدر بواجهة كلاسيكية على طراز µTorrent لكن دون إعلانات أو برامج مرفقة أو حدود سرعة مدفوعة. يدعم روابط Magnet والتنزيل المتسلسل والتنزيل التلقائي عبر RSS والبحث المدمج وواجهة ويب للتحكم عن بُعد. يبلغ حجم مثبّت Windows نحو 41 MB."
 review:
   zh: |
     µTorrent 当年是所有人的默认选择，后来被广告、捆绑和「加速会员」毁掉了。qBittorrent 接过了那个位置：

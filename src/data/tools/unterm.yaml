@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: AI 智能体可以直接驱动的终端
   en: The terminal AI agents can drive
+  ar: "الطرفية التي يمكن لوكلاء الذكاء الاصطناعي قيادتها"
 description:
   zh: 把终端本身变成 AI 可安全操作的界面：创建窗格、执行命令、读取屏幕、录制会话。通过 MCP 暴露 67 个方法，Claude Code、Cursor、Codex 等都能直接接管。MIT 开源，跨平台。
   en: Turns the terminal into a surface AI can safely operate — spawn panes, run commands, read the screen, record sessions. Exposes 67 methods over MCP so Claude Code, Cursor, Codex and more can take the wheel. MIT-licensed, cross-platform.
+  ar: "تحوّل الطرفية إلى مساحة يستطيع الذكاء الاصطناعي العمل فيها بأمان — فتح النوافذ، وتنفيذ الأوامر، وقراءة الشاشة، وتسجيل الجلسات. توفّر 67 دالة عبر MCP ليتولى Claude Code وCursor وCodex وغيرها زمام القيادة. بترخيص MIT ومتعددة المنصات."
 review:
   zh: |
     大多数"AI 终端"是把 AI 塞进终端里；Unterm 反其道而行 —— 让终端本身成为一个可被任何外部智能体

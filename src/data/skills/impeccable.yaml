@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 消除「AI 塑料感界面」的前端设计词典与多 Agent 技能，内置版式底线与反模式审查
   en: Frontend design vocabulary and multi-agent skill that eliminates generic AI UI slop
+  ar: "مفردات تصميم واجهات أمامية ومهارة متعددة الوكلاء تقضي على التصاميم النمطية للذكاء الاصطناعي"
 description:
   zh: 由 Paul Bakaus 开源的 AI 界面设计技能包。为编码 Agent 注入专业的排版层级、留白节奏、色彩对比度底线与典型“AI 模板味”反模式检测，自动生成并维护项目专属 DESIGN.md 规范。
   en: Created by Paul Bakaus, Impeccable equips coding agents with professional typography scales, spatial rhythm, layout quality floors, and anti-pattern checks so generated UIs look human-crafted.
+  ar: "من ابتكار Paul Bakaus، تزوّد Impeccable وكلاء البرمجة بمقاييس طباعة احترافية وإيقاع مكاني وحدود دنيا لجودة التخطيط وفحوصات للأنماط السلبية لتبدو الواجهات المولّدة كأنها من صنع بشري."
 review:
   zh: |
     为什么大模型写出来的网页总是一眼就能看出「AI 味」（紫蓝渐变、千篇一律的圆角卡片、混乱的字号层级）？因为模型缺少明确的设计约束词典。Impeccable 正是近期 GitHub 上最火的「去 AI 塑料感」技能。

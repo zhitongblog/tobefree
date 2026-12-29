@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 填一个 IP 段点开始，局域网里有什么一张表列出来
   en: Enter an IP range, press Start, and get a table of everything on the network
+  ar: "أدخل نطاق IP واضغط بدء لتحصل على جدول بكل ما هو متصل بالشبكة"
 description:
   zh: 图形界面的 IP 和端口扫描器。给定一个网段，多线程并发 ping 每个地址，列出在线主机的主机名、MAC 地址、网卡厂商和开放端口，Windows 设备还能读到 NetBIOS 计算机名。结果可以导出成 CSV、TXT、XML。
   en: A graphical IP and port scanner. Give it a range and it pings every address concurrently, listing live hosts with hostname, MAC address, network card vendor and open ports, plus NetBIOS computer names for Windows machines. Results export to CSV, TXT or XML.
+  ar: "أداة رسومية لفحص عناوين IP والمنافذ. امنحها نطاقًا فترسل ping إلى كل عنوان بالتوازي، وتعرض الأجهزة النشطة مع اسم المضيف وعنوان MAC ومُصنِّع بطاقة الشبكة والمنافذ المفتوحة، إضافةً إلى أسماء أجهزة NetBIOS لنظام Windows. يمكن تصدير النتائج إلى CSV أو TXT أو XML."
 review:
   zh: |
     GPL-2.0 协议，5,100 颗星，Java 写的，界面用 SWT 调系统原生控件。

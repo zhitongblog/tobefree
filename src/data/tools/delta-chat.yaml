@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 用电子邮箱当聊天账号，对方没装也能收到
   en: Chat over email — the other person does not even need the app
+  ar: "راسل عبر البريد الإلكتروني — والطرف الآخر لا يحتاج حتى إلى التطبيق"
 description:
   zh: 界面是聊天软件，底层跑的是电子邮件。用你已有的邮箱登录，聊天记录通过邮件协议收发，双方都装了 Delta Chat 时自动端到端加密。因为基于邮件，不需要任何新账号，也没有中心化的服务商能封禁你。
   en: A messenger interface running on top of email. Sign in with an email account you already have, messages travel over standard mail protocols, and when both sides use Delta Chat the conversation is end-to-end encrypted automatically. Because it is email underneath, no new account is needed and no central provider can lock you out.
+  ar: "واجهة مراسلة تعمل فوق البريد الإلكتروني. سجّل الدخول بحساب بريد إلكتروني تملكه بالفعل، فتنتقل الرسائل عبر بروتوكولات البريد القياسية، وعندما يستخدم الطرفان Delta Chat تُشفَّر المحادثة من طرف إلى طرف تلقائياً. ولأنه يعتمد على البريد الإلكتروني، فلا حاجة إلى حساب جديد ولا يمكن لأي مزوّد مركزي إقصاؤك."
 review:
   zh: |
     每出现一个新的聊天软件，就多一套账号、多一份联系人列表，

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform, self-hosta
 tagline:
   zh: 管容器不用买授权，命令和 Docker 一样
   en: Container management with no licence to buy, and Docker's own commands
+  ar: "إدارة حاويات دون الحاجة لشراء ترخيص، وبنفس أوامر Docker"
 description:
   zh: 容器管理的图形界面，基于 Podman。可以构建、运行、查看容器和镜像，管理 Pod 和本地 Kubernetes 集群。命令行与 Docker 兼容（`podman` 可以直接替换 `docker`），支持 Docker Compose 文件，且没有商业授权限制。
   en: A graphical container management application built on Podman. Build and run containers, inspect images, manage pods and work with local Kubernetes clusters. Its CLI is Docker-compatible (`podman` substitutes for `docker`), it reads Docker Compose files, and it carries no commercial licensing restrictions.
+  ar: "تطبيق رسومي لإدارة الحاويات مبني على Podman. ابنِ الحاويات وشغّلها، وافحص الصور، وأدر الكبسولات (pods)، واعمل مع عناقيد Kubernetes المحلية. تتوافق واجهة أوامره مع Docker (يحلّ `podman` محل `docker`)، ويقرأ ملفات Docker Compose، ولا يفرض قيود ترخيص تجارية."
 review:
   zh: |
     Docker Desktop 从 2021 年起对规模较大的公司改成了付费订阅，

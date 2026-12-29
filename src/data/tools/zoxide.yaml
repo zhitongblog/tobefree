@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 用 Rust 编写的智能 cd 命令替代品，记住你常去的目录并一键瞬移
   en: A smarter cd command written in Rust that remembers your most-used directories
+  ar: "أمر cd أذكى مكتوب بلغة Rust يتذكر أكثر المجلدات التي تستخدمها"
 description:
   zh: 根据访问频率与最近使用时间（Frecency）对本地目录排序，只需输入目录名的几个字母（如 z proj）即可瞬间跳转到深层文件夹，兼容所有主流 Shell 与 fzf 交互预览。
   en: Ranks directories by frecency so you can jump to deep folders by typing just a few characters (e.g. z proj). Works across Bash, Zsh, Fish, PowerShell, and Nushell with fzf integration.
+  ar: "يرتب المجلدات بحسب تكرار وحداثة الاستخدام، مما يتيح لك القفز إلى المجلدات العميقة بكتابة بضعة أحرف فقط (مثل z proj). يعمل مع Bash وZsh وFish وPowerShell وNushell، ويتكامل مع fzf."
 review:
   zh: |
     在终端里反复敲 `cd ../../some/deep/folder` 是最浪费生命的操作之一。zoxide 用 Rust 重写了目录跳转体验：它会安静地记录你去过的路径，之后无论你在哪个位置，输入 `z tobefree` 就能一步直达。

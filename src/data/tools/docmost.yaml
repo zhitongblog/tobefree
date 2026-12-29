@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 开源可自建的团队协作 Wiki 与文档知识库，轻量清爽的 Notion / Confluence 平替
   en: Open-source collaborative wiki and documentation software — a clean, self-hosted Notion and Confluence alternative
+  ar: "برنامج ويكي وتوثيق تعاوني مفتوح المصدر — بديل نظيف وقابل للاستضافة الذاتية لـ Notion وConfluence"
 description:
   zh: 支持多人实时协同编辑、多级空间（Spaces）权限控制、内嵌 Draw.io / Excalidraw / Mermaid 流程图、数学公式与全文搜索，通过 Docker Compose 即可在自有服务器私有化部署。
   en: Features real-time multiplayer rich-text editing, hierarchical spaces, granular permissions, built-in Draw.io/Excalidraw/Mermaid diagrams, and easy Docker Compose self-hosting.
+  ar: "يضم تحريراً تشاركياً فورياً للنصوص المنسقة، ومساحات هرمية، وصلاحيات دقيقة، ومخططات Draw.io وExcalidraw وMermaid مدمجة، مع استضافة ذاتية سهلة عبر Docker Compose."
 review:
   zh: |
     很多团队只想要一个结构清晰、支持多人同时改文档的内部 Wiki，却被 Confluence 的臃肿和按人头收费劝退。Docmost 专注于把「团队文档与知识库」这件事做得极度干净流畅。

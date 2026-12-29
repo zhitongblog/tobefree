@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 给人类和 AI 的视频播放器
   en: A video player for humans and AI
+  ar: "مشغّل فيديو للبشر والذكاء الاصطناعي"
 description:
   zh: 基于 libmpv 的视频播放器，内置 SponsorBlock 自动跳过、本地 AI 字幕生成。同时提供 GUI、CLI 和 MCP（39 个工具），让 AI 也能控制播放、剪辑、转录和检索媒体库。MIT 开源，无广告无追踪。
   en: A libmpv-based video player with built-in SponsorBlock auto-skip and local AI subtitle generation. Ships as a GUI, a CLI and an MCP server (39 tools) so AI can control playback, editing, transcription and library search. MIT-licensed, no ads, no tracking.
+  ar: "مشغّل فيديو مبني على libmpv مع تخطٍ تلقائي مدمج عبر SponsorBlock وتوليد ترجمات محلي بالذكاء الاصطناعي. يأتي بواجهة رسومية GUI وCLI وخادم MCP (39 أداة) حتى يتمكن الذكاء الاصطناعي من التحكم في التشغيل والتحرير والتفريغ والبحث في المكتبة. بترخيص MIT وبلا إعلانات أو تتبع."
 review:
   zh: |
     视频播放器本该只是安静地放好一段视频，却常被广告、追踪和臃肿功能拖累。Unflick 用 libmpv 把"放得好"

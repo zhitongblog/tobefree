@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 打开就能连库写 SQL 的数据库客户端，不用配 JDBC
   en: A SQL client that connects and queries immediately — no JDBC setup
+  ar: "عميل SQL يتصل ويستعلم فورًا — دون أي إعداد JDBC"
 description:
   zh: 跨平台数据库客户端，社区版 GPL-3.0 开源。支持 PostgreSQL、MySQL、MariaDB、SQLite、SQL Server 等常见数据库，提供带自动补全的 SQL 编辑器、表格式数据浏览与编辑、查询保存和 SSH 隧道连接。
   en: A cross-platform database client whose community edition is GPL-3.0. It supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server and other common databases, with an autocompleting SQL editor, spreadsheet-style data browsing and editing, saved queries and SSH tunnel connections.
+  ar: "عميل قواعد بيانات متعدد المنصات نسخته المجتمعية بترخيص GPL-3.0. يدعم PostgreSQL وMySQL وMariaDB وSQLite وSQL Server وقواعد بيانات شائعة أخرى، مع محرر SQL بالإكمال التلقائي، وتصفح وتحرير البيانات بأسلوب الجداول، واستعلامات محفوظة، واتصالات عبر أنفاق SSH."
 review:
   zh: |
     社区版 GPL-3.0，2.36 万颗星。

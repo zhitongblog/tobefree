@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 安卓上内置去广告的 Chromium 分支
   en: A Chromium fork for Android with ad blocking built in
+  ar: "تفرّع من Chromium لنظام Android مع حجب إعلانات مدمج"
 description:
   zh: 从 Chromium 改出来的浏览器，内置广告与追踪拦截，去掉了 Google 服务连接和遥测，加了指纹混淆、按站点权限控制等隐私补丁。安卓是主战场，也提供 Windows 和 Linux 版本。
   en: A Chromium fork with ad and tracker blocking built in, Google service connections and telemetry stripped out, and privacy patches such as fingerprint randomisation and per-site permission controls. Android is the main target, with Windows and Linux builds also provided.
+  ar: "تفرّع من Chromium يضم حجب إعلانات ومتعقّبات مدمجًا، ومُجرَّدًا من اتصالات خدمات Google والقياس عن بُعد، مع إصلاحات خصوصية مثل عشوائية بصمة المتصفح والتحكم في الأذونات لكل موقع. يستهدف Android أساسًا، مع توفير نسخ لنظامي Windows وLinux أيضًا."
 review:
   zh: |
     GPL-3.0 协议，8238 颗星。

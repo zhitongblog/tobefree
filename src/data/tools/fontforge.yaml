@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 造一套自己的字体，或者修好别人那套
   en: Build your own typeface, or fix somebody else's
+  ar: "اصنع خطك الطباعي الخاص، أو أصلح خطاً موجوداً"
 description:
   zh: 开源字体编辑器。绘制和编辑字形轮廓、调整字间距与字偶距（kerning）、设置连字和 OpenType 特性、生成 TTF/OTF/WOFF 字体文件。也常用来修改现有字体：补字、改字重、合并字体、转换格式。
   en: An open-source font editor. Draw and edit glyph outlines, adjust spacing and kerning, define ligatures and OpenType features, and generate TTF, OTF and WOFF files. It is equally used to modify existing fonts — adding missing glyphs, altering weights, merging fonts and converting formats.
+  ar: "محرر خطوط مفتوح المصدر. ارسم حدود الحروف وعدّلها، واضبط المسافات وتقنين الأحرف (kerning)، وعرّف الوصلات ومزايا OpenType، وولّد ملفات TTF وOTF وWOFF. ويُستخدم بالدرجة نفسها لتعديل الخطوط الموجودة — إضافة الحروف الناقصة، وتغيير الأوزان، ودمج الخطوط، وتحويل الصيغ."
 review:
   zh: |
     字体是被忽视的一类"软件"。做设计、做网页、做游戏时，

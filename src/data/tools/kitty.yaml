@@ -16,9 +16,11 @@ badges: [open-source, offline, cross-platform, no-ads, no-signup]
 tagline:
   zh: "能在终端里直接显示图片的 GPU 终端"
   en: "A GPU terminal that can display images inline"
+  ar: "طرفية مسرّعة بـ GPU قادرة على عرض الصور مباشرة داخل السطر"
 description:
   zh: "GPL-3.0 开源终端，34,446 颗星，GPU 渲染。它的图形协议做得最早也最完整，可以在终端里直接显示图片和图表；另有丰富的 kitten 扩展。功能强，配置项也多，上手需要读文档。"
   en: "A GPL-3.0 terminal with 34,446 stars and GPU rendering. Its graphics protocol was the earliest and remains the most complete, letting you display images and charts inline, and its kitten extensions add plenty more. Powerful, with a correspondingly large configuration surface."
+  ar: "طرفية برخصة GPL-3.0 مع 34,446 نجمة وتصيير عبر GPU. كان بروتوكول الرسوميات فيها الأقدم وما زال الأكثر اكتمالًا، ما يتيح عرض الصور والرسوم مباشرة، وتضيف إضافات kitten الكثير. قوية للغاية، وبمقابل ذلك لها مساحة إعداد واسعة."
 review:
   zh: |
     kitty 的独门本事是图形协议：可以在终端里直接把图片、图表画出来，不用切到别的窗口。

@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: GitHub 官方维护的开源 Agent 技能、指令规范与工作流配置大全（4 万+ 星）
   en: GitHub’s official MIT-licensed library of community instructions, custom agents, skills, and prompt workflows
+  ar: "مكتبة GitHub الرسمية برخصة MIT لتعليمات المجتمع والوكلاء المخصصين والمهارات وسير عمل الأوامر"
 description:
   zh: GitHub 官方仓库托管的社区精选 AI 编程增强库，汇总数百份覆盖主流编程语言、测试框架、架构重构、安全审查和文档写作的指令文件、自定义 Agent 与可复用 Agent Skills，所有内容纯 Markdown、MIT 开源免费取用。
   en: Hosted directly by GitHub, this MIT-licensed catalog curates hundreds of battle-tested instruction files, custom agents, prompt templates, and reusable Agent Skills across languages, frameworks, testing, security reviews, and documentation.
+  ar: "يستضيفها GitHub مباشرةً، ويضم هذا الدليل المرخص بـ MIT مئات ملفات التعليمات المجربة عمليًا، والوكلاء المخصصين، وقوالب الأوامر، ومهارات Agent Skills القابلة لإعادة الاستخدام عبر اللغات وأطر العمل والاختبار ومراجعات الأمان والتوثيق."
 review:
   zh: |-
     MIT 协议开源，GitHub 4.1 万+ 星，是目前体量最大、分类最清晰、维护最规范的官方开源 Agent 技能与规则库之一。

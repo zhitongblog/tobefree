@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 终端里的文件管理器，翻大目录不卡，还能直接看图
   en: A terminal file manager that never stalls on huge directories — and previews images inline
+  ar: "مدير ملفات للطرفية لا يتوقف مع المجلدات الضخمة — ويعاين الصور مباشرة داخلها"
 description:
   zh: 用 Rust 写的终端文件管理器，基于非阻塞异步 I/O，翻几万个文件的目录、生成预览、算目录大小都不会卡住界面。支持在终端里直接预览图片、视频和 PDF，内置和 fzf、ripgrep、fd 的集成，有插件系统。
   en: A terminal file manager written in Rust on non-blocking async I/O, so browsing a directory of tens of thousands of files, generating previews or computing folder sizes never freezes the interface. It previews images, video and PDFs directly in the terminal, integrates with fzf, ripgrep and fd, and has a plugin system.
+  ar: "مدير ملفات للطرفية مكتوب بلغة Rust ومبني على إدخال/إخراج غير متزامن وغير حاجب، لذا فإن تصفح مجلد يضم عشرات الآلاف من الملفات أو توليد المعاينات أو حساب أحجام المجلدات لا يجمّد الواجهة أبدًا. يعاين الصور والفيديو وملفات PDF مباشرة داخل الطرفية، ويتكامل مع fzf وripgrep وfd، ويضم نظام إضافات."
 review:
   zh: |
     MIT 协议，4.2 万颗星。

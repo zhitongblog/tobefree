@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 把整个维基百科装进硬盘，断网也能查
   en: The whole of Wikipedia on your disk, readable with no network at all
+  ar: "موسوعة Wikipedia كاملة على قرصك، قابلة للقراءة دون أي شبكة على الإطلاق"
 description:
   zh: 开源的离线阅读器，读 ZIM 格式的压缩存档。下载一次，整个维基百科、Stack Exchange、古腾堡计划、可汗学院的内容就存在本地硬盘上，之后完全不需要网络。有桌面版、手机版，也能用 kiwix-serve 在局域网里开一个站点给别人访问。
   en: An open-source offline reader for ZIM archives. Download once and the whole of Wikipedia, Stack Exchange, Project Gutenberg or Khan Academy sits on your local disk, needing no network afterwards. Desktop and mobile apps exist, and kiwix-serve can publish an archive to your local network for others to read.
+  ar: "قارئ مفتوح المصدر دون اتصال لأرشيفات ZIM. نزّل مرة واحدة وستستقر موسوعة Wikipedia كاملة أو Stack Exchange أو Project Gutenberg أو Khan Academy على قرصك المحلي دون حاجة للشبكة بعدها. تتوفر تطبيقات لسطح المكتب والجوال، ويمكن لـ kiwix-serve نشر الأرشيف على شبكتك المحلية."
 review:
   zh: |
     GPL-3.0，非营利项目，联合国教科文组织和无国界维基人是它的长期合作方。

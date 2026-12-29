@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 真正的复式记账，账目对不上它会告诉你
   en: Real double-entry accounting — it tells you when the books do not balance
+  ar: "محاسبة مزدوجة القيد حقيقية — تخبرك عندما لا تتوازن الدفاتر"
 description:
   zh: 面向个人和小企业的开源财务软件，采用标准复式记账法。支持多账户、多币种、投资持仓、发票和应收应付，能生成资产负债表、损益表和现金流量表。数据存在本地文件里，不联网、不要账号。
   en: Open-source finance software for individuals and small businesses, built on standard double-entry bookkeeping. It handles multiple accounts and currencies, investment holdings, invoices and receivables, and produces balance sheets, income statements and cash flow reports. Data lives in a local file — no network, no account.
+  ar: "برنامج مالي مفتوح المصدر للأفراد والشركات الصغيرة، مبني على نظام المحاسبة مزدوجة القيد القياسي. يدعم الحسابات والعملات المتعددة والمحافظ الاستثمارية والفواتير والمستحقات، ويصدر الميزانيات العمومية وقوائم الدخل وتقارير التدفق النقدي. تُخزَّن البيانات في ملف محلي — دون إنترنت ودون حساب."
 review:
   zh: |
     大多数记账 App 做的是"流水账"：记一笔支出，分个类，月底看饼图。

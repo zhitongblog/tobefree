@@ -17,9 +17,11 @@ badges: [open-source, no-ads, offline, no-signup, cross-platform]
 tagline:
   zh: 离开地面，飞到任意一颗行星、恒星或星系旁边去看
   en: Leave the ground and fly to any planet, star or galaxy
+  ar: "غادر الأرض وحلّق إلى أي كوكب أو نجم أو مجرّة"
 description:
   zh: 开源的实时三维太空模拟软件。点选一个天体按 G 就飞过去，可以绕着行星、卫星、航天器转圈看，也能一路飞出银河系。时间可以调快、调慢或倒回，天体按真实轨道数据运行，还能装社区制作的扩展包补充模型和纹理。
   en: Open-source real-time 3D space simulation. Select an object, press G and you fly there; orbit planets, moons and spacecraft, or keep going out of the Milky Way. Time can run faster, slower or backwards, bodies follow real orbital data, and community add-ons supply extra models and textures.
+  ar: "محاكاة فضائية ثلاثية الأبعاد في الوقت الفعلي ومفتوحة المصدر. اختر جرمًا واضغط G لتطير إليه؛ دُر حول الكواكب والأقمار والمركبات الفضائية، أو واصل الرحلة إلى خارج مجرة درب التبانة. يمكن تسريع الزمن أو إبطاؤه أو عكسه، وتتبع الأجرام بيانات مدارية حقيقية، وتوفّر إضافات المجتمع نماذج وخامات إضافية."
 review:
   zh: |
     GPL-2.0 协议，2,367 颗星。2001 年发布第一版，到现在还有人在提交代码。

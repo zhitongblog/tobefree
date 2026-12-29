@@ -10,20 +10,30 @@ featured: false
 popular: false
 selfMade: false
 added: '2026-09-24'
-tags: [neo4j, 图数据库, cypher, 知识图谱]
-clients: [Claude, Claude Code, Cursor, Any MCP client]
-badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
+tags:
+  - neo4j
+  - 图数据库
+  - cypher
+  - 知识图谱
+clients:
+  - Claude
+  - Claude Code
+  - Cursor
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - self-hostable
 tagline:
   zh: 用自然语言查 Neo4j 图数据库，或当知识图谱记忆
   en: Query Neo4j in plain language or use it as graph memory
+  ar: استعلم من Neo4j بلغة بسيطة أو استخدمه كذاكرة بيانية
 description:
-  zh: >-
-    Neo4j Labs 开源（MIT）的一组 MCP 服务器：mcp-neo4j-cypher 把自然语言转成 Cypher 查询，mcp-neo4j-memory
-    把对话知识存成图谱，另有数据建模工具。接本地 Neo4j 即可使用。
-  en: >-
-    A set of open-source (MIT) MCP servers from Neo4j Labs — mcp-neo4j-cypher turns natural language
-    into Cypher, mcp-neo4j-memory stores knowledge as a graph, plus a data-modeling tool. Works with
-    a local Neo4j.
+  zh: Neo4j Labs 开源（MIT）的一组 MCP 服务器：mcp-neo4j-cypher 把自然语言转成 Cypher 查询，mcp-neo4j-memory 把对话知识存成图谱，另有数据建模工具。接本地 Neo4j 即可使用。
+  en: A set of open-source (MIT) MCP servers from Neo4j Labs — mcp-neo4j-cypher turns natural language into Cypher, mcp-neo4j-memory stores knowledge as a graph, plus a data-modeling tool. Works with a local Neo4j.
+  ar: 'مجموعة خوادم MCP مفتوحة المصدر (MIT) من Neo4j Labs: يحوّل mcp-neo4j-cypher اللغة الطبيعية إلى استعلامات Cypher، ويخزّن mcp-neo4j-memory المعرفة على هيئة رسم بياني، إضافةً إلى أداة لنمذجة البيانات. تعمل مع نسخة Neo4j محلية.'
 review:
   zh: |
     Neo4j MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。Neo4j Labs 开源（MIT）的一组 MCP 服务器：mcp-neo4j-cypher 把自然语言转成 Cypher 查询，mcp-neo4j-memory 把对话知识存成图谱，另有数据建模工具。接本地 Neo4j 即可使用。

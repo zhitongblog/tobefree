@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 把字幕和多条音轨装进一个视频文件，不重新编码
   en: Pack subtitles and multiple audio tracks into one file, no re-encoding
+  ar: "ادمج الترجمات وعدة مسارات صوتية في ملف واحد دون إعادة ترميز"
 description:
   zh: MKV 封装格式的处理工具。把视频、多条音轨、多条字幕、封面和章节合并进一个 mkv 文件，或者从中拆出来；也能删除不需要的轨道、修改轨道语言和默认标记、重新排序。全程不重新编码，速度接近复制文件。
   en: A toolset for the MKV container format. Merge video, multiple audio tracks, multiple subtitles, cover art and chapters into one mkv file, or split them back out; remove unwanted tracks, change track language and default flags, and reorder them. Nothing is re-encoded, so it runs at close to file-copy speed.
+  ar: "مجموعة أدوات لصيغة الحاوية MKV. ادمج الفيديو وعدة مسارات صوتية وعدة ترجمات وصورة الغلاف والفصول في ملف mkv واحد، أو فكّها مجددًا؛ واحذف المسارات غير المرغوب فيها، وغيّر لغة المسار والخصائص الافتراضية وأعد ترتيبها. لا يُعاد ترميز أي شيء، لذا تعمل بسرعة تقارب نسخ الملفات."
 review:
   zh: |
     这里要先澄清一个常见误解：**封装（容器）和编码是两回事**。

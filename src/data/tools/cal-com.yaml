@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 开源的时间排期与会议预约基础设施，功能强大的 Calendly 免费自建平替
   en: Open-source scheduling infrastructure and self-hostable Calendly alternative
+  ar: "بنية تحتية مفتوحة المصدر لجدولة المواعيد وبديل قابل للاستضافة الذاتية لـ Calendly"
 description:
   zh: 双向同步 Google / Outlook / Apple 日历与本地 CalDAV，自动检测多时区空闲时段，生成专属预约链接并自动创建视频会议房间，支持个人免费使用或团队 Docker 自托管。
   en: Connects to Google, Outlook, Apple, and CalDAV calendars to prevent double-bookings, generate booking links, and automate video meeting links—free for individuals or fully self-hostable.
+  ar: "يتصل بتقويمات Google وOutlook وApple وCalDAV لمنع الحجز المزدوج، وإنشاء روابط الحجز، وأتمتة روابط اجتماعات الفيديو — مجاني للأفراد أو قابل للاستضافة الذاتية بالكامل."
 review:
   zh: |
     和外部客户、候选人约会议时间，来回发消息确认「周三下午三点有空吗」效率极低。Cal.com 是 Calendly 最强大的开源替代品：个人版直接提供不限预约类型的免费额度，团队或注重隐私的用户还可以用 Docker 完整自建。

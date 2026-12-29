@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 给 macOS 补上 Windows 早就有的窗口贴边
   en: Gives macOS the window snapping Windows has had for years
+  ar: "يمنح macOS ميزة محاذاة النوافذ التي اعتاد عليها مستخدمو Windows لسنوات"
 description:
   zh: macOS 上的窗口管理工具，用快捷键或拖到屏幕边缘把窗口对齐到半屏、四分之一屏、三分之一屏。macOS 自带的分屏只能两个窗口且要进全屏模式，Rectangle 直接在桌面上排版，多显示器也能一套快捷键走通。
   en: A window manager for macOS that snaps windows to halves, quarters or thirds via keyboard shortcuts or by dragging to a screen edge. The built-in Split View only handles two windows and forces full-screen mode; Rectangle arranges them on the normal desktop and carries the same shortcuts across multiple displays.
+  ar: "مدير نوافذ لنظام macOS يثبّت النوافذ في أنصاف أو أرباع أو أثلاث عبر اختصارات لوحة المفاتيح أو السحب إلى حافة الشاشة. يتعامل وضع Split View المدمج مع نافذتين فقط ويفرض ملء الشاشة؛ أما Rectangle فيرتّبها على سطح المكتب العادي ويحمل نفس الاختصارات عبر عدة شاشات."
 review:
   zh: |
     MIT 协议，2.99 万颗星。

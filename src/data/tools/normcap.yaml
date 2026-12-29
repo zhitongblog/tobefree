@@ -31,9 +31,11 @@ badges:
 tagline:
   zh: Windows / macOS / Linux 全平台通用的开源离线截图取字工具
   en: Cross-platform open-source offline screenshot-to-text OCR utility for Windows, macOS, and Linux
+  ar: "أداة OCR مفتوحة المصدر ومتعددة المنصات لتحويل لقطات الشاشة إلى نص دون اتصال على Windows وmacOS وLinux"
 description:
   zh: 像截图一样框选屏幕任意区域，直接把图片、视频字幕、报错弹窗、加密 PDF 里的文字识别并复制到剪贴板。底层基于 Tesseract，支持多语言离线包和智能排版解析，三端桌面系统全覆盖。
   en: Drag a selection box over any part of your screen — error dialogs, video frames, locked PDFs, or images — and copy the extracted text straight to your clipboard. Powered locally by Tesseract across Windows, macOS, and Linux.
+  ar: "اسحب مربع تحديد فوق أي جزء من شاشتك — نوافذ الأخطاء أو إطارات الفيديو أو ملفات PDF المقفلة أو الصور — وانسخ النص المستخرج مباشرة إلى الحافظة. تعمل محليًا عبر Tesseract على Windows وmacOS وLinux."
 review:
   zh: |-
     GPL-3.0 协议开源，补齐了 Umi-OCR 缺少原生 macOS 版本的空白。

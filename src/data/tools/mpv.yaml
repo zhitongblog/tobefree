@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 极简高性能的开源媒体播放器
   en: A minimalist, high-performance open-source media player
+  ar: "مشغّل وسائط مفتوح المصدر بسيط وعالي الأداء"
 description:
   zh: 支持几乎所有音视频格式与字幕，基于 GPU 的高质量渲染、色彩管理与 HDR，脚本能力强大，界面极简、启动飞快，完全本地运行。
   en: Plays virtually every audio and video format with GPU-based high-quality rendering, color management and HDR, powerful scripting, a minimal UI and instant startup — all fully offline.
+  ar: "يشغّل جميع صيغ الصوت والفيديو تقريبًا بتصيير عالي الجودة معتمد على GPU، وإدارة ألوان ودعم HDR، وقدرات برمجة نصية قوية، وواجهة بسيطة، وإقلاع فوري — وكل ذلك دون اتصال بالإنترنت."
 review:
   zh: |
     mpv 走的是极简路线：没有臃肿的界面，视频上只有一条轻量控制条，却在画质上下了重功夫 —— 高质量缩放算法、色彩管理、帧时序、插值和 HDR，视频发烧友最爱这些。启动快、占用低，拖进去就能播。

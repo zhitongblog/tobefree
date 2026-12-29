@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 块级双链笔记，数据是本地的 Markdown 文件
   en: Block-level bidirectional linking, stored as Markdown files on your disk
+  ar: "روابط ثنائية الاتجاه على مستوى الكتل، محفوظة كملفات Markdown على قرصك"
 description:
   zh: 开源的个人知识管理工具，支持块级引用和双向链接，笔记以 Markdown 文件存在本地目录里。可以装桌面版单机用，也可以用 Docker 自建成服务端，手机和电脑通过局域网或自己的服务器访问同一份数据。中文界面和中文排版是母语级的。
   en: An open-source personal knowledge tool with block-level references and bidirectional links, storing notes as Markdown files in a local folder. Run the desktop build standalone, or deploy it with Docker as a server so phones and computers reach the same data over your LAN or your own host.
+  ar: "أداة معرفة شخصية مفتوحة المصدر توفر إشارات مرجعية وروابط ثنائية الاتجاه على مستوى الكتل، وتخزّن الملاحظات كملفات Markdown في مجلد محلي. يمكنك تشغيل نسخة سطح المكتب بشكل مستقل، أو نشرها عبر Docker كخادم لتصل الهواتف والحواسيب إلى البيانات نفسها عبر الشبكة المحلية أو خادمك الخاص."
 review:
   zh: |
     AGPL-3.0，46.2k 颗星，中文社区里用得最广的双链笔记之一。

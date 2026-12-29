@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 长了翅膀的 cat 命令：自带语法高亮、行号、Git 增删标记与自动分页
   en: 'A cat clone with wings: syntax highlighting, Git integration and automatic paging'
+  ar: "نسخة cat بأجنحة: إبراز الصيغة النحوية، وتكامل مع Git، وتقسيم تلقائي للصفحات"
 description:
   zh: 现代命令行必装的 cat 替代工具（Rust 编写）。在终端查看文件时自动提供百余种语言的语法高亮、行号以及左侧 Git 修改状态标记；当被放进管道（pipe）时又会自动退化为纯文本输出，百分之百兼容原有脚本。
   en: A Rust-powered replacement for the classic cat command. Adds syntax highlighting for over a hundred languages, line numbers, Git gutter modification markers and automatic paging when interactive, while falling back to plain text seamlessly inside shell pipelines.
+  ar: "بديل مبني بـ Rust للأمر الكلاسيكي cat. يضيف إبراز الصيغة النحوية لأكثر من مئة لغة، وأرقام الأسطر، وعلامات تعديلات Git في الهامش، وتقسيمًا تلقائيًا للصفحات عند العمل التفاعلي، مع العودة السلسة إلى النص العادي داخل أنابيب الصدَفة (pipelines)."
 review:
   zh: |
     bat 是 开源工具 领域中一款值得长期留存的代表作。现代命令行必装的 cat 替代工具（Rust 编写）。在终端查看文件时自动提供百余种语言的语法高亮、行号以及左侧 Git 修改状态标记；当被放进管道（pipe）时又会自动退化为纯文本输出，百分之百兼容原有脚本。

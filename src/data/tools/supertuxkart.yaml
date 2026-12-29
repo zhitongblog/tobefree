@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 开源的卡丁车，一台电脑最多八个人分屏
   en: Open-source kart racing, up to eight players on one screen
+  ar: "سباق سيارات كارت مفتوح المصدر لما يصل إلى ثمانية لاعبين على شاشة واحدة"
 description:
   zh: 开源的 3D 卡丁车游戏，主角是 Linux 吉祥物企鹅 Tux。有故事模式、大奖赛、计时赛、足球、对战和找彩蛋等玩法，一台电脑最多八人分屏，也能局域网或在线联机。1.5 版有 18 辆官方赛车和 21 条官方赛道，另有几百个社区附加内容。
   en: An open-source 3D kart racer starring Tux, the Linux penguin. Modes include story, Grand Prix, time trial, soccer, battle and egg hunt; up to eight people can play split-screen on one computer, with LAN and online play as well. Version 1.5 has 18 official karts and 21 official tracks, plus hundreds of community add-ons.
+  ar: "لعبة سباق كارت ثلاثية الأبعاد مفتوحة المصدر بطلها بطريق Linux الشهير Tux. تضم أطوار القصة وGrand Prix وسباق الزمن وكرة القدم والمعركة وصيد البيض؛ ويمكن لثمانية لاعبين اللعب بتقسيم الشاشة على جهاز واحد، مع دعم الشبكة المحلية والإنترنت. يحتوي الإصدار 1.5 على 18 سيارة و21 مضمارًا رسميًا ومئات الإضافات من المجتمع."
 review:
   zh: |
     代码 GPL-3.0-or-later，美术素材是 GPL、CC-BY、CC-BY-SA 和公有领域的混合。

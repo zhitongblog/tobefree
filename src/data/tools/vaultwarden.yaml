@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自己搭一台密码库服务器，官方客户端照常用
   en: Run your own password vault server — the official clients still work
+  ar: "شغّل خادم خزنة كلمات المرور الخاص بك — وتظل العملاء الرسمية تعمل"
 description:
   zh: 用 Rust 重写的 Bitwarden 兼容服务端，资源占用极小，一台树莓派就能跑。Bitwarden 官方的浏览器扩展、手机 App 和桌面客户端可以直接连上来，密码数据存在你自己的机器上。
   en: A Bitwarden-compatible server rewritten in Rust with a tiny footprint — a Raspberry Pi runs it comfortably. Bitwarden's official browser extensions, mobile apps and desktop clients connect to it directly, while the vault data lives on your machine.
+  ar: "خادم متوافق مع Bitwarden أُعيدت كتابته بلغة Rust ببصمة صغيرة جدًا — يعمل بسلاسة على Raspberry Pi. تتصل به إضافات Bitwarden الرسمية للمتصفح وتطبيقات الهاتف وسطح المكتب مباشرةً، بينما تبقى بيانات الخزنة على جهازك."
 review:
   zh: |
     Bitwarden 本身已经是很好的密码管理器，官方也允许你自建服务端。

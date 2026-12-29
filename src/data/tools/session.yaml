@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, cross-platform]
 tagline:
   zh: 不要手机号、不要邮箱，只有一串随机 ID
   en: No phone number, no email — just a random ID
+  ar: "لا رقم هاتف، ولا بريد إلكتروني — مجرد معرّف عشوائي"
 description:
   zh: 匿名加密通讯工具。注册时不需要手机号或邮箱，只生成一串随机的 Session ID 作为你的身份。消息经过去中心化的节点网络转发（类似洋葱路由），服务器不掌握你的 IP，也不存在一家公司掌管全部数据。
   en: An anonymous encrypted messenger. Registration requires no phone number or email — it generates a random Session ID as your identity. Messages route through a decentralized node network in an onion-routing style, so no server learns your IP and no single company holds all the data.
+  ar: "تطبيق مراسلة مشفّر ومجهول الهوية. لا يتطلب التسجيل رقم هاتف أو بريدًا إلكترونيًا — بل يولّد معرّف Session ID عشوائيًا ليكون هويتك. تمرّ الرسائل عبر شبكة عقد لا مركزية بأسلوب التوجيه البصلي، فلا يعرف أي خادم عنوان IP الخاص بك ولا تحتفظ شركة واحدة بجميع البيانات."
 review:
   zh: |
     Signal 的加密无可挑剔，但它要手机号——一个能直接关联到实名的标识。

@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 用 SQLite 数据库接管你的 Shell 历史记录，支持按目录/退出码检索与自建端到端加密同步
   en: Magical shell history backed by SQLite with context filtering and optional E2E encrypted sync
+  ar: "سجل أوامر صدَفة مدهش مدعوم بـ SQLite مع تصفية حسب السياق ومزامنة مشفّرة اختيارية من طرف إلى طرف"
 description:
   zh: 替代简陋的 .bash_history / .zsh_history 纯文本文件，记录每条命令的执行目录、耗时与返回值，按下 Ctrl+R 即可调出全屏交互式模糊搜索，支持纯离线或自建服务器加密同步。
   en: Replaces plain-text shell history files with a local SQLite database recording working directory, exit code, and duration. Press Ctrl+R for a full-screen fuzzy search UI, with optional self-hosted E2E sync.
+  ar: "يستبدل ملفات سجل الأوامر النصية العادية بقاعدة بيانات SQLite محلية تسجّل مجلد العمل ورمز الخروج والمدة الزمنية. اضغط Ctrl+R لفتح واجهة بحث تقريبي بملء الشاشة، مع مزامنة اختيارية مشفّرة من طرف إلى طرف وذاتية الاستضافة."
 review:
   zh: |
     几个月前敲过一条复杂的 ffmpeg 或 docker 命令，但怎么按方向键都翻不出来？Atuin 把 Shell 历史升级成了结构化的本地 SQLite 数据库，不仅记下命令本身，还记下了当时的工作目录、耗时和是否执行成功。

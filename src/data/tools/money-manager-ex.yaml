@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 记账、预算、看图表，装完就会用
   en: Accounts, budgets and charts — usable the moment it opens
+  ar: "حسابات وميزانيات ورسوم بيانية — جاهزة للاستخدام بمجرد فتح البرنامج"
 description:
   zh: 轻量的个人财务软件。管理银行账户、信用卡、现金和投资，记录收支、设预算、看图表报表，支持定期交易和多币种。数据存在本地的 SQLite 文件里，可以加密，有配套的安卓 App 用于随手记账。
   en: Lightweight personal finance software. Manage bank accounts, credit cards, cash and investments; record transactions, set budgets and view chart reports; handle recurring transactions and multiple currencies. Data lives in a local SQLite file that can be encrypted, with a companion Android app for quick entry on the go.
+  ar: "برنامج خفيف لإدارة المالية الشخصية. يتيح إدارة الحسابات البنكية وبطاقات الائتمان والنقد والاستثمارات، وتسجيل المعاملات ووضع الميزانيات وعرض تقارير بيانية، والتعامل مع المعاملات المتكررة وتعدد العملات. تُخزَّن البيانات في ملف SQLite محلي قابل للتشفير، مع تطبيق Android مرافق للإدخال السريع أثناء التنقل."
 review:
   zh: |
     这个分类里的工具各有各的门槛：GnuCash 要懂复式记账，

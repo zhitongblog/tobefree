@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-signup, cross-platform]
 tagline:
   zh: 开源的 AI 编程助手，模型你自己挑
   en: An open-source AI coding assistant — you choose the model
+  ar: "مساعد برمجة AI مفتوح المصدر — وأنت من يختار النموذج"
 description:
   zh: VS Code 里的 AI 编程扩展，能读写文件、执行终端命令、跑测试、修错误，每一步都要你确认后才执行。插件本身开源免费，模型接哪家由你决定——可以接云端 API，也可以接 Ollama 上的本地模型。
   en: "A VS Code extension that reads and writes files, runs terminal commands, executes tests and fixes errors — asking for your approval before each step. The extension itself is open source and free, and you decide which model backs it: a cloud API, or a local model served by Ollama."
+  ar: "إضافة لـ VS Code تقرأ الملفات وتكتبها، وتنفّذ أوامر الطَرَفية، وتشغّل الاختبارات، وتصلح الأخطاء — مع طلب موافقتك قبل كل خطوة. الإضافة نفسها مفتوحة المصدر ومجانية، وأنت تقرّر النموذج الذي يدعمها: API سحابي، أو نموذج محلي عبر Ollama."
 review:
   zh: |
     AI 编程工具现在多得数不过来，但大多是订阅制的闭源产品，

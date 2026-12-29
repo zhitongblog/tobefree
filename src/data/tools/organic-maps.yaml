@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 装完就能断网用的离线地图，不要账号也不看广告
   en: An offline map that works with the network off — no account, no ads
+  ar: "خرائط تعمل دون اتصال بالإنترنت — بلا حساب، وبلا إعلانات"
 description:
   zh: 基于 OpenStreetMap 数据的离线地图与导航 App。地图按国家和地区下载到手机上，之后搜索地点、规划步行骑行驾车路线、语音导航全部在本机完成，飞行模式下照常工作。没有账号体系，不收集位置历史。
   en: An offline maps and navigation app built on OpenStreetMap data. Maps download per country or region, after which search, walking, cycling and driving routes and voice guidance all run on the device — airplane mode included. There is no account system and no location history collected.
+  ar: "تطبيق خرائط وملاحة دون اتصال مبني على بيانات OpenStreetMap. يمكنك تنزيل الخرائط حسب الدولة أو المنطقة، وبعدها يعمل البحث ومسارات المشي والدراجات والقيادة والتوجيه الصوتي بالكامل على الجهاز حتى في وضع الطيران. لا يتطلب إنشاء حساب ولا يجمع سجل موقعك."
 review:
   zh: |
     Apache-2.0 协议，1.5 万颗星。

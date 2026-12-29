@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 免费开源的跨平台视频剪辑器，支持 4K
   en: A free, open-source cross-platform video editor with 4K support
+  ar: "محرّر فيديو مجاني ومفتوح المصدر متعدد المنصات يدعم دقة 4K"
 description:
   zh: 基于 FFmpeg 支持海量音视频格式，无需转码即可直接编辑，多轨时间线、滤镜与转场齐全，最高支持 4K，完全本地、无水印。
   en: Powered by FFmpeg, it edits a huge range of formats natively with no import step — multi-track timeline, filters and transitions included, up to 4K, fully offline with no watermark.
+  ar: "مدعوم بـ FFmpeg، يحرّر مجموعة ضخمة من الصيغ مباشرةً دون خطوة استيراد — مع خط زمني متعدد المسارات وفلاتر وانتقالات ودعم حتى دقة 4K، دون اتصال بالكامل ودون علامة مائية."
 review:
   zh: |
     Shotcut 是少有的三大桌面系统体验一致的免费剪辑器。它基于 MLT 与 FFmpeg，能直接把各种格式、分辨率和帧率的素材混在一条时间线上编辑，省去繁琐的转码步骤。滤镜、转场、色彩调整和音频处理都够日常使用。

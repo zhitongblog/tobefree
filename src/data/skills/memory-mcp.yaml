@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, self-hostable]
 tagline:
   zh: 给 AI 一个基于知识图谱的持久记忆
   en: Give AI a knowledge-graph persistent memory
+  ar: "امنح الذكاء الاصطناعي ذاكرة مستمرة قائمة على الرسم البياني المعرفي"
 description:
   zh: 官方参考实现的 MCP 服务器，用本地知识图谱存储实体、关系和观察，让模型在多次会话之间记住并检索信息。
   en: An official reference MCP server that stores entities, relations and observations in a local knowledge graph, letting the model remember and retrieve information across sessions.
+  ar: "خادم MCP مرجعي رسمي يخزّن الكيانات والعلاقات والملاحظات في رسم بياني معرفي محلي، مما يتيح للنموذج تذكّر المعلومات واسترجاعها عبر الجلسات المختلفة."
 review:
   zh: |
     Memory MCP 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。官方参考实现的 MCP 服务器，用本地知识图谱存储实体、关系和观察，让模型在多次会话之间记住并检索信息。

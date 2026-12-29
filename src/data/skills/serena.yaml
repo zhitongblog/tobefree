@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, offline, self-hostable]
 tagline:
   zh: 给 Agent 一套语义级代码理解与编辑工具
   en: Semantic code retrieval and editing tools for your agent
+  ar: "أدوات دلالية لاسترجاع الشيفرة وتعديلها لوكيلك"
 description:
   zh: 一个开源的编码 Agent 工具箱，借助语言服务器在符号级别理解代码——按符号查找、引用、精准编辑与重构，而不是靠行号和字符串匹配。让 AI 在大型代码库里更快更可靠，是 Cursor、Windsurf 的免费替代。纯本地运行。
   en: An open-source coding-agent toolkit that understands code at the symbol level via language servers — find symbols, references, and edit or refactor precisely instead of relying on line numbers and string matching. It makes AI faster and more reliable in large codebases, a free alternative to Cursor and Windsurf. Runs fully locally.
+  ar: "مجموعة أدوات مفتوحة المصدر لوكلاء البرمجة تفهم الشيفرة على مستوى الرموز عبر خوادم اللغات — للعثور على الرموز والمراجع والتعديل أو إعادة الهيكلة بدقة بدلاً من الاعتماد على أرقام الأسطر ومطابقة النصوص. تجعل الذكاء الاصطناعي أسرع وأكثر موثوقية في المشاريع الضخمة، كبديل مجاني لـ Cursor وWindsurf، وتعمل محلياً بالكامل."
 review:
   zh: |
     Serena 是面向现代 AI 辅助编程与工作流的开源 MCP 服务（Model Context Protocol Server）。一个开源的编码 Agent 工具箱，借助语言服务器在符号级别理解代码——按符号查找、引用、精准编辑与重构，而不是靠行号和字符串匹配。让 AI 在大型代码库里更快更可靠，是 Cursor、Windsurf 的免费替代。纯本地运行。

@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: iStat Menus 的完美开源免费平替，在 Mac 菜单栏实时查看全套硬件状态
   en: Free, open-source macOS system monitor in your menu bar — a full alternative to iStat Menus
+  ar: "مراقب نظام macOS مجاني ومفتوح المصدر في شريط القوائم — بديل كامل لـ iStat Menus"
 description:
   zh: MIT 开源的 macOS 菜单栏系统监控工具。涵盖 CPU、GPU、内存、磁盘读写、实时网速、电池健康度、传感器温度以及蓝牙设备电量，每个模块都能单独开关并自定义菜单栏图表样式，完全免费替代昂贵的付费监控软件。
   en: An MIT-licensed macOS menu bar monitor covering CPU, GPU, memory, disk, network, battery health, sensor temperatures and Bluetooth battery levels with customizable widgets.
+  ar: "مراقب لشريط القوائم في macOS بترخيص MIT يغطي وحدة المعالجة المركزية والرسومية، والذاكرة، والقرص، والشبكة، وصحة البطارية، وحرارة المستشعرات، ومستوى بطارية أجهزة Bluetooth عبر أدوات قابلة للتخصيص."
 review:
   zh: |
     Stats 是 开源工具 领域中一款值得长期留存的代表作。MIT 开源的 macOS 菜单栏系统监控工具。涵盖 CPU、GPU、内存、磁盘读写、实时网速、电池健康度、传感器温度以及蓝牙设备电量，每个模块都能单独开关并自定义菜单栏图表样式，完全免费替代昂贵的付费监控软件。

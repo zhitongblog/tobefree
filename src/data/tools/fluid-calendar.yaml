@@ -30,9 +30,11 @@ badges:
 tagline:
   zh: 开源的智能日历与待办任务自动排期工具，高价订阅软件 Motion 的免费自建平替
   en: Open-source intelligent calendar and auto-scheduling task manager — a free self-hostable alternative to Motion
+  ar: "تقويم ذكي ومدير مهام بالجدولة التلقائية مفتوح المصدر — بديل مجاني قابل للاستضافة الذاتية لـ Motion"
 description:
   zh: 根据待办任务的截止日期、优先级、预估耗时以及你日历上的已有会议，自动将任务塞进空闲时间块（Time-blocking），一旦临时插入新会议还能一键重新动态排期。
   en: Automatically time-blocks your to-do list around existing calendar meetings based on priority, deadlines, and estimated duration, dynamically rescheduling when plans change.
+  ar: "يوزع قائمة مهامك تلقائياً على فترات زمنية حول اجتماعاتك الحالية في التقويم بناءً على الأولوية والمواعيد النهائية والمدة المقدرة، ويعيد الجدولة ديناميكياً عند تغيّر الخطط."
 review:
   zh: |
     商业自动排期日历 Motion 一年订阅费高达数百美元。FluidCalendar 用 MIT 开源协议把「待办事项自动填入日历空闲块」这一核心功能免费带给了所有人，支持自托管部署，彻底治好拖延症与排期焦虑。

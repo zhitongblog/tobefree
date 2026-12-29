@@ -17,9 +17,11 @@ badges: [no-ads, offline, no-signup, cross-platform]
 tagline:
   zh: 用积木块搭出程序，孩子的第一门编程语言
   en: Build programs from blocks — a first programming language for kids
+  ar: "ابنِ البرامج من اللبنات — لغة البرمجة الأولى للأطفال"
 description:
   zh: MIT 媒体实验室开发的图形化编程环境，用拖拽积木块的方式写程序，不用记语法、不会写错分号。可以做动画、小游戏和互动故事。桌面版完全离线，不需要注册账号。
   en: A visual programming environment from the MIT Media Lab where programs are assembled by dragging blocks — no syntax to memorize, no misplaced semicolons. Kids build animations, small games and interactive stories. The desktop version runs fully offline with no account required.
+  ar: "بيئة برمجة بصرية من مختبر MIT Media Lab تُجمَّع فيها البرامج عبر سحب اللبنات — بلا قواعد نحوية تُحفظ ولا فواصل منقوطة مفقودة. يبني الأطفال رسومًا متحركة وألعابًا صغيرة وقصصًا تفاعلية. تعمل نسخة سطح المكتب دون اتصال بالكامل ولا تتطلب حسابًا."
 review:
   zh: |
     Scratch 是全世界用得最广的少儿编程入门工具，来自 MIT 媒体实验室，

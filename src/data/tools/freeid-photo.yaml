@@ -16,9 +16,11 @@ badges: [no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 本地处理的证件照 App，无水印、无付费墙
   en: On-device ID photos — no watermark, no paywall
+  ar: "صور هوية على جهازك مباشرة — دون علامة مائية ودون دفع"
 description:
   zh: 免费的证件照 App，实时引导你拍出合规照片，覆盖 10 个国家 16 种规格。全程在手机本地处理，不上传、无水印、不收费。
   en: A free ID-photo app that guides you to a compliant shot in real time, covering 16 specs across 10 countries. Everything runs on-device — no uploads, no watermark, no paywall.
+  ar: "تطبيق مجاني لصور الهوية يوجّهك في الوقت الفعلي لالتقاط صورة مطابقة للمواصفات، ويغطي 16 مواصفة في 10 دول. يعمل كل شيء على جهازك — دون رفع ملفات أو علامات مائية أو جدران دفع."
 review:
   zh: |
     拍证件照这件小事，被太多 App 做成了"拍完加水印，去水印要付费"。FreeID Photo 反过来：全程在你手机

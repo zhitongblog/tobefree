@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 挂在桌面上的日语汉字卡片，干活时顺便背
   en: Japanese kanji cards that sit on your desktop while you work
+  ar: "بطاقات كانجي يابانية تبقى على سطح مكتبك أثناء عملك"
 description:
   zh: Windows 10/11 上的日语汉字与词汇学习小部件。卡片常驻桌面轮播，可以隐藏读音和释义做主动回忆，想专心复习时有 FSRS 算法的复习模式。自带 JLPT N5/N4 词库，能导入 Anki 的 .apkg 卡组，数据全部存在本地。
   en: A Windows 10/11 widget for learning Japanese kanji and vocabulary. Cards rotate on your desktop, readings and meanings can stay hidden for active recall, and a dedicated FSRS review mode is there for focused sessions. It ships with JLPT N5/N4 decks, imports Anki .apkg decks, and keeps all data local.
+  ar: "أداة لنظام Windows 10/11 لتعلم الكانجي والمفردات اليابانية. تتبدل البطاقات على سطح مكتبك مع إمكانية إخفاء القراءات والمعاني للاسترجاع النشط، ووضع مراجعة FSRS مخصص للجلسات المركزة. تأتي برزم JLPT N5/N4، وتستورد رزم Anki بصيغة .apkg، وتبقي جميع البيانات محلية."
 review:
   zh: |
     Apache-2.0 协议，个人开发者的项目，2026 年 8 月开源，到 9 月底已经发到 v1.5.0，更新很勤。

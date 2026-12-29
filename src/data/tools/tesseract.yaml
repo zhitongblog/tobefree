@@ -32,9 +32,11 @@ badges:
 tagline:
   zh: 历史最悠久、覆盖 100+ 语言的开源离线 OCR 文字识别引擎
   en: Battle-tested open-source offline OCR engine supporting over 100 languages
+  ar: "محرك OCR مجرّب ومفتوح المصدر يعمل دون إنترنت ويدعم أكثر من 100 لغة"
 description:
   zh: 由 HP 发起、Google 长期赞助维护的开源 OCR 基石引擎。基于 LSTM 神经网络，支持 100 多种语言和竖排排版，可直接通过命令行把图片批量转为纯文本、hOCR 或带可搜索文字层的 PDF，全程本地离线。
   en: Originally developed by HP and long backed by Google, Tesseract is the foundational open-source LSTM OCR engine supporting 100+ languages. Run it locally from the CLI to turn images into plain text, hOCR, or searchable PDFs completely offline.
+  ar: "طوّرته HP أصلًا ودعمته Google طويلًا، ويُعد Tesseract المحرك الأساسي مفتوح المصدر للتعرف الضوئي على الحروف بتقنية LSTM مع دعم أكثر من 100 لغة. شغّله محليًا من سطر الأوامر CLI لتحويل الصور إلى نص عادي أو hOCR أو ملفات PDF قابلة للبحث دون اتصال بالإنترنت تمامًا."
 review:
   zh: |-
     Apache-2.0 协议开源，GitHub 7.7 万+ 星，几乎是整个开源 OCR 生态（包括 OCRmyPDF、NormCap、Paperless-ngx）的底层基石。

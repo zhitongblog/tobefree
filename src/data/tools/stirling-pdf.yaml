@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup, self-hostable]
 tagline:
   zh: 自托管的全能 PDF 工具箱
   en: A self-hosted all-in-one PDF toolbox
+  ar: "صندوق أدوات PDF شامل ومستضاف ذاتيًا"
 description:
   zh: 50+ 个 PDF 工具的本地 Web 应用：合并、拆分、转换、压缩、OCR、加水印、签名、脱敏等一应俱全。用 Docker 部署在自己的服务器上，文件不外传第三方。
   en: A locally hosted web app with 50+ PDF tools — merge, split, convert, compress, OCR, watermark, sign, redact and more. Deploy it on your own server via Docker so files never leave for a third party.
+  ar: "تطبيق ويب يُستضاف محليًا ويضم أكثر من 50 أداة PDF — الدمج، والتقسيم، والتحويل، والضغط، وOCR، والعلامة المائية، والتوقيع، والطمس والمزيد. انشره على خادمك عبر Docker حتى لا تغادر ملفاتك إلى أي طرف ثالث."
 review:
   zh: |
     在线 PDF 工具用起来方便，但你上传的合同、发票、简历都被送到了别人的服务器上。Stirling-PDF 把这些能力搬回你自己家：一个 Docker 容器，50 多个工具，全部在本地跑。

@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup]
 tagline:
   zh: 干净利落的压缩解压工具，没有任何弹窗
   en: A clean, no-nonsense archiver — zero nag screens
+  ar: "أداة أرشفة نظيفة ومباشرة — بلا أي نوافذ إلحاح"
 description:
   zh: 支持几乎所有压缩格式，压缩率高、速度快。开源、无广告、无捆绑，是 WinRAR 弹窗的终结者。
   en: Handles nearly every archive format with high ratios and speed. Open source, ad-free, no bundleware — the cure for WinRAR nag screens.
+  ar: "يتعامل مع معظم صيغ الأرشفة بكفاءة عالية وسرعة فائقة. مفتوح المصدر، وخالٍ من الإعلانات والبرامج المرفقة — الحل الأمثل للتخلص من نوافذ الإلحاح المزعجة في WinRAR."
 review:
   zh: |
     7-Zip 是 开源工具 领域中一款值得长期留存的代表作。支持几乎所有压缩格式，压缩率高、速度快。开源、无广告、无捆绑，是 WinRAR 弹窗的终结者。

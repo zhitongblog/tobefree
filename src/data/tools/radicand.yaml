@@ -16,9 +16,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: sqrt(12) 给你 2√3，不是 3.4641016
   en: sqrt(12) gives you 2√3, not 3.4641016
+  ar: "يعطيك sqrt(12) النتيجة 2√3 لا 3.4641016"
 description:
   zh: 精确计算的桌面数学引擎。分数不会退化成小数、根号保持根号、整数任意大，支持符号代数、微积分、微分方程、线性代数和任意精度数值。Rust 内核加 Tauri 外壳，Windows 安装包约 2.9 MB，完全离线运行。
   en: A desktop mathematics engine built on exact computation. Fractions never decay into decimals, radicals stay radicals, integers are unbounded, and it covers symbolic algebra, calculus, differential equations, linear algebra and arbitrary-precision numerics. A Rust kernel behind a Tauri shell, about 2.9 MB on Windows, running entirely offline.
+  ar: "محرّك رياضيات لسطح المكتب مبني على الحساب الدقيق. لا تتحوّل الكسور إلى أرقام عشرية، وتبقى الجذور جذورًا، والأعداد الصحيحة بلا حدود، ويغطي الجبر الرمزي والتفاضل والتكامل والمعادلات التفاضلية والجبر الخطي والعددي بدقة اعتباطية. نواة Rust خلف غلاف Tauri، بحجم نحو 2.9 MB على Windows، ويعمل دون اتصال بالكامل."
 review:
   zh: |
     普通计算器和大多数编程语言算 `sqrt(12)`，给你 `3.4641016151377544`——

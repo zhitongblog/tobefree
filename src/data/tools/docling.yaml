@@ -33,9 +33,11 @@ badges:
 tagline:
   zh: MIT 协议开源的多格式文档与 OCR 解析引擎，一键将 PDF/Office/图片转为 Markdown
   en: MIT-licensed local document and OCR parser turning PDF, DOCX, PPTX, and images into structured Markdown/JSON
+  ar: "محلل مستندات وOCR محلي برخصة MIT يحوّل PDF وDOCX وPPTX والصور إلى Markdown/JSON مهيكل"
 description:
   zh: 由 IBM Research 开源并交由 LF AI & Data 托管的文档解析工具链。支持 PDF、DOCX、PPTX、XLSX、HTML 与扫描图片，内置版面理解、表格结构还原、代码与公式识别，纯 MIT 协议可完全本地离线运行。
   en: An open-source document conversion toolkit originally created by IBM Research and hosted by LF AI & Data. Parses PDF, DOCX, PPTX, XLSX, HTML, and scanned images locally with layout analysis, table reconstruction, and OCR under a clean MIT license.
+  ar: "مجموعة أدوات مفتوحة المصدر لتحويل المستندات أطلقتها أصلاً IBM Research وتستضيفها LF AI & Data. تحلل ملفات PDF وDOCX وPPTX وXLSX وHTML والصور الممسوحة ضوئياً محلياً مع تحليل التخطيط وإعادة بناء الجداول والتعرّف الضوئي على الحروف (OCR) برخصة MIT واضحة."
 review:
   zh: |-
     纯 MIT 协议开源，GitHub 7.1 万+ 星，商用与内网私有化部署几乎没有任何协议顾虑。

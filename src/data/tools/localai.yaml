@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform, s
 tagline:
   zh: 把本机模型包装成 OpenAI 接口，程序改个地址就能接
   en: Wraps local models in an OpenAI-shaped API — point your code at a new URL
+  ar: "تغليف النماذج المحلية بواجهة API متوافقة مع OpenAI — يكفي توجيه الكود إلى رابط جديد"
 description:
   zh: 本地推理服务器，对外暴露与 OpenAI 兼容的 API。已有程序只要把接口地址指过来就能改用本机模型，不必改调用代码。除了文本生成，还支持向量嵌入、语音转文字、语音合成和图像生成，CPU 也能跑。
   en: A local inference server that exposes an OpenAI-compatible API, so existing programs switch to local models by changing the endpoint rather than the calling code. Beyond text generation it covers embeddings, speech-to-text, text-to-speech and image generation, and runs on CPU as well as GPU.
+  ar: "خادم استدلال محلي يوفر واجهة API متوافقة مع OpenAI، بحيث تنتقل البرامج القائمة إلى النماذج المحلية بمجرد تغيير نقطة النهاية (Endpoint) بدلًا من تعديل كود الاستدعاء. وإلى جانب توليد النصوص، يدعم التضمينات (Embeddings)، وتحويل الكلام إلى نص، والنص إلى كلام، وتوليد الصور، ويعمل على CPU وGPU."
 review:
   zh: |
     MIT 协议，4.9 万颗星。

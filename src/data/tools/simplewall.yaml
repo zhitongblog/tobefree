@@ -28,9 +28,11 @@ badges:
 tagline:
   zh: 不到 2MB 的开源 Windows 网络过滤神器，默认禁止一切未授权软件联网
   en: Featherweight open-source tool to configure Windows Filtering Platform (WFP) and block telemetry
+  ar: "أداة خفيفة جدًا ومفتوحة المصدر لضبط Windows Filtering Platform (WFP) وحظر القياس عن بُعد"
 description:
   zh: 体积仅有 1MB 出头的 GPL-3.0 开源 Windows 防火墙配置工具。它不装臃肿的第三方驱动，而是直接控制 Windows 内核原生的过滤平台（WFP），开启白名单模式后，任何新装软件想联网都必须先过你弹窗点头，还能一键屏蔽 Windows 系统级遥测 IP。
   en: A tiny 1MB GPL-3.0 utility that configures the native Windows Filtering Platform (WFP) without third-party drivers. Blocks all unauthorized app connections by default and includes built-in blocklists for Windows telemetry.
+  ar: "أداة صغيرة بحجم 1 ميجابايت بترخيص GPL-3.0 تضبط نظام Windows Filtering Platform (WFP) الأصلي دون الحاجة إلى تعريفات خارجية. تحظر جميع اتصالات التطبيقات غير المصرّح بها افتراضيًا وتضم قوائم حظر مدمجة لتتبّع وقياس Windows."
 review:
   zh: |
     simplewall 是 隐私、加密与安全防护 领域中一款值得长期留存的代表作。体积仅有 1MB 出头的 GPL-3.0 开源 Windows 防火墙配置工具。它不装臃肿的第三方驱动，而是直接控制 Windows 内核原生的过滤平台（WFP），开启白名单模式后，任何新装软件想联网都必须先过你弹窗点头，还能一键屏蔽 Windows 系统级遥测 IP。

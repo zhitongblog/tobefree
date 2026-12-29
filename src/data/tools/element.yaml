@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 聊天界的电子邮件——协议开放，服务器可以是你自己的
   en: Email, but for chat — an open protocol with a server you can own
+  ar: "بريد إلكتروني، ولكن للدردشة — بروتوكول مفتوح وخادم يمكنك امتلاكه"
 description:
   zh: Matrix 协议的旗舰客户端。像邮箱一样，不同服务器上的用户可以互相聊天，你也可以自己搭一台服务器把数据完全握在手里。私聊默认端到端加密，支持群组、语音视频通话和跨平台同步。
   en: The flagship client for the Matrix protocol. Like email, users on different servers can talk to each other — and you can run your own server and keep every message on your hardware. Direct messages are end-to-end encrypted by default, with groups, voice and video calls and cross-platform sync.
+  ar: "العميل الرائد لبروتوكول Matrix. وكما في البريد الإلكتروني، يمكن للمستخدمين على خوادم مختلفة التواصل فيما بينهم — ويمكنك تشغيل خادمك الخاص والاحتفاظ بكل رسالة على أجهزتك. الرسائل المباشرة مشفرة من طرف إلى طرف افتراضياً، مع مجموعات ومكالمات صوتية ومرئية ومزامنة عبر المنصات."
 review:
   zh: |
     大部分聊天软件的问题不是不加密，是**你没有选择**：微信只能连腾讯的服务器，Slack 只能连 Slack 的。

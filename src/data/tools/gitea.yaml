@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自己搭一个 GitHub，一个可执行文件就够
   en: Your own GitHub, from a single executable
+  ar: "نسختك الخاصة من GitHub من ملف تنفيذي واحد"
 description:
   zh: 轻量的自建 Git 代码托管服务。提供仓库管理、Issue、Pull Request、Wiki、代码评审、组织与权限、软件包仓库和内置 CI（Gitea Actions，兼容 GitHub Actions 语法）。单个 Go 二进制文件，资源占用低到树莓派也能跑。
   en: A lightweight self-hosted Git service providing repositories, issues, pull requests, wikis, code review, organizations and permissions, package registries and built-in CI through Gitea Actions, which is compatible with GitHub Actions syntax. It is a single Go binary light enough to run on a Raspberry Pi.
+  ar: "خدمة Git خفيفة مستضافة ذاتياً توفر المستودعات والمشكلات وطلبات السحب والويكي ومراجعة الشيفرة والمؤسسات والصلاحيات وسجلات الحزم وتكامل CI مدمج عبر Gitea Actions المتوافق مع صياغة GitHub Actions. تأتي في ملف تنفيذي واحد بلغة Go خفيف بما يكفي للعمل على Raspberry Pi."
 review:
   zh: |
     代码放在 GitHub 上对开源项目没问题，但有些东西你不想放上去：

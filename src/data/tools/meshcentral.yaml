@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, cross-platform, self-hostable]
 tagline:
   zh: 自己搭一个网页版的远程桌面和设备管理后台
   en: Your own web console for remote desktop and device management
+  ar: "لوحة تحكم ويب خاصة بك لسطح المكتب البعيد وإدارة الأجهزة"
 description:
   zh: 自建的远程管理平台。服务端是一个 Node.js 程序，在被管理的 Windows、Linux、macOS、FreeBSD 机器上装代理后，就能在浏览器里远程桌面、开终端、传文件、看硬件信息，一个后台管几十上百台设备。
   en: A self-hosted remote management platform. The server is a Node.js program; install its agent on Windows, Linux, macOS or FreeBSD machines and you get remote desktop, terminal, file transfer and hardware inventory in the browser, managing dozens or hundreds of devices from one console.
+  ar: "منصة إدارة عن بُعد مستضافة ذاتيًا. يعمل الخادم كبرنامج Node.js؛ ثبّت العميل على أجهزة Windows أو Linux أو macOS أو FreeBSD لتحصل على سطح مكتب بعيد وطرفية ونقل ملفات وجرد للأجهزة داخل المتصفح، لإدارة عشرات أو مئات الأجهزة من لوحة واحدة."
 review:
   zh: |
     Apache-2.0 协议，7,280 颗星，2026 年 9 月仍在频繁发版。

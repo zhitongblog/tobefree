@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 给硬盘和 U 盘上锁的开源磁盘加密工具
   en: Open-source disk encryption that locks down drives and USB sticks
+  ar: "تشفير أقراص مفتوح المصدر يُحكم إغلاق محركات الأقراص وذاكرات USB"
 description:
   zh: 创建加密的虚拟磁盘或整盘加密，实时透明加解密，性能几乎无损。基于 TrueCrypt 改进而来，支持隐藏卷等高级功能，完全离线运行。
   en: Creates encrypted virtual disks or encrypts entire drives, with real-time transparent on-the-fly encryption and near-zero performance loss. Built on TrueCrypt with hidden volumes and other advanced features, running fully offline.
+  ar: "ينشئ أقراصًا افتراضية مشفّرة أو يشفّر الأقراص بالكامل، بتشفير فوري وشفّاف أثناء العمل مع فقدان أداء يكاد يكون معدومًا. مبني على TrueCrypt مع دعم وحدات التخزين المخفية ومزايا متقدمة أخرى، ويعمل بالكامل دون إنترنت."
 review:
   zh: |
     VeraCrypt 是 隐私、加密与安全防护 领域中一款值得长期留存的代表作。创建加密的虚拟磁盘或整盘加密，实时透明加解密，性能几乎无损。基于 TrueCrypt 改进而来，支持隐藏卷等高级功能，完全离线运行。

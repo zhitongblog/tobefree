@@ -29,9 +29,11 @@ badges:
 tagline:
   zh: 开源自托管的 Heroku / Vercel / Netlify 平替，把任意廉价 VPS 变成现代化云平台
   en: Open-source, self-hostable Heroku, Netlify, and Vercel alternative for deploying apps and databases on any server
+  ar: "بديل مفتوح المصدر وقابل للاستضافة الذاتية لـ Heroku وNetlify وVercel لنشر التطبيقات وقواعد البيانات على أي خادم"
 description:
   zh: 在自己的服务器或树莓派上一键部署全栈应用、静态网站、PostgreSQL/Redis 数据库以及上百种开源自建服务。自带 Git 推送自动构建、免费 Let’s Encrypt SSL 证书与自动备份。
   en: "Turn any VPS or homelab server into your own PaaS: git-push deployments, automatic SSL certificates, one-click databases, and 100+ one-click open-source service templates."
+  ar: "حوّل أي خادم VPS أو خادم منزلي إلى منصة PaaS خاصة بك: نشر عبر git-push، وشهادات SSL تلقائية، وقواعد بيانات بنقرة واحدة، وأكثر من 100 قالب خدمة مفتوحة المصدر جاهز للنشر بنقرة واحدة."
 review:
   zh: |
     托管平台（Vercel、Heroku、Render）一旦团队规模上来或流量激增，账单往往令人肉疼。Coolify 让你只需花几美元租一台普通 Linux VPS，就能拥有几乎一模一样的 Git 推送自动部署体验。

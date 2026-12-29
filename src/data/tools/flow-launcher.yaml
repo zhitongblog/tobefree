@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, no-signup]
 tagline:
   zh: 按一下热键，敲两个字母，什么都能启动
   en: One hotkey, two letters, and anything launches
+  ar: "اختصار واحد وحرفان، وينطلق أي شيء"
 description:
   zh: Windows 上的快捷启动器。按热键呼出输入框，模糊搜索启动程序、打开文件、执行命令、算数、查词、控制播放器。插件系统丰富，可以扩展成搜索浏览器书签、翻译、查进程、管理剪贴板等各种用途。
   en: A keystroke launcher for Windows. Hit a hotkey, get a search box, and fuzzy-search to launch programs, open files, run commands, do arithmetic, look up words or control a media player. A rich plugin system extends it to browser bookmarks, translation, process management, clipboard history and much more.
+  ar: "مُطلِق سريع بلوحة المفاتيح لنظام Windows. اضغط الاختصار ليظهر مربع بحث يتيح لك بالبحث التقريبي تشغيل البرامج وفتح الملفات وتنفيذ الأوامر وإجراء الحسابات والبحث عن الكلمات أو التحكم في مشغل الوسائط. ويمده نظام إضافات غني بقدرات الإشارات المرجعية والترجمة وإدارة العمليات وسجل الحافظة وغير ذلك الكثير."
 review:
   zh: |
     macOS 用户有 Spotlight 和 Raycast，用惯之后回到 Windows 会很难受：

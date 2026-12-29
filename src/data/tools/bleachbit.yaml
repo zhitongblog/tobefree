@@ -17,9 +17,11 @@ badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
   zh: 清缓存和使用痕迹，不推销"加速"也不弹广告
   en: Clears caches and traces without selling you a "speed boost"
+  ar: "يمسح الملفات المؤقتة وآثار الاستخدام دون أن يبيعك وهم «تسريع الجهاز»"
 description:
   zh: 开源的系统清理工具。清除浏览器缓存与历史、应用临时文件、日志、缩略图缓存、回收站等，也能安全擦除文件（覆写后删除，避免被恢复）和擦除磁盘空闲空间。支持上千个应用的清理规则。
   en: An open-source system cleaner. It clears browser caches and history, application temporary files, logs, thumbnail caches and the recycle bin, and can also shred files (overwriting before deletion to prevent recovery) and wipe free disk space. Cleaning rules cover over a thousand applications.
+  ar: "منظّف نظام مفتوح المصدر. يمسح ذاكرة التخزين المؤقت وسجل المتصفحات، والملفات المؤقتة للتطبيقات، والسجلات، وذاكرة المصغّرات، وسلة المهملات، كما يمكنه تمزيق الملفات (الكتابة فوقها قبل حذفها لمنع استعادتها) ومسح المساحة الحرة على القرص. تغطّي قواعد التنظيف أكثر من ألف تطبيق."
 review:
   zh: |
     "系统清理"是免费软件里最脏的品类之一：装完常驻托盘、
